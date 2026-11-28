@@ -1,0 +1,44 @@
+{
+  "slug": "tomatillos",
+  "month": "December",
+  "name": "Tomatillos",
+  "tile_uses": "The salsa verde",
+  "why_now": "Tomatillos are always in the store here, but December is when a bright, sharp salsa earns its keep: a month of rich, slow-roasted pork needs one. Charred, they're the base of the month's jar.",
+  "how_to_choose": [
+    "Firm and bright green",
+    "Filling their husks, or just splitting them",
+    "Husks that are papery and dry, not slimy",
+    "No soft or shriveled fruit"
+  ],
+  "buy_this_much": "1 lb for a jar of salsa verde.",
+  "price_note": "Sold loose by the pound. Pick them yourself so you get firm ones.",
+  "pairs_with_month": [
+    "pork-shoulder",
+    "navel-oranges"
+  ],
+  "pairs_with_staples": [
+    "eggs",
+    "beans"
+  ],
+  "flavor_paths": [
+    {
+      "name": "Charred",
+      "description": "Under the broiler until they blister and slump, then blended with cilantro and lime."
+    },
+    {
+      "name": "Raw",
+      "description": "Blended raw with chile and cilantro for a sharper, greener salsa."
+    },
+    {
+      "name": "Simmered",
+      "description": "Salsa verde heated in a pan, with tortillas, for chilaquiles."
+    }
+  ],
+  "weekday_uses": [
+    "Salsa verde over the pork, in the tacos, and under eggs"
+  ],
+  "weekend_use": "Salsa verde simmered with crisp tortillas for chilaquiles.",
+  "storage": "In their husks, in a paper bag in the fridge, for up to two weeks.",
+  "one_thing_to_learn": "The sticky film under the husk is normal. Rinse it off with warm water before you cook.",
+  "market_question": "Which of these are the firmest?"
+}

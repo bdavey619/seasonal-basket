@@ -1,0 +1,97 @@
+{
+  "slug": "chicken-katsu",
+  "name": "Air-fryer chicken katsu with shredded cabbage and rice",
+  "display_name": "Chicken katsu",
+  "kind": "Weeknight",
+  "time": "40 minutes",
+  "time_short": "40 min",
+  "yield": "Dinner tonight and a lunch",
+  "intro": "Japan's everyday cutlet, made in the air fryer: boneless thighs pounded thin, crumbed in panko, and cooked until golden and crackling, sliced over rice with a big pile of raw cabbage and a quick, tangy katsu sauce stirred together from the pantry.",
+  "needs": [
+    "1 lb boneless, skinless chicken thighs",
+    "½ cup flour",
+    "2 eggs",
+    "1½ cups panko",
+    "2 tbsp neutral oil (canola or vegetable, not peanut)",
+    "¼ small head green cabbage, shredded as thin as you can",
+    "For the sauce: 3 tbsp ketchup, 1 tbsp Worcestershire sauce, 1 tsp soy sauce, 1 tsp sugar",
+    "Salt and black pepper",
+    "Rice: ¾ cup jasmine rice, for about 2 cups cooked"
+  ],
+  "steps": [
+    {
+      "cue": "Start",
+      "text": "Rinse the rice until the water runs clear and start it in the rice cooker."
+    },
+    {
+      "text": "Put the thighs between two sheets of plastic wrap and pound them to an even ½ inch. Season both sides with salt and pepper. Toss the panko with the oil in a shallow dish until it looks like wet sand."
+    },
+    {
+      "text": "Dredge each thigh in flour, then beaten egg, then the panko, pressing so it sticks."
+    },
+    {
+      "cue": "400°F · 12–16 min",
+      "text": "Lay the cutlets in the air fryer in one layer, in batches if they crowd. Flip halfway, and cook until deep golden and the thickest part reads 175°F."
+    },
+    {
+      "text": "Stir the ketchup, Worcestershire, soy sauce, and sugar together. Shred the cabbage and keep it cold."
+    },
+    {
+      "cue": "Finish",
+      "text": "Let the katsu rest a minute, slice it into strips, and serve over rice with the cabbage and the sauce spooned over."
+    }
+  ],
+  "how_it_works": "Pounding the thighs to one thickness lets them cook through in the time it takes the crust to brown. Panko is coarse and dry, so it crisps instead of soaking up fat; tossing it with oil first is what browns it in an air fryer, which has no oil bath. Raw cabbage is the classic partner: cold, crunchy, and clean against the fried crust.",
+  "swaps": [
+    "Thin pork chops instead of chicken; cook to 145°F.",
+    "A squeeze of orange and a pinch of salt on the cabbage.",
+    "As a sandwich, on soft bread with the cabbage and sauce."
+  ],
+  "leftovers": "Keep the second cutlet whole and recrisp it in the air fryer at 400°F for 4 minutes.",
+  "linked_house_flavor": null,
+  "linked_field_notes": [],
+  "linked_ingredients": [
+    "green-cabbage"
+  ],
+  "sources": [
+    {
+      "title": "Air-Fryer Crispy Breaded Chicken Breasts with Creamy Apple-Fennel Salad — America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/recipes/14723-air-fryer-crispy-breaded-chicken-breasts-with-creamy-apple-fennel-salad",
+      "note": "chicken pounded to an even thickness and crumbed, cooked in the air fryer"
+    },
+    {
+      "title": "Air Fryer Chicken Katsu — Airfried.com",
+      "url": "https://airfried.com/air-fryer-chicken-katsu/",
+      "note": "boneless thighs, flattened and coated in panko"
+    },
+    {
+      "title": "Safe Minimum Internal Temperature Chart — USDA",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "note": "chicken is safe at 165°F; thighs are juicier closer to 175°F"
+    }
+  ],
+  "nutrition": {
+    "serving": "Half the recipe: one cutlet (about 8 oz raw), cabbage, sauce, and about 1 cup cooked rice.",
+    "excludes": "Nothing.",
+    "kcal": [
+      800,
+      1000
+    ],
+    "protein": [
+      60,
+      65
+    ],
+    "carbs": [
+      90,
+      115
+    ],
+    "fat": [
+      25,
+      35
+    ],
+    "fiber": [
+      5,
+      5
+    ]
+  }
+}

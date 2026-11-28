@@ -1,0 +1,89 @@
+{
+  "slug": "crispy-pork-tacos",
+  "name": "Crispy pork tacos with salsa verde and orange-cabbage slaw",
+  "display_name": "Crispy pork tacos",
+  "kind": "Weeknight",
+  "time": "20 minutes, with the roast's leftovers",
+  "time_short": "20 min",
+  "yield": "Dinner tonight and a lunch",
+  "intro": "What the weekend roast turns into midweek: the pulled pork crisped in its own fat in a hot cast-iron pan until the edges crackle, in warm tortillas with salsa verde, raw onion, and a slaw of cabbage, orange, and lime.",
+  "needs": [
+    "About 1 lb leftover pork shoulder, with a spoonful of its fat and juices",
+    "8 corn tortillas",
+    "¼ small head green cabbage, shredded thin",
+    "1 navel orange",
+    "1 lime",
+    "½ white onion, chopped",
+    "A handful of cilantro, chopped",
+    "Salsa verde, a big spoonful per taco",
+    "1 tbsp neutral oil",
+    "Salt"
+  ],
+  "steps": [
+    {
+      "text": "Make the slaw: zest a little of the orange over the cabbage, then cut away the peel and chop the fruit into it. Add the juice of half the lime and a good pinch of salt, and toss. It softens a little as it sits."
+    },
+    {
+      "cue": "5–8 min",
+      "text": "Heat the oil and a spoonful of the pork's fat in the cast-iron skillet over medium-high. Spread the pork out in one layer and leave it alone until the bottom is brown and crisp. Toss, add a splash of the juices, and let it crisp again."
+    },
+    {
+      "cue": "1 min",
+      "text": "Warm the tortillas in a dry pan or over a burner until they're soft and spotted, and stack them in a towel."
+    },
+    {
+      "cue": "Finish",
+      "text": "Pork in each tortilla, salsa verde, onion and cilantro, the slaw on top, and the other half of the lime squeezed over."
+    }
+  ],
+  "how_it_works": "This is the carnitas idea in reverse: slow-cooked pork that gets its crisp at the end, in its own fat, in a hot pan. Spread it out and leave it alone so the edges brown instead of steam. The slaw and salsa are the sharp, cold things a rich, crisp taco needs.",
+  "swaps": [
+    "Flank steak, seared and sliced, instead of the pork.",
+    "Over rice as a bowl instead of tortillas.",
+    "Pressed oyster mushrooms, torn and crisped the same way, for a meat-free night."
+  ],
+  "leftovers": "Pack the crisped pork and the slaw separately and warm fresh tortillas for lunch; built tacos go soft.",
+  "linked_house_flavor": "charred-salsa-verde",
+  "linked_field_notes": [],
+  "linked_ingredients": [
+    "pork-shoulder",
+    "green-cabbage",
+    "navel-oranges"
+  ],
+  "sources": [
+    {
+      "title": "Pork Carnitas — America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/recipes/11132-pork-carnitas",
+      "note": "slow-cooked pork shoulder finished by browning it in its own fat"
+    },
+    {
+      "title": "Leftovers and Food Safety — USDA",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+      "note": "reheat leftovers to 165°F; cooked leftovers keep 3 to 4 days"
+    }
+  ],
+  "nutrition": {
+    "serving": "Half the recipe: four tacos with about 8 oz (raw weight) of the roast, slaw, and salsa verde.",
+    "excludes": "Nothing.",
+    "kcal": [
+      700,
+      900
+    ],
+    "protein": [
+      45,
+      50
+    ],
+    "carbs": [
+      60,
+      70
+    ],
+    "fat": [
+      30,
+      45
+    ],
+    "fiber": [
+      10,
+      10
+    ]
+  }
+}

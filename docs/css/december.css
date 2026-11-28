@@ -1,0 +1,16 @@
+/* Seasonal — december.css
+   December palette variables. These are the only values that change between editions.
+   All layout, typography, and component styles live in base.css. */
+
+:root {
+  --bg:       #e5e4dc;
+  --paper:    #f7f6f1;
+  --primary:  #1f4d3a;   /* tomatillo husk, deep */
+  --secondary:#9c3b26;   /* the pork's crust */
+  --accent:   #e8892b;   /* navel orange */
+  --ink:      #1f211e;
+  --muted:    #62645b;
+  --line:     #cfcdc2;
+  --cream:    #ebe5d3;   /* cabbage heart */
+  --dark:     #1d2620;   /* a December night */
+}

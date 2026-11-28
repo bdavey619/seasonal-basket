@@ -1,0 +1,96 @@
+{
+  "slug": "fish-veracruzana",
+  "name": "Fish Veracruz-style, with tomatoes, olives, capers, and chiles",
+  "display_name": "Fish Veracruz-style",
+  "kind": "Weeknight",
+  "time": "35 minutes",
+  "time_short": "35 min",
+  "yield": "Dinner tonight and a lunch",
+  "intro": "Pescado a la veracruzana, from Mexico's Gulf coast: white fish simmered under a lid in a quick, briny sauce of tomatoes, green olives, capers, pickled jalapeños, and oregano. Spanish ingredients, Mexican chiles, and one skillet.",
+  "needs": [
+    "1 lb firm white fish — rockfish, lingcod, or halibut — in two pieces",
+    "1 white onion, sliced",
+    "3 garlic cloves, sliced",
+    "1 can (14½ oz) diced tomatoes",
+    "⅓ cup pitted green olives, halved",
+    "2 tbsp capers, rinsed",
+    "2–3 pickled jalapeños, sliced, plus a splash of their brine",
+    "1 tsp dried oregano",
+    "2 tbsp olive oil",
+    "Salt",
+    "Rice: ¾ cup jasmine rice, for about 2 cups cooked"
+  ],
+  "steps": [
+    {
+      "cue": "Start",
+      "text": "Rinse the rice until the water runs clear and start it in the rice cooker. Salt the fish and leave it on a plate."
+    },
+    {
+      "cue": "6–8 min",
+      "text": "Heat the oil in the 12-inch skillet over medium and cook the onion until soft and just golden. Add the garlic for a minute."
+    },
+    {
+      "cue": "10 min",
+      "text": "Add the tomatoes, olives, capers, jalapeños and a splash of their brine, and the oregano. Simmer until it's thick enough to hold a line when you drag a spoon through it. Taste before salting: the olives and capers are salty."
+    },
+    {
+      "cue": "8–10 min",
+      "text": "Nestle the fish into the sauce and spoon some over the top. Cover and cook over medium-low until the thickest part flakes (the USDA's safe temperature is 145°F)."
+    },
+    {
+      "cue": "Finish",
+      "text": "Fish over rice, with plenty of the sauce."
+    }
+  ],
+  "how_it_works": "Lean white fish has little fat of its own, so it wants a sauce with big flavor around it, and gentle, covered heat so it poaches rather than dries. Olives, capers, and pickled chiles do the seasoning; a sauce this briny needs almost no salt.",
+  "swaps": [
+    "Salmon or black cod instead of white fish; it needs a few minutes less.",
+    "A fresh jalapeño instead of pickled, for more heat and less tang.",
+    "Shrimp, added for the last 3 to 4 minutes."
+  ],
+  "leftovers": "Keep the second piece with its sauce. Warm it gently, covered, in a small pan; the sauce protects it.",
+  "linked_house_flavor": null,
+  "linked_field_notes": [],
+  "linked_ingredients": [],
+  "sources": [
+    {
+      "title": "Mahi Mahi a la Veracruzana — Rick Bayless",
+      "url": "https://www.rickbayless.com/recipe/mahi-mahi-a-la-veracruzana",
+      "note": "a tomato sauce with olives, capers, and pickled jalapeños, fish simmered in it"
+    },
+    {
+      "title": "Fish Veracruz-Style — Saveur",
+      "url": "https://www.saveur.com/article/Recipes/Fish-Veracruz-Style",
+      "note": "the Gulf Coast sauce: tomatoes, capers, olives, oregano"
+    },
+    {
+      "title": "Safe Minimum Internal Temperature Chart — USDA",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "note": "fish is done at 145°F, or when it's opaque and flakes with a fork"
+    }
+  ],
+  "nutrition": {
+    "serving": "One piece of fish with half the sauce and about 1 cup cooked rice.",
+    "excludes": "Nothing.",
+    "kcal": [
+      600,
+      650
+    ],
+    "protein": [
+      45,
+      50
+    ],
+    "carbs": [
+      60,
+      70
+    ],
+    "fat": [
+      20,
+      20
+    ],
+    "fiber": [
+      5,
+      5
+    ]
+  }
+}

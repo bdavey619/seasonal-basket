@@ -1,0 +1,117 @@
+{
+  "slug": "pasta-e-fagioli",
+  "name": "Pasta e fagioli with pancetta and lacinato kale",
+  "display_name": "Pasta e fagioli",
+  "kind": "Make-ahead",
+  "time": "About 1 hour",
+  "time_short": "1 hr",
+  "yield": "About five big bowls",
+  "intro": "Italy's pasta and bean soup, the thick kind: pancetta rendered first, half the beans mashed into the broth so it turns creamy, a Parmesan rind for depth, ditalini cooked right in the pot, and lacinato kale stirred in at the end. The month's soup.",
+  "needs": [
+    "4 oz pancetta, diced",
+    "1 white onion, chopped",
+    "4 garlic cloves, sliced",
+    "1 can (14½ oz) whole tomatoes, crushed by hand",
+    "2 cans cannellini beans, drained",
+    "1 carton (4 cups) chicken stock, plus 2 cups water",
+    "A Parmesan rind, and grated Parmesan to serve",
+    "¾ cup ditalini or other small pasta",
+    "1 bunch lacinato kale, ribs removed, leaves sliced",
+    "1 tsp dried oregano",
+    "1 tbsp olive oil, plus more to serve",
+    "Salt, black pepper, and chile flakes"
+  ],
+  "steps": [
+    {
+      "cue": "6–8 min",
+      "text": "Cook the pancetta in the oil in the Dutch oven over medium until it's golden and the fat has rendered."
+    },
+    {
+      "cue": "8 min",
+      "text": "Add the onion and a pinch of salt and cook until soft. Add the garlic, oregano, and a pinch of chile flakes for the last minute."
+    },
+    {
+      "text": "Add the tomatoes and cook for a few minutes, stirring, until they thicken. Mash half the beans with a fork or a potato masher."
+    },
+    {
+      "cue": "20 min",
+      "text": "Add all the beans, the stock, water, and Parmesan rind, and simmer gently, partly covered, until it tastes rich."
+    },
+    {
+      "cue": "10 min",
+      "text": "Add the pasta and simmer, stirring now and then, until tender. If you're keeping most of the pot for the week, cook the pasta separately and add it to each bowl, so it doesn't swell in the fridge."
+    },
+    {
+      "cue": "3 min",
+      "text": "Stir in the kale until it wilts. Take out the rind and season with salt and pepper."
+    },
+    {
+      "cue": "To serve",
+      "text": "Grated Parmesan, black pepper, and a thread of olive oil on each bowl. Cool the rest quickly and refrigerate it within 2 hours."
+    }
+  ],
+  "how_it_works": "Mashing half the beans is what makes this a pasta e fagioli and not a brothy bean soup: their starch thickens the broth so every spoonful is creamy. Rendering the pancetta first seasons the whole pot, and the Parmesan rind adds depth that stock alone doesn't. It's the same method as November's minestrone, made thicker and simpler.",
+  "swaps": [
+    "Leave out the pancetta and start with more olive oil, for a meat-free pot.",
+    "Broccoli florets instead of the kale, in for the last 5 minutes.",
+    "Black beans instead of cannellini, if that's what's in the pantry."
+  ],
+  "leftovers": "It keeps four days in the fridge and three months in the freezer (without the pasta). It thickens as it sits; loosen it with water.",
+  "make_it_a_meal": "Two eggs cracked into the simmering bowl, lid on for four minutes, and an extra handful of Parmesan: the yolks thicken the broth.",
+  "linked_house_flavor": null,
+  "linked_field_notes": [],
+  "linked_ingredients": [
+    "lacinato-kale"
+  ],
+  "sources": [
+    {
+      "title": "Pasta e Fagioli — America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/recipes/11137-pasta-e-fagioli",
+      "note": "half the cannellini pureed to thicken the soup; ditalini cooked in the broth at the end"
+    },
+    {
+      "title": "Italian Pasta and Bean Soup (Pasta e Fagioli) — America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/cooksillustrated/recipes/52-italian-pasta-and-bean-soup-pasta-e-fagioli",
+      "note": "pancetta rendered first, the vegetables cooked in its fat; under an hour"
+    },
+    {
+      "title": "Leftovers and Food Safety — USDA",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+      "note": "refrigerate within 2 hours; 3 to 4 days in the fridge, 3 to 4 months frozen"
+    }
+  ],
+  "nutrition": {
+    "serving": "One of five big bowls (about 2 cups), with a little grated Parmesan.",
+    "excludes": "Bread.",
+    "kcal": [
+      350,
+      450
+    ],
+    "protein": [
+      20,
+      25
+    ],
+    "carbs": [
+      45,
+      55
+    ],
+    "fat": [
+      10,
+      15
+    ],
+    "fiber": [
+      10,
+      10
+    ],
+    "with_meal": {
+      "kcal": [
+        550,
+        650
+      ],
+      "protein": [
+        35,
+        40
+      ]
+    }
+  }
+}
