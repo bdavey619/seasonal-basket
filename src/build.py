@@ -437,7 +437,7 @@ def render_dishes(dishes, meals_by_slug, edition_slug, depth):
             {picture}
             <span class="dish-text">
               <span class="dish-meta">{e(meta)}</span>
-              <span class="dish-name">{e(meal['name'])}</span>
+              <span class="dish-name">{e(meal.get('display_name', meal['name']))}</span>
               <span class="dish-line">{e(d['line'])}</span>
             </span>
           </a>
@@ -546,7 +546,8 @@ def render_bring_home(bring_home, ingredients_data, featured, depth, ing_index_p
     # The rest of the shopping list, so nothing a meal calls for comes as a
     # surprise: what else to buy this month, and what's assumed at home.
     extra = "".join(
-        f'<p class="bring-home-extra"><span class="bring-home-extra-label">{e(label)}</span> {e(", ".join(items))}</p>'
+        f'<div class="bring-home-extra"><p class="bring-home-extra-label">{e(label)}</p>'
+        f'<ul class="bring-home-extra-list">{"".join(f"<li>{e(i)}</li>" for i in items)}</ul></div>'
         for label, items in (("Also buy", bring_home.get("also_buy")),
                              ("From your kitchen", bring_home.get("pantry")))
         if items)

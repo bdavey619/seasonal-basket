@@ -362,9 +362,11 @@ a.bring-home-row:hover .bring-home-name { color: var(--accent); }
   opacity: .8;
 }
 .bring-home-cost {
-  font-size: .8rem;
+  font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
+  font-size: .85rem;
+  line-height: 1.55;
   margin-top: 16px;
-  opacity: .7;
+  opacity: .85;
 }
 
 /* ─── Field notes ────────────────────────────────────── */
@@ -995,6 +997,7 @@ footer {
   .meal-way-more { margin-left: 16px; }
   .section { padding-top: 28px; }
   .meal-body { grid-template-columns: 1fr; }
+  .house-flavor-card-uses { grid-template-columns: 1fr; gap: 6px; }
   .meal-index-grid { grid-template-columns: 1fr; }
   .meal-variation { grid-template-columns: 1fr; gap: 2px; }
   .meal-variation-context { text-align: left; white-space: normal; }
@@ -1161,18 +1164,34 @@ footer {
 /* The rest of the shopping list, inside the basket card. */
 .bring-home-extra {
   font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
-  font-size: .82rem;
-  margin: 14px 0 0;
-  opacity: .85;
+  font-size: .85rem;
+  margin: 20px 0 0;
 }
-.bring-home-extra + .bring-home-extra { margin-top: 6px; }
+.bring-home-extra + .bring-home-extra { margin-top: 16px; }
 .bring-home-extra-label {
   font-size: .66rem;
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
   color: var(--accent);
-  margin-right: 8px;
+  margin: 0 0 8px;
+}
+/* One item per line, in two columns, so the list can be ticked off in the aisle. */
+.bring-home-extra-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  columns: 2;
+  column-gap: 20px;
+  opacity: .9;
+}
+@media (min-width: 900px) {
+  .bring-home-extra-list { columns: 4; }
+}
+.bring-home-extra-list li {
+  break-inside: avoid;
+  padding: 3px 0;
+  line-height: 1.35;
 }
 .bring-home-feeds {
   font-family: ui-sans-serif, system-ui, -apple-system, sans-serif;
