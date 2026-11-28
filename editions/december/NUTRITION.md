@@ -4,7 +4,7 @@ Per-serving estimates from the ingredient amounts in each recipe. Low/high value
 
 ## pernil-pork-shoulder
 
-Recipe makes 1 serving(s). **Serving:** One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, and salsa verde.  
+Recipe makes 1 serving(s). **Serving:** One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, the slaw, and salsa verde.  
 **Not included:** Nothing.
 
 | Ingredient (whole recipe) | grams | kcal | protein | carbs | fat | fiber |
@@ -16,8 +16,11 @@ Recipe makes 1 serving(s). **Serving:** One portion of the roast (an eighth: abo
 | rice, cooked | 158 | 205 | 4 | 45 | 0 | 1 |
 | black beans | 115–130 | 126–172 | 8–12 | 23–31 | 1 | 8–11 |
 | salsa verde | 60 | 17–21 | 1 | 3–4 | 0 | 1 |
-| **Per serving** | | **746–939** | **51–56** | **74–83** | **25–40** | **10–14** |
-| *Published (rounded)* | | 750–950 | 50–55 | 75–85 | 25–40 | 10–15 |
+| cabbage | 130–170 | 32–42 | 2–2 | 8–10 | 0 | 3–4 |
+| orange | 110–140 | 52–66 | 1 | 13–17 | 0 | 3–3 |
+| lemon or lime | 15 | 4–4 | 0 | 1 | 0 | 0 |
+| **Per serving** | | **834–1052** | **53–60** | **96–111** | **25–41** | **16–22** |
+| *Published (rounded)* | | 850–1050 | 55–60 | 95–110 | 25–40 | 15–20 |
 
 ## crispy-pork-tacos
 
@@ -79,12 +82,12 @@ Recipe makes 2 serving(s). **Serving:** Half the recipe: half the beef and brocc
 
 ## miso-black-cod
 
-Recipe makes 2 serving(s). **Serving:** One piece of fish with half the broccoli and about 1 cup cooked rice.  
+Recipe makes 2 serving(s). **Serving:** One piece of salmon or black cod with half the broccoli and about 1 cup cooked rice.  
 **Not included:** Nothing.
 
 | Ingredient (whole recipe) | grams | kcal | protein | carbs | fat | fiber |
 |---|---|---|---|---|---|---|
-| black cod | 454 | 885 | 61 | 0 | 69 | 0 |
+| salmon, farmed | 454 | 944 | 93 | 0 | 61 | 0 |
 | white miso | 25–45 | 50–99 | 2–6 | 6–16 | 1–3 | 1–2 |
 | mirin | 12–24 | 23–58 | 0 | 5–13 | 0 | 0 |
 | sugar | 4–8 | 15–31 | 0 | 4–8 | 0 | 0 |
@@ -92,9 +95,9 @@ Recipe makes 2 serving(s). **Serving:** One piece of fish with half the broccoli
 | neutral oil | 14 | 119 | 0 | 0 | 14 | 0 |
 | rice, cooked | 316–355 | 411–462 | 9–10 | 89–100 | 1 | 1 |
 | **Per serving** | | **820–934** | **42–60** | **65–83** | **39–44** | **6–8** |
-| *(rows above use Black cod)* | | | | | | |
-| **Black cod, per serving** | | 800–900 | 40–45 | 65–85 | 45–45 | |
+| *(rows above use Salmon)* | | | | | | |
 | **Salmon, per serving** | | 850–950 | 55–60 | 65–85 | 40–40 | |
+| **Black cod, per serving** | | 800–900 | 40–45 | 65–85 | 45–45 | |
 | *Published (rounded)* | | 800–950 | 40–60 | 65–85 | 40–45 | 5–10 |
 
 ## chicken-katsu

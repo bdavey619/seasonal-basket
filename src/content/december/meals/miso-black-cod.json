@@ -1,14 +1,14 @@
 {
   "slug": "miso-black-cod",
-  "name": "Miso-glazed black cod with charred broccoli and rice",
-  "display_name": "Miso black cod",
+  "name": "Miso-glazed salmon or black cod with charred broccoli and rice",
+  "display_name": "Miso-glazed salmon",
   "kind": "Weeknight",
-  "time": "25 minutes, plus a marinade of a few hours or overnight",
+  "time": "25 minutes, after a marinade started the night before",
   "time_short": "25 min",
   "yield": "Dinner tonight and a lunch",
-  "intro": "Black cod is rich, silky, local fish, and this is the way the best Japanese restaurants serve it: marinated in sweet white miso and mirin, then broiled until the glaze blisters and the flesh flakes into big, buttery pieces. Broccoli charred in the air fryer while it cooks.",
+  "intro": "Salmon or black cod marinated in sweet white miso and mirin, then broiled until the glaze blisters and the fish flakes into big, silky pieces — the way the best Japanese restaurants serve black cod. Start the marinade the night before; dinner itself takes 25 minutes. Broccoli chars in the air fryer while it cooks.",
   "needs": [
-    "1 lb black cod (sablefish) or salmon, skin on, in two pieces",
+    "1 lb salmon, or black cod (sablefish) from the fish market, skin on, in two pieces",
     "¼ cup white miso",
     "2 tbsp mirin",
     "1 tbsp sugar",
@@ -19,8 +19,8 @@
   ],
   "steps": [
     {
-      "cue": "4 hrs to overnight",
-      "text": "Stir the miso, mirin, and sugar into a smooth paste. Pat the fish dry, coat it all over, and refrigerate it covered. Longer is better, up to a day."
+      "cue": "The night before",
+      "text": "Stir the miso, mirin, and sugar into a smooth paste. Pat the fish dry, coat it all over, and refrigerate it covered. Overnight is best; at least 4 hours, up to a day."
     },
     {
       "cue": "Start",
@@ -32,7 +32,7 @@
     },
     {
       "cue": "Broil",
-      "text": "Heat the broiler with a rack about 6 inches below it. Wipe most of the marinade off the fish (it burns), and set it skin-side down on a foil-lined sheet pan."
+      "text": "Turn on the hood fan and crack a window: the glaze smokes a little. Heat the broiler with a rack about 6 inches below it. Wipe most of the marinade off the fish (it burns), and set it skin-side down on a foil-lined sheet pan."
     },
     {
       "cue": "8–12 min",
@@ -43,11 +43,11 @@
       "text": "Fish over rice, the broccoli beside it."
     }
   ],
-  "how_it_works": "Miso's salt and sugar season the fish all the way through while it marinates, and the sugars caramelize fast under the broiler, so the top blisters before the inside can dry out. Black cod is so rich in fat that it stays silky even a little past done. Wiping off the extra marinade keeps the glaze from burning before the fish cooks.",
+  "how_it_works": "Miso's salt and sugar season the fish all the way through while it marinates, and the sugars caramelize fast under the broiler, so the top blisters before the inside can dry out. Salmon and black cod are both rich enough to stay silky even a little past done; black cod is richer still, and worth it when the fish market has it. Wiping off the extra marinade keeps the glaze from burning before the fish cooks.",
   "swaps": [
-    "Salmon instead of black cod; it costs less and needs a minute or two less.",
-    "Boneless chicken thighs in the same glaze, broiled until 175°F.",
-    "Cabbage wedges, charred in the air fryer, instead of broccoli."
+    "Black cod instead of salmon, when the fish market has it: richer, silkier, and pricier.",
+    "The air fryer at 400°F for 8–10 minutes instead of the broiler, to keep the smoke and the smell contained.",
+    "Boneless chicken thighs in the same glaze, broiled until 175°F."
   ],
   "leftovers": "Cook both pieces and keep one for lunch: flaked cold over rice with the broccoli. Don't reheat it.",
   "linked_house_flavor": null,
@@ -80,7 +80,7 @@
     }
   ],
   "nutrition": {
-    "serving": "One piece of fish with half the broccoli and about 1 cup cooked rice.",
+    "serving": "One piece of salmon or black cod with half the broccoli and about 1 cup cooked rice.",
     "excludes": "Nothing.",
     "kcal": [
       800,
@@ -104,25 +104,6 @@
     ],
     "variants": [
       {
-        "label": "Black cod",
-        "kcal": [
-          800,
-          900
-        ],
-        "protein": [
-          40,
-          45
-        ],
-        "carbs": [
-          65,
-          85
-        ],
-        "fat": [
-          45,
-          45
-        ]
-      },
-      {
         "label": "Salmon",
         "kcal": [
           850,
@@ -139,6 +120,25 @@
         "fat": [
           40,
           40
+        ]
+      },
+      {
+        "label": "Black cod",
+        "kcal": [
+          800,
+          900
+        ],
+        "protein": [
+          40,
+          45
+        ],
+        "carbs": [
+          65,
+          85
+        ],
+        "fat": [
+          45,
+          45
         ]
       }
     ]

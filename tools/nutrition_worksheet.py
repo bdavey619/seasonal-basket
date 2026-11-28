@@ -242,11 +242,12 @@ PAIRINGS_NOVEMBER = {
 
 DECEMBER = {
     "pernil-pork-shoulder": dict(
-        servings=1, serving="One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, and salsa verde.",
+        servings=1, serving="One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, the slaw, and salsa verde.",
         excludes="Nothing.",
         # Entered as one serving. About a third of the shoulder's fat renders out; some of it goes back on as juices.
         items=[("pork shoulder", 227), ("fat poured off", (-14, -8)), ("olive oil", 0.25 * TBSP_OIL), ("orange", 30),
-               ("rice, cooked", 158), ("black beans", (115, 130)), ("salsa verde", 60)]),
+               ("rice, cooked", 158), ("black beans", (115, 130)), ("salsa verde", 60),
+               ("cabbage", (130, 170)), ("orange", (110, 140)), ("lemon or lime", 15)]),
     "crispy-pork-tacos": dict(
         servings=2, serving="Half the recipe: four tacos with about 8 oz (raw weight) of the roast, slaw, and salsa verde.",
         excludes="Nothing.",
@@ -263,9 +264,9 @@ DECEMBER = {
         items=[("flank steak", 454), ("broccoli", (400, 454)), ("oyster sauce", 54), ("soy sauce", 21), ("sugar", 13), ("cornstarch", 6),
                ("neutral oil", (2.5 * TBSP_OIL, 3 * TBSP_OIL)), ("rice, cooked", (316, 355))]),
     "miso-black-cod": dict(
-        servings=2, serving="One piece of fish with half the broccoli and about 1 cup cooked rice.",
+        servings=2, serving="One piece of salmon or black cod with half the broccoli and about 1 cup cooked rice.",
         excludes="Nothing.",
-        variants={"Black cod": "black cod", "Salmon": "salmon, farmed"},
+        variants={"Salmon": "salmon, farmed", "Black cod": "black cod"},
         # Most of the marinade is wiped off before broiling; count a third to two thirds of it.
         items=[("rich fish", 454), ("white miso", (25, 45)), ("mirin", (12, 24)), ("sugar", (4, 8)), ("broccoli", (400, 454)),
                ("neutral oil", 1 * TBSP_OIL), ("rice, cooked", (316, 355))]),

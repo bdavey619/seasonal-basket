@@ -2,7 +2,7 @@
   "slug": "green-cabbage",
   "month": "December",
   "name": "Green cabbage",
-  "tile_uses": "The taco slaw, the chicken katsu",
+  "tile_uses": "The slaw for the roast and the tacos, the chicken katsu",
   "why_now": "Cabbage is a winter crop that sweetens in the cold. A small head costs almost nothing, keeps for weeks, and gives crunch to anything rich.",
   "how_to_choose": [
     "Heavy for its size",
@@ -10,7 +10,7 @@
     "Bright, not yellowing, outer leaves",
     "No cracks at the base"
   ],
-  "buy_this_much": "1 small head. A quarter for the slaw; the rest keeps for the katsu and lunches.",
+  "buy_this_much": "1 small head: a quarter for each slaw; the rest keeps for the katsu.",
   "price_note": "Sold by the head or the pound, and among the cheapest vegetables in the store.",
   "pairs_with_month": [
     "navel-oranges",
@@ -38,7 +38,7 @@
     "Shredded into the orange-lime slaw for the tacos",
     "Piled raw beside chicken katsu"
   ],
-  "weekend_use": "Shredded over chilaquiles for crunch.",
+  "weekend_use": "Orange-lime slaw beside the slow-roasted pork.",
   "storage": "Whole, in the fridge, for three weeks or more. Once cut, wrap the cut face and use it within a week.",
   "one_thing_to_learn": "Salt shredded cabbage a few minutes before you dress it: it softens a little and takes the dressing better, but stays crunchy.",
   "market_question": "Do you have a smaller head?"
