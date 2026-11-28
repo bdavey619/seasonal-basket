@@ -1,0 +1,45 @@
+{
+  "slug": "broccoli",
+  "month": "December",
+  "name": "Broccoli",
+  "tile_uses": "Beef and broccoli, the miso black cod",
+  "why_now": "Broccoli is a cool-season crop, and California grows most of the country's. Cold nights make it sweeter and the heads tighter; December's broccoli is as good as it gets.",
+  "how_to_choose": [
+    "Tight, dark green buds with no yellow",
+    "Firm stalks that snap, not bend",
+    "Heavy for its size",
+    "Cut ends that look fresh, not dried and hollow"
+  ],
+  "buy_this_much": "2 heads: one for the beef and broccoli, one for the black cod.",
+  "price_note": "Sold by the head or the pound. The stems are good to eat, so heads with long stems aren't a bad deal.",
+  "pairs_with_month": [
+    "lacinato-kale",
+    "navel-oranges"
+  ],
+  "pairs_with_staples": [
+    "rice",
+    "eggs"
+  ],
+  "flavor_paths": [
+    {
+      "name": "In the wok",
+      "description": "Steamed in a splash of water, then glazed with oyster sauce."
+    },
+    {
+      "name": "Charred",
+      "description": "400°F in the air fryer until the edges blacken."
+    },
+    {
+      "name": "In soup",
+      "description": "Florets into the pasta e fagioli for the last five minutes."
+    }
+  ],
+  "weekday_uses": [
+    "Steamed and stir-fried with flank steak in oyster sauce",
+    "Charred in the air fryer beside miso black cod"
+  ],
+  "weekend_use": "Charred and tossed into the pork fried rice.",
+  "storage": "In the fridge, unwashed, in a loose bag, for up to five days.",
+  "one_thing_to_learn": "Don't throw out the stem. Peel off the tough outside and slice the tender core; it cooks in the same time as the florets.",
+  "market_question": "Is this local?"
+}

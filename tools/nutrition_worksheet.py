@@ -6,7 +6,7 @@ estimates from the ingredient amounts written in the recipe, using low/high
 values per ingredient so uncertainty (fish choice, sausage brand, how much
 frying oil is eaten) shows up as a range instead of false precision.
 
-Run:  python3 tools/nutrition_worksheet.py <month>   (october, november)
+Run:  python3 tools/nutrition_worksheet.py <month>   (october, november, december)
 It writes editions/<month>/NUTRITION.md (the audit trail) and prints the
 rounded figures to copy into each meal's "nutrition" block. When a recipe's
 amounts change, update its entry here and re-run before publishing.
@@ -82,6 +82,24 @@ DB = {
     "neutral oil":     (None, dict(kcal=(884, 884), protein=(0, 0), carbs=(0, 0), fat=(100, 100), fiber=(0, 0)), "USDA: canola or vegetable oil (1 tbsp = 13.5 g)"),
     "chicken thigh, meat only": (None, dict(kcal=(121, 135), protein=(19.7, 19.7), carbs=(0, 0), fat=(4.1, 5.5), fiber=(0, 0)), "USDA: chicken thigh, meat only, raw (skin and bone removed: about 55–60% of bone-in weight)"),
     "chipotle in adobo": (None, dict(kcal=(40, 70), protein=(1.5, 2), carbs=(6, 10), fat=(1, 3), fiber=(3, 4)), "Labels: chipotle peppers in adobo sauce (brands vary)"),
+    "pork shoulder":   (None, dict(kcal=(210, 250), protein=(16.5, 17.5), carbs=(0, 0), fat=(15, 19), fiber=(0, 0)), "USDA: pork shoulder (Boston butt), lean and fat, raw"),
+    "flank steak":     (None, dict(kcal=(155, 192), protein=(20, 21.2), carbs=(0, 0), fat=(6, 10), fiber=(0, 0)), "USDA: beef flank steak, lean and fat, raw"),
+    "black cod":       (None, dict(kcal=(195, 195), protein=(13.4, 13.4), carbs=(0, 0), fat=(15.3, 15.3), fiber=(0, 0)), "USDA: sablefish, raw"),
+    "pancetta":        (None, dict(kcal=(330, 450), protein=(13, 16), carbs=(0, 1), fat=(30, 42), fiber=(0, 0)), "Labels: pancetta (brands vary)"),
+    "white miso":      (None, dict(kcal=(198, 220), protein=(10, 12.8), carbs=(25, 35), fat=(5, 6), fiber=(3, 5.4)), "USDA: miso; labels for white (shiro) miso, which runs sweeter"),
+    "mirin":           (None, dict(kcal=(190, 240), protein=(0.2, 0.3), carbs=(43, 54), fat=(0, 0), fiber=(0, 0)), "Labels: mirin / aji-mirin"),
+    "broccoli":        (None, dict(kcal=(34, 34), protein=(2.8, 2.8), carbs=(6.6, 6.6), fat=(0.4, 0.4), fiber=(2.6, 2.6)), "USDA: broccoli, raw"),
+    "cabbage":         (None, dict(kcal=(25, 25), protein=(1.3, 1.3), carbs=(5.8, 5.8), fat=(0.1, 0.1), fiber=(2.5, 2.5)), "USDA: cabbage, raw"),
+    "orange":          (None, dict(kcal=(47, 47), protein=(0.9, 0.9), carbs=(11.8, 11.8), fat=(0.1, 0.1), fiber=(2.4, 2.4)), "USDA: oranges, navel, raw"),
+    "onion":           (None, dict(kcal=(40, 40), protein=(1.1, 1.1), carbs=(9.3, 9.3), fat=(0.1, 0.1), fiber=(1.7, 1.7)), "USDA: onions, raw"),
+    "cornstarch":      (None, dict(kcal=(381, 381), protein=(0.3, 0.3), carbs=(91.3, 91.3), fat=(0.1, 0.1), fiber=(0.9, 0.9)), "USDA: cornstarch"),
+    "salsa verde":     (None, dict(kcal=(28, 35), protein=(0.9, 1.1), carbs=(5.5, 7), fat=(0.8, 1), fiber=(1.8, 2.2)), "Calculated from the December jar: tomatillos, onion, jalapeño, cilantro, lime, no oil"),
+    "flour":           (None, dict(kcal=(364, 364), protein=(10.3, 10.3), carbs=(76.3, 76.3), fat=(1, 1), fiber=(2.7, 2.7)), "USDA: all-purpose flour"),
+    "panko":           (None, dict(kcal=(380, 400), protein=(12, 13), carbs=(72, 80), fat=(2.5, 5), fiber=(2.5, 4)), "Labels: panko breadcrumbs"),
+    "ketchup":         (None, dict(kcal=(101, 112), protein=(1, 1.2), carbs=(25, 27.4), fat=(0.1, 0.1), fiber=(0.3, 0.3)), "USDA: ketchup"),
+    "worcestershire":  (None, dict(kcal=(78, 78), protein=(0, 0), carbs=(19.5, 19.5), fat=(0, 0), fiber=(0, 0)), "USDA: Worcestershire sauce"),
+    "green olives":    (None, dict(kcal=(145, 145), protein=(1, 1), carbs=(3.8, 3.8), fat=(15.3, 15.3), fiber=(3.3, 3.3)), "USDA: olives, pickled, green"),
+    "capers":          (None, dict(kcal=(23, 23), protein=(2.4, 2.4), carbs=(4.9, 4.9), fat=(0.9, 0.9), fiber=(3.2, 3.2)), "USDA: capers, canned"),
     "lemon or lime":   (None, dict(kcal=(25, 30), protein=(0.4, 0.6), carbs=(8, 10), fat=(0.2, 0.3), fiber=(0, 0.3)), "USDA: juice"),
 }
 
@@ -222,6 +240,51 @@ PAIRINGS_NOVEMBER = {
     "minestrone-sausage": [("egg", 50), ("sourdough", (60, 75)), ("parmesan", 10)],
 }
 
+DECEMBER = {
+    "pernil-pork-shoulder": dict(
+        servings=1, serving="One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, and salsa verde.",
+        excludes="Nothing.",
+        # Entered as one serving. About a third of the shoulder's fat renders out; some of it goes back on as juices.
+        items=[("pork shoulder", 227), ("fat poured off", (-14, -8)), ("olive oil", 0.25 * TBSP_OIL), ("orange", 30),
+               ("rice, cooked", 158), ("black beans", (115, 130)), ("salsa verde", 60)]),
+    "crispy-pork-tacos": dict(
+        servings=2, serving="Half the recipe: four tacos with about 8 oz (raw weight) of the roast, slaw, and salsa verde.",
+        excludes="Nothing.",
+        items=[("pork shoulder", 454), ("fat poured off", (-28, -16)), ("neutral oil", 1 * TBSP_OIL), ("corn tortilla", 8 * 26),
+               ("cabbage", (130, 170)), ("orange", (110, 140)), ("lemon or lime", 30), ("onion", 55), ("salsa verde", 120)]),
+    "pasta-e-fagioli": dict(
+        servings=5, serving="One of five big bowls (about 2 cups), with a little grated Parmesan.",
+        excludes="Bread.",
+        items=[("pancetta", 113), ("olive oil", 1 * TBSP_OIL), ("onion", 150), ("canned tomatoes", 411), ("white beans", (480, 510)),
+               ("chicken stock", 946), ("pasta, dry", (125, 140)), ("kale", (150, 200)), ("parmesan", (30, 45))]),
+    "beef-and-broccoli": dict(
+        servings=2, serving="Half the recipe: half the beef and broccoli, with about 1 cup cooked rice.",
+        excludes="Nothing.",
+        items=[("flank steak", 454), ("broccoli", (400, 454)), ("oyster sauce", 54), ("soy sauce", 21), ("sugar", 13), ("cornstarch", 6),
+               ("neutral oil", (2.5 * TBSP_OIL, 3 * TBSP_OIL)), ("rice, cooked", (316, 355))]),
+    "miso-black-cod": dict(
+        servings=2, serving="One piece of fish with half the broccoli and about 1 cup cooked rice.",
+        excludes="Nothing.",
+        variants={"Black cod": "black cod", "Salmon": "salmon, farmed"},
+        # Most of the marinade is wiped off before broiling; count a third to two thirds of it.
+        items=[("rich fish", 454), ("white miso", (25, 45)), ("mirin", (12, 24)), ("sugar", (4, 8)), ("broccoli", (400, 454)),
+               ("neutral oil", 1 * TBSP_OIL), ("rice, cooked", (316, 355))]),
+    "chicken-katsu": dict(
+        servings=2, serving="Half the recipe: one cutlet (about 8 oz raw), cabbage, sauce, and about 1 cup cooked rice.",
+        excludes="Nothing.",
+        # Some of the flour, egg, and crumbs stay behind in the dishes.
+        items=[("chicken thigh, meat only", 454), ("flour", (25, 35)), ("egg", (50, 75)), ("panko", (60, 85)), ("neutral oil", (1.5 * TBSP_OIL, 2 * TBSP_OIL)),
+               ("cabbage", (130, 170)), ("ketchup", 51), ("worcestershire", 17), ("soy sauce", 5), ("sugar", 4), ("rice, cooked", (316, 355))]),
+    "fish-veracruzana": dict(
+        servings=2, serving="One piece of fish with half the sauce and about 1 cup cooked rice.",
+        excludes="Nothing.",
+        items=[("halibut", 454), ("onion", (150, 200)), ("canned tomatoes", 411), ("green olives", 45), ("capers", 18),
+               ("olive oil", 2 * TBSP_OIL), ("rice, cooked", (316, 355))]),
+}
+PAIRINGS_DECEMBER = {
+    "pasta-e-fagioli": [("egg", 100), ("parmesan", 10)],
+}
+
 NUTRIENTS = ["kcal", "protein", "carbs", "fat", "fiber"]
 
 
@@ -330,7 +393,8 @@ def main(month):
     print(json.dumps(summary, indent=1, ensure_ascii=False))
 
 
-MONTHS = {"october": (OCTOBER, PAIRINGS_OCTOBER), "november": (NOVEMBER, PAIRINGS_NOVEMBER)}
+MONTHS = {"october": (OCTOBER, PAIRINGS_OCTOBER), "november": (NOVEMBER, PAIRINGS_NOVEMBER),
+          "december": (DECEMBER, PAIRINGS_DECEMBER)}
 
 
 if __name__ == "__main__":

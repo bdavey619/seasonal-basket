@@ -14,7 +14,7 @@ After a year of reading Seasonal, a reader hasn't accumulated dozens of recipes.
 
 ## Current Status
 
-November is the current edition (published November 1). October, September, August, and July remain published and linked from the homepage archive; December is listed under "Next edition".
+November is the current edition (published November 1). December is built and committed as `status: "upcoming"` (noindex, listed under "Next edition"); set it to `published` on December 1. October, September, August, and July remain published and linked from the homepage archive.
 
 ## What We Know
 
@@ -187,6 +187,26 @@ November is the month San Diego's evenings turn: days still reach the mid to hig
 
 **November nutrition review.** Proteins: poultry, beef, pork, sausage, salmon, halibut, plus eggs, lentils, and white beans. Omega-3s: salmon over lentils. Legumes: lentils under the salmon, white beans in the minestrone and under the crisp chicken. Vegetables: two crucifers (cauliflower, Brussels sprouts), chard, leeks, fennel, green beans, tomatoes, carrots. Grains: farro in the leftovers bowls, plus rice, pasta, and sourdough. Enough to eat: every dinner carries about 45–80 g protein a serving. The farro bowls (about 1,000–1,350 kcal) and lomo saltado (about 950–1,200, fries and rice both) are the heaviest plates; the halibut is the lightest. Nutrition audit trail: `editions/november/NUTRITION.md`.
 
+## December — What the Edition Teaches
+
+December is San Diego's coldest month: mid-sixties by day, the forties at night, the first real rain. The edition answers with the slow roast — the plan's cut, method, and tool (boneless pork shoulder; slow roasting; the Dutch oven) — as one long weekend cook that feeds the week, with quick, bright weeknights around it (wok, broiler, air fryer, skillet).
+
+**The basket** is winter citrus and the cold-sweetened brassicas: navel oranges, broccoli, green cabbage, lacinato kale, and tomatillos for the jar, plus the pork shoulder.
+
+**The jar** is charred salsa verde: tomatillos, onion, jalapeños, and garlic blistered under the broiler, blended with cilantro, lime, and salt. July's charring technique on a different fruit, and the year's Mexican vocabulary deepening. Keeps about five days; make it on Sunday with the roast.
+
+**The meals** are seven dishes, then "Or cook by instinct". The suggested week (five dishes): slow-roasted pork shoulder with orange, lime, garlic, and oregano (pernil; the weekend dish — overnight marinade, 325°F covered 2 hours then uncovered to about 195°F); crispy pork tacos with salsa verde and orange-cabbage slaw (the leftovers dish); pasta e fagioli with pancetta and lacinato kale (the one soup, the make-ahead); beef and broccoli with flank steak velveted in baking soda (wok); and miso-glazed black cod or salmon under the broiler with air-fried broccoli. Also this month: air-fryer chicken katsu with cabbage, and fish Veracruz-style (rockfish, lingcod, or halibut with tomatoes, olives, capers, pickled jalapeños). Four flavors: salsa verde; orange, lime, garlic, and oregano; white miso and mirin; oyster sauce, garlic, and ginger. Meat-free versions in swaps (pressed oyster mushrooms in the stir-fry and tacos; the soup without pancetta).
+
+**Balance check.** Two long cooks in the Dutch oven (the roast and the soup); everything else under about 40 minutes. Cuisines: Puerto Rican, Mexican (twice), Italian, Chinese-American, Japanese (twice). No vegetable in more than two dishes. Crisp and bright against the rich roast: crisped tacos, katsu, the wok, the broiler, salsa verde. Pasta e fagioli and beef and broccoli come from the reader's list of dishes to try; Kenji's baking-soda velveting is the field note.
+
+**The proteins** are pork shoulder (the cut; *fat and collagen are the point: hours of low heat make it soft, then it crisps*), flank steak (*lean and grainy, tender only sliced thin across the grain and cooked fast*), black cod or salmon (*rich fish wants something sweet and salty to caramelize on it*), white fish (*lean fish wants a sharp, briny sauce around it*), and boneless chicken thighs (*stay juicy under a crisp crust*). Pancetta seasons the soup. Pork leads December; it supported in October (tenderloin) and November (ground pork, sausage), never led.
+
+**Shopping.** One simple list for the five-dish week: six dinners and most lunches. Produce: 6 navel oranges, 2 heads broccoli, 1 lb tomatillos, 1 small green cabbage, 1 bunch lacinato kale, 2 white onions, 2 jalapeños, 4 limes, cilantro, ginger, 3 apples (11 rows). Proteins: 4 lbs boneless pork shoulder, 1 lb flank steak, 1 lb black cod (or salmon), 4 oz pancetta. Also buy: white miso, mirin, cornstarch, dried oregano, ground cumin, cannellini and black beans, canned tomatoes, chicken stock, small pasta, Parmesan, corn tortillas, dried hibiscus. Soy, oyster sauce, cinnamon, and brown sugar carry over from November's list into "From your kitchen". Price sheet used (November 2026, rounded, estimates): boneless pork shoulder $3–5/lb; flank steak $10–14/lb; black cod $20–30/lb at the fish market (salmon $14–18/lb); pancetta about $6 for 4 oz; most produce $1–4 an item. The week: about $85–125, typically ~$105, plus ~$35 the first week for miso, mirin, Parmesan, and spices.
+
+**The drink** is ponche navideño (hibiscus, apple, orange, cinnamon, dark brown sugar, served hot), named for Barrio Logan. The posadas are the local ritual it nods to.
+
+**December nutrition review.** Proteins: pork, beef, an oily fish (black cod or salmon), a white fish, chicken, plus eggs and beans. Omega-3s: black cod (or salmon). Legumes: cannellini in the soup, black beans with the roast. Greens and crucifers: broccoli in two dishes, cabbage in two, kale in the soup. Grains and carbohydrates: rice, corn tortillas, pasta; no whole grain this month beyond the tortillas (a reason, not a gap: the dishes don't want one). Color: orange (oranges), green (broccoli, kale, tomatillos), red (tomatoes, hibiscus). Enough to eat: dinners run about 40–65 g protein a serving; pasta e fagioli is the light one (about 350–450 kcal a bowl, 550–650 with eggs) and carries a "Make it a meal" line. Nutrition audit trail: `editions/december/NUTRITION.md`.
+
 ## Protein Log
 
 Which proteins each edition led with. No protein leads two months in a row; eggs and beans don't count. July through September were first published on the staples (chicken thighs, ground beef or turkey, salmon) every month, then reworked onto this framework.
@@ -198,6 +218,7 @@ Which proteins each edition led with. No protein leads two months in a row; eggs
 | September | Mahi-mahi (the cut), ground beef, boneless chicken thighs |
 | October | Rockfish (the cut), chicken sausage, pork tenderloin, salmon or yellowtail from the fish market (replaced ground lamb) |
 | November | Bone-in chicken thighs (the cut), sirloin, ground pork, Italian sausage, salmon, halibut (or lingcod or rockfish) |
+| December | Boneless pork shoulder (the cut), flank steak, black cod (or salmon), white fish (rockfish, lingcod, or halibut), boneless chicken thighs, pancetta |
 
 ## The Year's Cuts, Methods, and Tools (draft)
 
@@ -218,7 +239,7 @@ Each month should build on the last: gentle heat (July), salt-and-rest (August),
 
 ## Next Milestone
 
-Begin December: pork shoulder, slow roasting, the Dutch oven or a roasting pan, if the plan still fits the weather. Don't repeat November's lead proteins; keep an oily fish in the month (November's is salmon). Use nutritional variety as inspiration from the start — Keep five weeknight dinners and one simple shopping list.
+Publish December on December 1 (set `status` to `published`, rebuild), after the reader's review. Then begin January: a whole chicken, roasting with a pan sauce, cast iron or a roasting pan, with citrus season. Chicken supported in December (katsu) but didn't lead, so it can lead January. Kimchi jjigae (pork belly, tofu, no sesame) is penciled in for January from the reader's list. Keep an oily fish in the month, five weeknight dinners, one simple list, and run the balance check.
 
 ## Development Handoff Goal
 

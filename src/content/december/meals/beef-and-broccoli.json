@@ -1,0 +1,111 @@
+{
+  "slug": "beef-and-broccoli",
+  "name": "Beef and broccoli with oyster sauce, garlic, and ginger",
+  "display_name": "Beef and broccoli",
+  "kind": "Weeknight",
+  "time": "30 minutes, with the rice cooker going",
+  "time_short": "30 min",
+  "yield": "Dinner tonight and a lunch",
+  "intro": "The Chinese-American takeout classic, done properly in the wok: flank steak sliced thin and velveted with a pinch of baking soda so it stays tender, seared in batches, then tossed with crisp-tender broccoli in a glossy oyster sauce with garlic and ginger.",
+  "needs": [
+    "1 lb flank steak",
+    "¼ tsp baking soda",
+    "1 head broccoli (about 1 lb), in bite-size florets, the stem peeled and sliced",
+    "3 garlic cloves, minced",
+    "1 tbsp grated ginger",
+    "3 tbsp oyster sauce",
+    "1 tbsp soy sauce, plus 1 tsp for the beef",
+    "1 tbsp dark brown sugar",
+    "2 tsp cornstarch",
+    "3 tbsp neutral oil (canola or vegetable, not peanut)",
+    "Rice: ¾ cup jasmine rice, for about 2 cups cooked"
+  ],
+  "steps": [
+    {
+      "cue": "Start",
+      "text": "Rinse the rice until the water runs clear and start it in the rice cooker."
+    },
+    {
+      "cue": "15 min",
+      "text": "Slice the flank with the grain into 2-inch-wide strips, then across the grain into ¼-inch slices. Toss with the baking soda, 1 tsp soy sauce, and 1 tsp cornstarch, and leave it while you do the rest."
+    },
+    {
+      "text": "Whisk the oyster sauce, 1 tbsp soy sauce, brown sugar, the remaining cornstarch, and ½ cup water."
+    },
+    {
+      "cue": "3 min",
+      "text": "Heat the wok over high until it smokes. Add 1 tbsp oil and the broccoli, toss for a minute, then add ¼ cup water and cover until it's bright green and crisp-tender. Tip it out onto a plate."
+    },
+    {
+      "cue": "2 min a batch",
+      "text": "Wipe the wok dry and heat it until smoking again. Add 1 tbsp oil and half the beef in one layer; leave it for a minute to brown, then toss until just cooked. Move it to the plate and repeat."
+    },
+    {
+      "cue": "30 sec",
+      "text": "Add the last of the oil, the garlic, and the ginger and stir until fragrant."
+    },
+    {
+      "cue": "1 min",
+      "text": "Stir the sauce, pour it in, and let it bubble until glossy. Return the beef and broccoli and toss until everything is coated."
+    },
+    {
+      "cue": "Finish",
+      "text": "Over rice, with the sauce spooned over."
+    }
+  ],
+  "how_it_works": "Baking soda raises the surface pH of the beef, so its proteins can't tighten as much in the heat: that's the velvety texture of good takeout. Slicing across the grain makes the lean, fibrous flank tender to bite. The broccoli steams in the wok first, so it's done before the beef goes in, and the cornstarch thickens the sauce into a glaze.",
+  "swaps": [
+    "Sirloin instead of flank; slice it the same way.",
+    "Pressed oyster mushrooms in place of the beef, for a meat-free night: 1 lb, seared under a weight in the cast iron, torn into strips, and added with the broccoli.",
+    "Cabbage, cut into squares, instead of broccoli."
+  ],
+  "leftovers": "Pack the second portion over rice before you sit down. It reheats in a hot pan in two minutes.",
+  "linked_house_flavor": null,
+  "linked_field_notes": [
+    "a-pinch-of-baking-soda"
+  ],
+  "linked_ingredients": [
+    "broccoli"
+  ],
+  "sources": [
+    {
+      "title": "Beef and Broccoli Stir-Fry — America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/cookscountry/recipes/10573-beef-and-broccoli-stir-fry",
+      "note": "flank steak tossed with a little baking soda and left 15 to 30 minutes before stir-frying"
+    },
+    {
+      "title": "Beef with Broccoli, from J. Kenji López-Alt's The Wok — Food Gal",
+      "url": "https://www.foodgal.com/2022/04/the-only-beef-with-broccoli-recipe-youll-ever-need/",
+      "note": "Kenji's beef and broccoli: baking soda to tenderize, beef seared in batches, broccoli cooked first"
+    },
+    {
+      "title": "Safe Minimum Internal Temperature Chart — USDA",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "note": "whole cuts of beef are safe at 145°F; thin slices get there in seconds"
+    }
+  ],
+  "nutrition": {
+    "serving": "Half the recipe: half the beef and broccoli, with about 1 cup cooked rice.",
+    "excludes": "Nothing.",
+    "kcal": [
+      850,
+      1000
+    ],
+    "protein": [
+      55,
+      60
+    ],
+    "carbs": [
+      70,
+      80
+    ],
+    "fat": [
+      30,
+      45
+    ],
+    "fiber": [
+      5,
+      5
+    ]
+  }
+}

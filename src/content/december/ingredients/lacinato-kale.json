@@ -1,0 +1,43 @@
+{
+  "slug": "lacinato-kale",
+  "month": "December",
+  "name": "Lacinato kale",
+  "tile_uses": "The pasta e fagioli, the fried rice",
+  "why_now": "Kale is at its best after the first cold nights, when it turns sweeter and more tender. Lacinato — the dark, bumpy kind — cooks fast and holds up in soup.",
+  "how_to_choose": [
+    "Dark, firm leaves without yellowing",
+    "Stems that snap",
+    "No wilted or slimy leaves in the middle of the bunch"
+  ],
+  "buy_this_much": "1 bunch: the soup, and the weekend fried rice.",
+  "price_note": "Sold by the bunch.",
+  "pairs_with_month": [
+    "broccoli",
+    "pork-shoulder"
+  ],
+  "pairs_with_staples": [
+    "eggs",
+    "beans"
+  ],
+  "flavor_paths": [
+    {
+      "name": "In soup",
+      "description": "Sliced and stirred in for the last few minutes."
+    },
+    {
+      "name": "In the wok",
+      "description": "Torn into fried rice with pork and egg."
+    },
+    {
+      "name": "With beans",
+      "description": "Wilted into warm black beans with garlic."
+    }
+  ],
+  "weekday_uses": [
+    "Stirred into the pasta e fagioli at the end"
+  ],
+  "weekend_use": "Torn into pork fried rice in the wok.",
+  "storage": "In the fridge, wrapped loosely in a damp towel in a bag, for up to five days.",
+  "one_thing_to_learn": "Strip the leaves off the ribs by pulling your fingers along the stem. The ribs are tough; save them for soup or skip them.",
+  "market_question": "When was this picked?"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "pork-shoulder",
+  "month": "December",
+  "name": "Boneless pork shoulder (Boston butt)",
+  "tile_uses": "The weekend roast, the tacos, the fried rice, lunches",
+  "why_now": "There's nothing seasonal about pork. What changes in December is the weather and the calendar: the coldest weeks make an afternoon of oven heat welcome, and a slow-roasted shoulder is what much of Latin America cooks for Christmas. One roast feeds the whole week. This is the month's cut.",
+  "how_to_choose": [
+    "Well marbled, with a cap of white fat on one side",
+    "Pink to reddish meat, not gray",
+    "Tied or netted is fine; it holds its shape",
+    "Labeled \"Boston butt\" or \"pork shoulder\"; a \"picnic\" is the lower shoulder, often bone-in with skin"
+  ],
+  "buy_this_much": "4 lbs boneless: the weekend dinner, the tacos, and about five lunches.",
+  "price_note": "One of the cheapest cuts in the case, usually well under $5 a pound.",
+  "pairs_with_month": [
+    "navel-oranges",
+    "tomatillos",
+    "green-cabbage"
+  ],
+  "pairs_with_staples": [
+    "rice",
+    "beans"
+  ],
+  "flavor_paths": [
+    {
+      "name": "Slow-roasted",
+      "description": "Overnight in orange, lime, garlic, and oregano, then an afternoon at 325°F."
+    },
+    {
+      "name": "Crisped",
+      "description": "Pulled, then browned hard in its own fat in cast iron."
+    },
+    {
+      "name": "Fried rice",
+      "description": "With day-old rice, kale, and an egg in the wok."
+    }
+  ],
+  "weekday_uses": [
+    "Crisped for tacos with salsa verde and slaw",
+    "Over rice and black beans with salsa verde, for lunch"
+  ],
+  "weekend_use": "Marinated overnight and slow-roasted in the Dutch oven. The weekend dish.",
+  "storage": "In the coldest part of the fridge, in its wrapping, for up to three days. Cooked, in its juices, four days or three months frozen.",
+  "one_thing_to_learn": "Shoulder is done when it's tender, not when it's safe. It passes 145°F early and stays tough until its collagen melts, somewhere above 190°F.",
+  "market_question": "Do you have a boneless butt around four pounds?"
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "pernil-pork-shoulder",
+  "name": "Slow-roasted pork shoulder with orange, lime, garlic, and oregano",
+  "display_name": "Slow-roasted pork shoulder",
+  "kind": "Weekend",
+  "time": "About 4½ hours, almost all of it in the oven, plus an overnight marinade",
+  "time_short": "4½ hrs",
+  "yield": "Dinner tonight, the tacos, and lunches all week (about eight portions)",
+  "intro": "Pernil is the roast Puerto Rico makes for Christmas: a pork shoulder rubbed with a paste of garlic, oregano, and citrus, left overnight, then roasted low for an afternoon until it falls apart under a fork and the outside turns dark and crisp. One roast is the backbone of December's week.",
+  "needs": [
+    "4 lbs boneless pork shoulder (Boston butt), in one piece",
+    "8 garlic cloves",
+    "2 navel oranges — zest of one, juice of both — plus a third, in wedges, to serve",
+    "2 limes, juiced",
+    "1 tbsp dried oregano",
+    "2 tsp ground cumin",
+    "1 tbsp salt, plus more to taste",
+    "1 tsp black pepper",
+    "2 tbsp olive oil",
+    "Rice: ¾ cup jasmine rice, for about 2 cups cooked",
+    "1 can black beans, warmed with a little garlic",
+    "Salsa verde, to serve"
+  ],
+  "steps": [
+    {
+      "cue": "The night before",
+      "text": "Mash the garlic to a paste with the salt (a mortar or the flat of a knife), then stir in the oregano, cumin, pepper, orange zest, citrus juice, and oil. Pat the pork dry, cut shallow slashes into the fat, and rub the paste all over and into the slashes. Refrigerate it in the Dutch oven, covered, for 12 to 24 hours."
+    },
+    {
+      "cue": "325°F",
+      "text": "Heat the oven with a rack in the lower middle. Turn the pork fat-side up and add ½ cup water around it."
+    },
+    {
+      "cue": "2 hrs, covered",
+      "text": "Put the lid on and roast. The pork releases its juices and starts to soften."
+    },
+    {
+      "cue": "1½–2½ hrs, uncovered",
+      "text": "Take the lid off and keep roasting, basting once or twice, until the outside is deep mahogany and a fork twists in the thickest part with no resistance (about 195°F). Add a splash of water if the pot looks dry."
+    },
+    {
+      "cue": "30 min",
+      "text": "Let it rest in the pot. Start the rice now, and warm the beans."
+    },
+    {
+      "cue": "Finish",
+      "text": "Pull the pork into big pieces with two forks and toss them in the juices in the pot. Rice and beans on the plate, the pork over them with plenty of juice, salsa verde, and an orange wedge to squeeze over everything."
+    },
+    {
+      "cue": "To keep",
+      "text": "Pack the rest with its juices and fat within 2 hours. That's the tacos, the fried rice, and lunches."
+    }
+  ],
+  "how_it_works": "Shoulder is a hard-working muscle wound with fat and collagen; it's safe at 145°F but only turns tender after hours above about 190°F, when the collagen melts. The lid keeps it moist while that happens, and the uncovered stretch dries and browns the outside. Citrus, garlic, and oregano are the classic Caribbean answer to rich pork: sour against fat.",
+  "swaps": [
+    "Bone-in shoulder instead of boneless; add about an hour, and the bone pulls out clean when it's done.",
+    "Tortillas instead of rice and beans, with the cabbage slaw from the tacos.",
+    "Pressed oyster mushrooms with the black beans and rice, for a meat-free plate."
+  ],
+  "leftovers": "Refrigerated in its juices, the pork keeps four days and freezes for three months. Crisp it in a hot pan to bring it back.",
+  "linked_house_flavor": "charred-salsa-verde",
+  "linked_field_notes": [
+    "cook-it-past-done"
+  ],
+  "linked_ingredients": [
+    "pork-shoulder",
+    "navel-oranges"
+  ],
+  "sources": [
+    {
+      "title": "Pernil (Puerto Rican Slow-Roasted Pork Picnic Shoulder) — America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/cooksillustrated/recipes/16573-pernil-puerto-rican-slow-roasted-pork-picnic-shoulder",
+      "note": "garlic-oregano-citrus paste, marinated at least 12 hours, roasted at 325°F so the collagen has time to break down"
+    },
+    {
+      "title": "Pork Carnitas — America's Test Kitchen",
+      "url": "https://www.americastestkitchen.com/recipes/11132-pork-carnitas",
+      "note": "boneless pork butt in a Dutch oven at 300°F cooks evenly and browns at the edges"
+    },
+    {
+      "title": "Safe Minimum Internal Temperature Chart — USDA",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-temperature-chart",
+      "note": "pork is safe at 145°F; shoulder is cooked well past that, to about 195°F, to turn tender"
+    },
+    {
+      "title": "Leftovers and Food Safety — USDA",
+      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+      "note": "refrigerate within 2 hours; 3 to 4 days in the fridge, 2 to 3 months frozen"
+    }
+  ],
+  "nutrition": {
+    "serving": "One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, and salsa verde.",
+    "excludes": "Nothing.",
+    "kcal": [
+      750,
+      950
+    ],
+    "protein": [
+      50,
+      55
+    ],
+    "carbs": [
+      75,
+      85
+    ],
+    "fat": [
+      25,
+      40
+    ],
+    "fiber": [
+      10,
+      15
+    ]
+  }
+}

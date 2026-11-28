@@ -1,0 +1,45 @@
+{
+  "slug": "navel-oranges",
+  "month": "December",
+  "name": "Navel oranges",
+  "tile_uses": "The pork's marinade, the taco slaw, the ponche, mornings",
+  "why_now": "California's navel oranges start coming in from the inland groves in late November and are at their sweetest through winter. They're seedless and easy to peel, and the zest is as useful as the juice.",
+  "how_to_choose": [
+    "Heavy for their size: heavy means juicy",
+    "Firm, with a fine-textured peel",
+    "A small navel at the end; very large navels can mean a thick, pithy peel",
+    "A little green near the stem is fine; color doesn't mean ripeness"
+  ],
+  "buy_this_much": "6 for the week: three for the pork, one for the tacos, one for the ponche, one to eat.",
+  "price_note": "Sold loose or in bags. Bags are cheaper; check the bottom ones for soft spots.",
+  "pairs_with_month": [
+    "pork-shoulder",
+    "green-cabbage"
+  ],
+  "pairs_with_staples": [
+    "Greek yogurt",
+    "rice"
+  ],
+  "flavor_paths": [
+    {
+      "name": "Marinade",
+      "description": "Juice and zest with lime, garlic, and oregano, for pork."
+    },
+    {
+      "name": "In a slaw",
+      "description": "Chopped into shredded cabbage with lime and salt."
+    },
+    {
+      "name": "In a pot",
+      "description": "Sliced into the ponche with apples and cinnamon."
+    }
+  ],
+  "weekday_uses": [
+    "Chopped into the cabbage slaw for the tacos",
+    "In rounds over yogurt with cinnamon"
+  ],
+  "weekend_use": "Zested and juiced into the overnight marinade for the pork shoulder.",
+  "storage": "On the counter for a few days, or loose in the fridge for two to three weeks.",
+  "one_thing_to_learn": "Zest before you juice. Once an orange is cut, the peel is too floppy to grate.",
+  "market_question": "Are these from California?"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "green-cabbage",
+  "month": "December",
+  "name": "Green cabbage",
+  "tile_uses": "The taco slaw, the chicken katsu",
+  "why_now": "Cabbage is a winter crop that sweetens in the cold. A small head costs almost nothing, keeps for weeks, and gives crunch to anything rich.",
+  "how_to_choose": [
+    "Heavy for its size",
+    "Tight, squeaky leaves",
+    "Bright, not yellowing, outer leaves",
+    "No cracks at the base"
+  ],
+  "buy_this_much": "1 small head. A quarter for the slaw; the rest keeps for the katsu and lunches.",
+  "price_note": "Sold by the head or the pound, and among the cheapest vegetables in the store.",
+  "pairs_with_month": [
+    "navel-oranges",
+    "pork-shoulder"
+  ],
+  "pairs_with_staples": [
+    "rice",
+    "chicken thighs"
+  ],
+  "flavor_paths": [
+    {
+      "name": "Slaw",
+      "description": "Shredded thin with orange, lime, and salt."
+    },
+    {
+      "name": "Raw beside katsu",
+      "description": "As thin as you can cut it, ice cold."
+    },
+    {
+      "name": "Charred",
+      "description": "Wedges in the air fryer until the edges blacken."
+    }
+  ],
+  "weekday_uses": [
+    "Shredded into the orange-lime slaw for the tacos",
+    "Piled raw beside chicken katsu"
+  ],
+  "weekend_use": "Shredded over chilaquiles for crunch.",
+  "storage": "Whole, in the fridge, for three weeks or more. Once cut, wrap the cut face and use it within a week.",
+  "one_thing_to_learn": "Salt shredded cabbage a few minutes before you dress it: it softens a little and takes the dressing better, but stays crunchy.",
+  "market_question": "Do you have a smaller head?"
+}

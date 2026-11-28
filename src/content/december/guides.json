@@ -1,0 +1,30 @@
+{
+  "_note": "These are fictional recurring editorial characters who are part of Seasonal's voice. They are not real people and carry no real credentials, biographies, locations, employers, or factual claims about their lives. Each character represents a consistent way of noticing food and the season. Replace with verified real contributors before presenting the publication as journalism.",
+  "guides": [
+    {
+      "id": "jerome",
+      "name": "Jerome",
+      "role": "The market guide",
+      "philosophy": "A good market rewards patience.",
+      "voice": "Direct, welcoming, practical. Has a strong opinion about which lap to buy on.",
+      "notices": "What is at its peak this week versus what is being pushed. What the farmers themselves are eating.",
+      "assigned_ingredients": [
+        "pork-shoulder",
+        "navel-oranges",
+        "broccoli",
+        "tomatillos",
+        "green-cabbage",
+        "lacinato-kale"
+      ],
+      "quotes": {
+        "pork-shoulder": "Buy the ugly cut. The fat's the reason it's good.",
+        "navel-oranges": "Pick up two. Take the heavier one home.",
+        "broccoli": "Tight and green. Yellow means it's flowering, and it's bitter.",
+        "tomatillos": "Fill the husk. Shriveled inside a big husk, leave it.",
+        "green-cabbage": "Heavy as a bowling ball for its size. It'll keep a month.",
+        "lacinato-kale": "Cold makes it sweet. This is the month for it.",
+        "edition": "December's the month you buy one big thing and eat it all week."
+      }
+    }
+  ]
+}
