@@ -5,12 +5,12 @@
   "kind": "Weekend",
   "time": "About 4½ hours, plus an overnight marinade",
   "time_short": "4½ hrs",
-  "yield": "Dinner, the tacos, and a week of lunches",
+  "yield": "Dinner, the tacos, a few lunches, and half for the freezer",
   "intro": "Pernil is the roast Puerto Rico makes for Christmas: a pork shoulder rubbed with a paste of garlic, oregano, and citrus, left overnight, then roasted low for an afternoon until it falls apart under a fork and the outside turns dark and crisp. One roast is the backbone of December's week.",
   "needs": [
     "4 lbs boneless pork shoulder (Boston butt), in one piece",
     "8 garlic cloves",
-    "2 navel oranges — zest of one, juice of both — plus a third, in wedges, to serve",
+    "2 navel oranges — zest of one, juice of both — plus a third for the slaw",
     "2 limes, juiced",
     "1 tbsp dried oregano",
     "2 tsp ground cumin",
@@ -19,6 +19,7 @@
     "2 tbsp olive oil",
     "Rice: ¾ cup jasmine rice, for about 2 cups cooked",
     "1 can black beans, warmed with a little garlic",
+    "¼ small head green cabbage, shredded thin, and ½ lime, for the slaw",
     "Salsa verde, to serve"
   ],
   "steps": [
@@ -40,15 +41,15 @@
     },
     {
       "cue": "30 min",
-      "text": "Let it rest in the pot. Start the rice now, and warm the beans."
+      "text": "Let it rest in the pot. Start the rice, and warm the beans. Make the slaw: zest a little of the third orange over the cabbage, cut away the peel and chop the fruit into it, then add the lime juice and a good pinch of salt."
     },
     {
       "cue": "Finish",
-      "text": "Pull the pork into big pieces with two forks and toss them in the juices in the pot. Rice and beans on the plate, the pork over them with plenty of juice, salsa verde, and an orange wedge to squeeze over everything."
+      "text": "Pull the pork into big pieces with two forks and toss them in the juices in the pot. Rice and beans on the plate, the pork over them with plenty of juice, salsa verde, and the slaw beside it."
     },
     {
       "cue": "To keep",
-      "text": "Pack the rest with its juices and fat within 2 hours. That's the tacos, the fried rice, and lunches."
+      "text": "Within 2 hours, freeze half the pork with its juices in flat bags — that's an easy January dinner. Refrigerate the rest for the tacos, the fried rice, and a few lunches."
     }
   ],
   "how_it_works": "Shoulder is a hard-working muscle wound with fat and collagen; it's safe at 145°F but only turns tender after hours above about 190°F, when the collagen melts. The lid keeps it moist while that happens, and the uncovered stretch dries and browns the outside. Citrus, garlic, and oregano are the classic Caribbean answer to rich pork: sour against fat.",
@@ -57,14 +58,15 @@
     "Tortillas instead of rice and beans, with the cabbage slaw from the tacos.",
     "Pressed oyster mushrooms with the black beans and rice, for a meat-free plate."
   ],
-  "leftovers": "Refrigerated in its juices, the pork keeps four days and freezes for three months. Crisp it in a hot pan to bring it back.",
+  "leftovers": "Half goes straight into the freezer (three months). The rest keeps four days in the fridge in its juices; crisp it in a hot pan to bring it back.",
   "linked_house_flavor": "charred-salsa-verde",
   "linked_field_notes": [
     "cook-it-past-done"
   ],
   "linked_ingredients": [
     "pork-shoulder",
-    "navel-oranges"
+    "navel-oranges",
+    "green-cabbage"
   ],
   "sources": [
     {
@@ -89,27 +91,27 @@
     }
   ],
   "nutrition": {
-    "serving": "One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, and salsa verde.",
+    "serving": "One portion of the roast (an eighth: about 8 oz raw, 5 oz cooked) with 1 cup cooked rice, half a can of black beans, the slaw, and salsa verde.",
     "excludes": "Nothing.",
     "kcal": [
-      750,
-      950
+      850,
+      1050
     ],
     "protein": [
-      50,
-      55
+      55,
+      60
     ],
     "carbs": [
-      75,
-      85
+      95,
+      110
     ],
     "fat": [
       25,
       40
     ],
     "fiber": [
-      10,
-      15
+      15,
+      20
     ]
   }
 }

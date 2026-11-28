@@ -5,7 +5,7 @@
   "edition_number": 6,
   "status": "upcoming",
   "base_url": "https://bdavey.co/seasonal-basket",
-  "opening_note": "December is San Diego's coldest month, which here means the mid-sixties by day, the forties at night, and the first real rain. It's the month for one long cook: a pork shoulder in the oven for an afternoon, enough to feed the whole week. Navel oranges come in from inland groves, and broccoli, cabbage, and kale are at their sweetest after a cold night. Around the shoulder, the weeknights stay quick and bright — a wok, the broiler, a skillet of salsa verde. Everything below comes from one store and a fish market.",
+  "opening_note": "December is San Diego's coldest month, which here means the mid-sixties by day, the forties at night, and the first real rain. It's the month for one long cook: a pork shoulder in the oven for an afternoon, enough to feed the week with half left for the freezer. Navel oranges come in from inland groves, and broccoli, cabbage, and kale are at their sweetest after a cold night. Around the shoulder, the weeknights stay quick and bright — a wok, the broiler, a skillet of salsa verde. Everything below comes from one store and a fish market.",
   "thesis": "Keep the meal. Change the season.",
   "palette": {
     "background": "#e5e4dc",
@@ -29,13 +29,13 @@
   ],
   "bring_home": {
     "heading": "This is what I'd bring home.",
-    "feeds": "Enough for one good week: the weekend pork shoulder and the tacos it leads to, a pot of pasta e fagioli, beef and broccoli, and miso black cod — six dinners and most lunches for one big appetite.",
+    "feeds": "Enough for one good week: the weekend pork shoulder and the tacos it leads to, a pot of pasta e fagioli, beef and broccoli, and miso-glazed salmon — six dinners and most lunches for one big appetite, with half the pork saved in the freezer.",
     "items": [
       {
         "slug": "navel-oranges",
         "name": "Navel oranges",
         "qty": "6",
-        "note": "Three for the pork, one for the tacos, one for the ponche, one to eat."
+        "note": "Two for the pork, one each for the two slaws, one for the ponche, one to eat."
       },
       {
         "slug": "broccoli",
@@ -53,7 +53,7 @@
         "slug": "green-cabbage",
         "name": "Green cabbage",
         "qty": "1 small head",
-        "note": "For the taco slaw. The rest keeps for weeks."
+        "note": "For the slaw, beside the roast and in the tacos."
       },
       {
         "slug": "lacinato-kale",
@@ -73,8 +73,8 @@
       },
       {
         "name": "Limes",
-        "qty": "4",
-        "note": "Two for the pork, one each for the salsa and the tacos."
+        "qty": "5",
+        "note": "Two for the pork, one each for the salsa and the two slaws."
       },
       {
         "name": "Cilantro",
@@ -97,7 +97,7 @@
         "slug": "pork-shoulder",
         "name": "Boneless pork shoulder",
         "qty": "4 lbs",
-        "uses": "The weekend roast, then the tacos and lunches all week"
+        "uses": "The weekend roast, the tacos, a few lunches; half goes in the freezer"
       },
       {
         "name": "Flank steak",
@@ -105,9 +105,9 @@
         "uses": "Beef and broccoli, and a lunch"
       },
       {
-        "name": "Black cod (or salmon)",
+        "name": "Salmon (or black cod)",
         "qty": "1 lb",
-        "uses": "Miso black cod, and a lunch"
+        "uses": "Miso-glazed salmon, and a lunch"
       },
       {
         "name": "Pancetta",
@@ -147,7 +147,7 @@
       "salt",
       "black pepper"
     ],
-    "cost_note": "This week's list runs about $85–125 at a well-stocked supermarket and the fish market, typically around $105. Black cod is the biggest line; salmon costs less and works the same way. The first week adds about $35 for miso, mirin, Parmesan, and spices that last the month. Soy, oyster sauce, cinnamon, and brown sugar carry over from November. Everything in this edition is on these lines or on a dish's own page — nothing else to buy.",
+    "cost_note": "This week's list runs about $80–120 at a well-stocked supermarket and the fish market, typically around $100 with salmon; black cod adds about $10. The first week adds about $35 for miso, mirin, Parmesan, and spices that last the month. Soy, oyster sauce, cinnamon, and brown sugar carry over from November. Half the pork goes in the freezer, so next week's list skips it. Everything in this edition is on these lines or on a dish's own page — nothing else to buy.",
     "swap_note": "Cooking something else this week — the chicken katsu or the fish Veracruz-style? Each dish's page lists exactly what it needs."
   },
   "staples": [
@@ -183,7 +183,7 @@
     {
       "slug": "ask-for-black-cod",
       "name": "Ask for black cod.",
-      "body": "Black cod isn't cod. It's sablefish, from deep, cold water off the California coast, and it's so rich it's almost impossible to overcook. Local boats land it all year, so a fish market will often have it when the supermarket doesn't. If they're out, salmon takes the same marinade and the same broiler."
+      "body": "Black cod isn't cod. It's sablefish, from deep, cold water off the California coast, and it's so rich it's almost impossible to overcook. Local boats land it all year, so a fish market will often have it when the supermarket doesn't. Salmon is the everyday choice for the miso glaze; black cod is the upgrade, when it's in."
     },
     {
       "slug": "a-full-husk",
@@ -329,9 +329,9 @@
         "moves": [
           {
             "lead": "Broil",
-            "text": "Black cod or salmon in a miso glaze, a few inches under the broiler until it blisters.",
+            "text": "Salmon or black cod in a miso glaze, marinated overnight, a few inches under the broiler until it blisters.",
             "dish": "miso-black-cod",
-            "dish_label": "Miso black cod"
+            "dish_label": "Miso salmon"
           },
           {
             "lead": "Simmer",
@@ -398,7 +398,7 @@
   "dishes": [
     {
       "slug": "pernil-pork-shoulder",
-      "line": "December's lesson: an afternoon in a low oven. Leftovers become the tacos and the week's lunches.",
+      "line": "December's lesson: an afternoon in a low oven. Leftovers become the tacos; half goes in the freezer.",
       "plate": [
         "#8a4a2a",
         "#f1eadb",
@@ -442,7 +442,7 @@
     },
     {
       "slug": "miso-black-cod",
-      "line": "Rich local fish, a sweet-salty glaze, two minutes from blistering under the broiler.",
+      "line": "A sweet-salty miso glaze, blistered under the broiler. Marinate the night before.",
       "plate": [
         "#f2e2b8",
         "#b8742e",
@@ -558,7 +558,7 @@
       "slug": "pork-shoulder",
       "month": "December",
       "name": "Boneless pork shoulder (Boston butt)",
-      "tile_uses": "The weekend roast, the tacos, the fried rice, lunches",
+      "tile_uses": "The weekend roast, the tacos, the fried rice, the freezer",
       "why_now": "There's nothing seasonal about pork. What changes in December is the weather and the calendar: the coldest weeks make an afternoon of oven heat welcome, and a slow-roasted shoulder is what much of Latin America cooks for Christmas. One roast feeds the whole week. This is the month's cut.",
       "how_to_choose": [
         "Well marbled, with a cap of white fat on one side",
@@ -566,7 +566,7 @@
         "Tied or netted is fine; it holds its shape",
         "Labeled \"Boston butt\" or \"pork shoulder\"; a \"picnic\" is the lower shoulder, often bone-in with skin"
       ],
-      "buy_this_much": "4 lbs boneless: the weekend dinner, the tacos, and about five lunches.",
+      "buy_this_much": "4 lbs boneless: the weekend dinner, the tacos, and a few lunches, with half frozen for January.",
       "price_note": "One of the cheapest cuts in the case, usually well under $5 a pound.",
       "pairs_with_month": [
         "navel-oranges",
@@ -612,7 +612,7 @@
         "A small navel at the end; very large navels can mean a thick, pithy peel",
         "A little green near the stem is fine; color doesn't mean ripeness"
       ],
-      "buy_this_much": "6 for the week: three for the pork, one for the tacos, one for the ponche, one to eat.",
+      "buy_this_much": "6 for the week: two for the pork's marinade, one for each slaw, one for the ponche, one to eat.",
       "price_note": "Sold loose or in bags. Bags are cheaper; check the bottom ones for soft spots.",
       "pairs_with_month": [
         "pork-shoulder",
@@ -738,7 +738,7 @@
       "slug": "green-cabbage",
       "month": "December",
       "name": "Green cabbage",
-      "tile_uses": "The taco slaw, the chicken katsu",
+      "tile_uses": "The slaw for the roast and the tacos, the chicken katsu",
       "why_now": "Cabbage is a winter crop that sweetens in the cold. A small head costs almost nothing, keeps for weeks, and gives crunch to anything rich.",
       "how_to_choose": [
         "Heavy for its size",
@@ -746,7 +746,7 @@
         "Bright, not yellowing, outer leaves",
         "No cracks at the base"
       ],
-      "buy_this_much": "1 small head. A quarter for the slaw; the rest keeps for the katsu and lunches.",
+      "buy_this_much": "1 small head: a quarter for each slaw; the rest keeps for the katsu.",
       "price_note": "Sold by the head or the pound, and among the cheapest vegetables in the store.",
       "pairs_with_month": [
         "navel-oranges",
@@ -774,7 +774,7 @@
         "Shredded into the orange-lime slaw for the tacos",
         "Piled raw beside chicken katsu"
       ],
-      "weekend_use": "Shredded over chilaquiles for crunch.",
+      "weekend_use": "Orange-lime slaw beside the slow-roasted pork.",
       "storage": "Whole, in the fridge, for three weeks or more. Once cut, wrap the cut face and use it within a week.",
       "one_thing_to_learn": "Salt shredded cabbage a few minutes before you dress it: it softens a little and takes the dressing better, but stays crunchy.",
       "market_question": "Do you have a smaller head?"
