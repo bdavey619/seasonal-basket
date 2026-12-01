@@ -14,7 +14,7 @@ After a year of reading Seasonal, a reader hasn't accumulated dozens of recipes.
 
 ## Current Status
 
-November is the current edition (published November 1). December is built and committed as `status: "upcoming"` (noindex, listed under "Next edition"); set it to `published` on December 1. October, September, August, and July remain published and linked from the homepage archive.
+December is the current edition (published December 1). November, October, September, August, and July remain published and linked from the homepage archive; January is listed under "Next edition".
 
 ## What We Know
 
@@ -241,7 +241,7 @@ Each month should build on the last: gentle heat (July), salt-and-rest (August),
 
 ## Next Milestone
 
-Publish December on December 1 (set `status` to `published`, rebuild), after the reader's review. Then begin January: a whole chicken, roasting with a pan sauce, cast iron or a roasting pan, with citrus season. Chicken supported in December (katsu) but didn't lead, so it can lead January. Kimchi jjigae (pork belly, tofu, no sesame) is penciled in for January from the reader's list. Keep an oily fish in the month, five weeknight dinners, one simple list, and run the balance check.
+December is published. Begin January: a whole chicken, roasting with a pan sauce, cast iron or a roasting pan, with citrus season. Chicken supported in December (katsu) but didn't lead, so it can lead January. Kimchi jjigae (pork belly, tofu, no sesame) is penciled in for January from the reader's list. Keep an oily fish in the month, five weeknight dinners, one simple list, and run the balance check.
 
 ## Development Handoff Goal
 
