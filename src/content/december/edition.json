@@ -3,7 +3,7 @@
   "month": "December",
   "location": "San Diego",
   "edition_number": 6,
-  "status": "upcoming",
+  "status": "published",
   "base_url": "https://bdavey.co/seasonal-basket",
   "opening_note": "December is San Diego's coldest month, which here means the mid-sixties by day, the forties at night, and the first real rain. It's the month for one long cook: a pork shoulder in the oven for an afternoon, enough to feed the week with half left for the freezer. Navel oranges come in from inland groves, and broccoli, cabbage, and kale are at their sweetest after a cold night. Around the shoulder, the weeknights stay quick and bright — a wok, the broiler, a skillet of salsa verde. Everything below comes from one store and a fish market.",
   "thesis": "Keep the meal. Change the season.",
@@ -41,7 +41,7 @@
         "slug": "broccoli",
         "name": "Broccoli",
         "qty": "2 heads",
-        "note": "One for the beef, one for the black cod."
+        "note": "One for the beef, one for the miso salmon."
       },
       {
         "slug": "tomatillos",
