@@ -83,6 +83,10 @@ Each edition is organized around the four pillars. These are editorial scaffoldi
 6. Drink + Local ritual
 7. Weekend meal + One thing to notice
 
+## Allergies
+
+The reader is allergic to tree nuts and peanuts. Every edition is nut- and peanut-free: no nuts or peanuts in any dish, jar, drink, or morning, no peanut oil (cook with canola or vegetable oil), and a note to check labels on jarred sauces and chili crisps, where peanuts sometimes hide. Sesame is not an allergy and is welcome: sesame oil, toasted seeds, and chili crisp open up Korean, Chinese, and Japanese cooking. (October through December were written sesame-free out of caution; that's no longer the rule.)
+
 ## One Store Plus a Fish Market, One List
 
 Two rules for every edition, from October on:
@@ -115,7 +119,7 @@ A short section after the dishes and before "Or cook by instinct": three weekday
 - **From the same basket.** Every idea uses the closed shopping list. Mornings are where the month's produce, the jar, and the leftovers get a second life: a cold wedge of last night's squash, the jar on eggs, the month's fruit on yogurt.
 - **Weekdays are fast; weekends can be a project.** Weekday ideas take five minutes or come straight from the fridge. Weekend ideas can borrow from a real tradition (eggs on garlic yogurt, a hash, a slow scramble).
 - **Seasonal and culinary, never a fitness menu.** No "protein hacks," no shakes, no packaged bars or granola. If an idea reads like a gym snack, rewrite it as food someone would want to eat.
-- **Nut-free, sesame-free.** Like every edition, nothing with tree nuts, peanuts, or sesame — and that rules out most granola, nut butters, pesto, seeded breads, and store-bought "power" snacks.
+- **Nut-free.** Like every edition, nothing with tree nuts or peanuts — and that rules out most granola, nut butters, pesto, and store-bought "power" snacks. Sesame is fine (see "Allergies").
 
 ## What a Week Costs
 
@@ -187,7 +191,7 @@ A month can pass every other rule and still taste like one dish eight times. Bef
 - **No ingredient carries the month.** No vegetable, cheese, or bean in more than about three dishes. A shared ingredient should be a convenience (one package of sausage, one jar), not the flavor of every plate.
 - **One soup, one long braise.** At most one soup, and no more than two dishes that live in the Dutch oven or the oven for an hour. The rest cook in under 45 minutes.
 - **Soft and crisp, rich and bright.** Count the brothy, soft dishes. If they're half the month, move weeknights to the air fryer, the wok, or a hot pan, and give the rich dishes something cold and sharp beside them.
-- **Reach past one cuisine.** At least one or two dishes from outside the month's main tradition, chosen from what the basket and a San Diego supermarket already support — Mexican, Peruvian, Thai, Japanese, Korean — as long as they stay nut- and sesame-free.
+- **Reach past one cuisine.** At least one or two dishes from outside the month's main tradition, chosen from what the basket and a San Diego supermarket already support — Mexican, Peruvian, Thai, Japanese, Korean — as long as they stay nut- and peanut-free.
 - **Two dishes in the same pot shouldn't be twins.** If choosing between them is barely a choice, cut one.
 
 ## The Kitchen
@@ -406,7 +410,7 @@ How to use them:
 - **For ideas.** When choosing a month's dishes, look at what these cooks make with the month's basket. They lean toward technique explained, big flavor, and a wide range of cuisines, which suits the "how it works" ending on every dish.
 - **For checking a recipe.** A cook's written recipe (on their site, in a cookbook, or in a publication) can go under "Checked against" next to the test kitchens. A video alone can't: we can't verify quantities we can't read. Prefer a test-kitchen recipe for times and temperatures, and the cook's version for the flavor.
 - **Never copy.** Write every dish fresh for the month's basket, the reader's kitchen, and the allergy rules. Name the cook only as a source link.
-- **Watch the allergies.** Korean and Chinese home cooking often relies on sesame oil, sesame seeds, or peanuts. Leave them out, or don't use the dish.
+- **Watch the allergies.** Some Chinese, Thai, and Korean dishes use peanuts or peanut oil (kung pao, satay, many chili crisps and chili oils). Leave them out, or don't use the dish. Sesame is fine.
 
 ## Recipe Philosophy
 

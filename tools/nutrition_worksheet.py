@@ -100,6 +100,7 @@ DB = {
     "worcestershire":  (None, dict(kcal=(78, 78), protein=(0, 0), carbs=(19.5, 19.5), fat=(0, 0), fiber=(0, 0)), "USDA: Worcestershire sauce"),
     "green olives":    (None, dict(kcal=(145, 145), protein=(1, 1), carbs=(3.8, 3.8), fat=(15.3, 15.3), fiber=(3.3, 3.3)), "USDA: olives, pickled, green"),
     "capers":          (None, dict(kcal=(23, 23), protein=(2.4, 2.4), carbs=(4.9, 4.9), fat=(0.9, 0.9), fiber=(3.2, 3.2)), "USDA: capers, canned"),
+    "mushrooms":       (None, dict(kcal=(22, 34), protein=(2.2, 3.1), carbs=(3.3, 6.8), fat=(0.1, 0.5), fiber=(1, 2.5)), "USDA: cremini (brown) to shiitake mushrooms, raw"),
     "lemon or lime":   (None, dict(kcal=(25, 30), protein=(0.4, 0.6), carbs=(8, 10), fat=(0.2, 0.3), fiber=(0, 0.3)), "USDA: juice"),
 }
 
@@ -259,10 +260,10 @@ DECEMBER = {
         items=[("pancetta", 113), ("olive oil", 1 * TBSP_OIL), ("onion", 150), ("canned tomatoes", 411), ("white beans", (480, 510)),
                ("chicken stock", 946), ("pasta, dry", (125, 140)), ("kale", (150, 200)), ("parmesan", (30, 45))]),
     "beef-and-broccoli": dict(
-        servings=2, serving="Half the recipe: half the beef and broccoli, with about 1 cup cooked rice.",
+        servings=2, serving="Half the recipe: half the beef, mushrooms, and broccoli, with about 1 cup cooked rice.",
         excludes="Nothing.",
-        items=[("flank steak", 454), ("broccoli", (400, 454)), ("oyster sauce", 54), ("soy sauce", 21), ("sugar", 13), ("cornstarch", 6),
-               ("neutral oil", (2.5 * TBSP_OIL, 3 * TBSP_OIL)), ("rice, cooked", (316, 355))]),
+        items=[("flank steak", 454), ("broccoli", (400, 454)), ("mushrooms", (200, 227)), ("oyster sauce", 54), ("soy sauce", 21), ("sugar", 13),
+               ("cornstarch", 6), ("neutral oil", (3.5 * TBSP_OIL, 4 * TBSP_OIL)), ("rice, cooked", (316, 355))]),
     "miso-black-cod": dict(
         servings=2, serving="One piece of salmon or black cod with half the broccoli and about 1 cup cooked rice.",
         excludes="Nothing.",

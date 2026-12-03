@@ -64,21 +64,22 @@ With the "Make it a meal" pairing (egg, parmesan): about 550–650 kcal, 35–40
 
 ## beef-and-broccoli
 
-Recipe makes 2 serving(s). **Serving:** Half the recipe: half the beef and broccoli, with about 1 cup cooked rice.  
+Recipe makes 2 serving(s). **Serving:** Half the recipe: half the beef, mushrooms, and broccoli, with about 1 cup cooked rice.  
 **Not included:** Nothing.
 
 | Ingredient (whole recipe) | grams | kcal | protein | carbs | fat | fiber |
 |---|---|---|---|---|---|---|
 | flank steak | 454 | 704–872 | 91–96 | 0 | 27–45 | 0 |
 | broccoli | 400–454 | 136–154 | 11–13 | 26–30 | 2 | 10–12 |
+| mushrooms | 200–227 | 44–77 | 4–7 | 7–15 | 0–1 | 2–6 |
 | oyster sauce | 54 | 28–54 | 1 | 6–12 | 0 | 0 |
 | soy sauce | 21 | 11–13 | 2–2 | 1 | 0 | 0 |
 | sugar | 13 | 50 | 0 | 13 | 0 | 0 |
 | cornstarch | 6 | 23 | 0 | 5 | 0 | 0 |
-| neutral oil | 34–40 | 298–358 | 0 | 0 | 34–40 | 0 |
+| neutral oil | 47–54 | 418–477 | 0 | 0 | 47–54 | 0 |
 | rice, cooked | 316–355 | 411–462 | 9–10 | 89–100 | 1 | 1 |
-| **Per serving** | | **830–993** | **57–61** | **70–81** | **32–45** | **6–7** |
-| *Published (rounded)* | | 850–1000 | 55–60 | 70–80 | 30–45 | 5 |
+| **Per serving** | | **912–1091** | **59–64** | **74–89** | **39–52** | **7–10** |
+| *Published (rounded)* | | 900–1100 | 60–65 | 75–90 | 40–50 | 5–10 |
 
 ## miso-black-cod
 
@@ -179,4 +180,5 @@ Recipe makes 2 serving(s). **Serving:** One piece of fish with half the sauce an
 | worcestershire | per 100 g | 78 | 0 | 19.5 | 0 | 0 | USDA: Worcestershire sauce |
 | green olives | per 100 g | 145 | 1 | 3.8 | 15.3 | 3.3 | USDA: olives, pickled, green |
 | capers | per 100 g | 23 | 2.4 | 4.9 | 0.9 | 3.2 | USDA: capers, canned |
+| mushrooms | per 100 g | 22–34 | 2.2–3.1 | 3.3–6.8 | 0.1–0.5 | 1–2.5 | USDA: cremini (brown) to shiitake mushrooms, raw |
 | lemon or lime | per 100 g | 25–30 | 0.4–0.6 | 8–10 | 0.2–0.3 | 0–0.3 | USDA: juice |

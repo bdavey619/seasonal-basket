@@ -165,7 +165,7 @@ October answers the question September left open — heat or storage — with st
 
 The House Flavor is ajvar, made from peppers alone. The drink is cold-steeped hibiscus with pomegranate. One thing to notice is how to read a fresh fillet. No local ritual.
 
-October is nut-free throughout, sesame included. Keep it that way where possible, and never make a nut the load-bearing ingredient of a jar or weekend meal.
+October is nut-free throughout, and was written sesame-free out of caution. The reader is allergic to tree nuts and peanuts, not sesame: from December on, sesame is welcome (see the playbook's "Allergies"). Never make a nut the load-bearing ingredient of a jar or weekend meal.
 
 ## November — What the Edition Teaches
 
@@ -205,6 +205,8 @@ December is San Diego's coldest month: mid-sixties by day, the forties at night,
 
 **Review changes (before publishing).** The first build made about 12 lunches for a 7-day week, most of them pork: the roast now freezes half. The roast plate had no vegetable: it gets the orange-cabbage slaw. Miso black cod needed planning, cost the most, and smokes: salmon is now the default, the marinade starts the night before (top of the card), and the card says to run the hood fan or use the air fryer.
 
+**Cooked and trusted.** The reader cooked the pasta e fagioli and the beef and broccoli in the first week: easy, flavorful, and both kept well. Two eggs cracked into a bowl of the soup the next day was a favorite; keep a "Make it a meal" egg on future soups. Beef and broccoli now includes 8 oz seared shiitake or cremini, and a spicy swap (chile flakes, a serrano, or chili garlic sauce). Mushrooms were only ever a meat-free swap before; from January, treat them as an ordinary ingredient any month can use alongside meat. The reader confirmed sesame is not an allergy (nuts and peanuts are), so the spicy swap includes chili crisp and future editions can use sesame.
+
 **The drink** is ponche navideño (hibiscus, apple, orange, cinnamon, dark brown sugar, served hot), named for Barrio Logan. The posadas are the local ritual it nods to.
 
 **December nutrition review.** Proteins: pork, beef, an oily fish (black cod or salmon), a white fish, chicken, plus eggs and beans. Omega-3s: black cod (or salmon). Legumes: cannellini in the soup, black beans with the roast. Greens and crucifers: broccoli in two dishes, cabbage in two, kale in the soup. Grains and carbohydrates: rice, corn tortillas, pasta; no whole grain this month beyond the tortillas (a reason, not a gap: the dishes don't want one). Color: orange (oranges), green (broccoli, kale, tomatillos), red (tomatoes, hibiscus). Enough to eat: dinners run about 40–65 g protein a serving; pasta e fagioli is the light one (about 350–450 kcal a bowl, 550–650 with eggs) and carries a "Make it a meal" line. Nutrition audit trail: `editions/december/NUTRITION.md`.
@@ -241,7 +243,7 @@ Each month should build on the last: gentle heat (July), salt-and-rest (August),
 
 ## Next Milestone
 
-December is published. Begin January: a whole chicken, roasting with a pan sauce, cast iron or a roasting pan, with citrus season. Chicken supported in December (katsu) but didn't lead, so it can lead January. Kimchi jjigae (pork belly, tofu, no sesame) is penciled in for January from the reader's list. Keep an oily fish in the month, five weeknight dinners, one simple list, and run the balance check.
+December is published. Begin January: a whole chicken, roasting with a pan sauce, cast iron or a roasting pan, with citrus season. Chicken supported in December (katsu) but didn't lead, so it can lead January. Kimchi jjigae (pork belly, tofu) is penciled in for January from the reader's list. Keep an oily fish in the month, five weeknight dinners, one simple list, and run the balance check.
 
 ## Development Handoff Goal
 
