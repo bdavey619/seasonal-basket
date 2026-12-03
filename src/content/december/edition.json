@@ -197,8 +197,8 @@
     }
   ],
   "drink": {
-    "slug": "barrio-logan-ponche",
-    "name": "Barrio Logan Ponche",
+    "slug": "city-heights-ponche",
+    "name": "City Heights Ponche",
     "intro": "One drink. December is the month of posadas, and every one ends with a pot of ponche on the stove.",
     "card_line": "Hibiscus, apple, orange, cinnamon, brown sugar",
     "keep": [
@@ -530,5 +530,7 @@
       }
     ]
   },
-  "redirects": {}
+  "redirects": {
+    "barrio-logan-ponche": "city-heights-ponche/"
+  }
 }
