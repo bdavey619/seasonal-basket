@@ -82,6 +82,11 @@
         "note": "For the salsa and the tacos."
       },
       {
+        "name": "Shiitake or cremini mushrooms",
+        "qty": "8 oz",
+        "note": "For the beef and broccoli."
+      },
+      {
         "name": "Ginger",
         "qty": "1 small knob",
         "note": "For the beef and broccoli."
@@ -305,7 +310,7 @@
         "moves": [
           {
             "lead": "Stir-fry",
-            "text": "Velveted with a pinch of baking soda, seared in batches, glazed with oyster sauce, ginger, and broccoli.",
+            "text": "Velveted with a pinch of baking soda, seared in batches, glazed with oyster sauce and ginger, with mushrooms and broccoli.",
             "dish": "beef-and-broccoli",
             "dish_label": "Beef and broccoli"
           },
@@ -431,7 +436,7 @@
     },
     {
       "slug": "beef-and-broccoli",
-      "line": "The takeout classic, better: velveted flank steak and broccoli in the wok.",
+      "line": "The takeout classic, better: velveted flank steak, seared mushrooms, and broccoli in the wok.",
       "plate": [
         "#5a3424",
         "#3f7a3a",

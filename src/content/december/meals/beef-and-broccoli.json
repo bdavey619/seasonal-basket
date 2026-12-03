@@ -1,23 +1,24 @@
 {
   "slug": "beef-and-broccoli",
-  "name": "Beef and broccoli with oyster sauce, garlic, and ginger",
+  "name": "Beef and broccoli with mushrooms, oyster sauce, garlic, and ginger",
   "display_name": "Beef and broccoli",
   "kind": "Weeknight",
   "time": "30 minutes, with the rice cooker going",
   "time_short": "30 min",
   "yield": "Dinner tonight and a lunch",
-  "intro": "The Chinese-American takeout classic, done properly in the wok: flank steak sliced thin and velveted with a pinch of baking soda so it stays tender, seared in batches, then tossed with crisp-tender broccoli in a glossy oyster sauce with garlic and ginger.",
+  "intro": "The Chinese-American takeout classic, done properly in the wok: flank steak sliced thin and velveted with a pinch of baking soda so it stays tender, shiitake or cremini mushrooms seared until browned, then everything tossed with crisp-tender broccoli in a glossy oyster sauce with garlic and ginger.",
   "needs": [
     "1 lb flank steak",
     "¼ tsp baking soda",
     "1 head broccoli (about 1 lb), in bite-size florets, the stem peeled and sliced",
+    "8 oz shiitake or cremini mushrooms, sliced (pull the stems off shiitake)",
     "3 garlic cloves, minced",
     "1 tbsp grated ginger",
     "3 tbsp oyster sauce",
     "1 tbsp soy sauce, plus 1 tsp for the beef",
     "1 tbsp dark brown sugar",
     "2 tsp cornstarch",
-    "3 tbsp neutral oil (canola or vegetable, not peanut)",
+    "4 tbsp neutral oil (canola or vegetable, not peanut)",
     "Rice: ¾ cup jasmine rice, for about 2 cups cooked"
   ],
   "steps": [
@@ -33,8 +34,12 @@
       "text": "Whisk the oyster sauce, 1 tbsp soy sauce, brown sugar, the remaining cornstarch, and ½ cup water."
     },
     {
+      "cue": "3–4 min",
+      "text": "Heat the wok over high until it smokes. Add 1 tbsp oil and the mushrooms in one layer, leave them for a minute to brown, then toss until browned all over and any liquid has cooked off. Salt them lightly and tip them onto a plate."
+    },
+    {
       "cue": "3 min",
-      "text": "Heat the wok over high until it smokes. Add 1 tbsp oil and the broccoli, toss for a minute, then add ¼ cup water and cover until it's bright green and crisp-tender. Tip it out onto a plate."
+      "text": "Add 1 tbsp oil and the broccoli to the hot wok, toss for a minute, then add ¼ cup water and cover until it's bright green and crisp-tender. Tip it out onto the plate with the mushrooms."
     },
     {
       "cue": "2 min a batch",
@@ -42,22 +47,22 @@
     },
     {
       "cue": "30 sec",
-      "text": "Add the last of the oil, the garlic, and the ginger and stir until fragrant."
+      "text": "Lower the heat to medium. Add the garlic and ginger to the oil left in the wok, with a splash more if it looks dry, and stir until fragrant."
     },
     {
       "cue": "1 min",
-      "text": "Stir the sauce, pour it in, and let it bubble until glossy. Return the beef and broccoli and toss until everything is coated."
+      "text": "Stir the sauce, pour it in, and let it bubble until glossy. Return the beef, mushrooms, and broccoli and toss until everything is coated."
     },
     {
       "cue": "Finish",
       "text": "Over rice, with the sauce spooned over."
     }
   ],
-  "how_it_works": "Baking soda raises the surface pH of the beef, so its proteins can't tighten as much in the heat: that's the velvety texture of good takeout. Slicing across the grain makes the lean, fibrous flank tender to bite. The broccoli steams in the wok first, so it's done before the beef goes in, and the cornstarch thickens the sauce into a glaze.",
+  "how_it_works": "Baking soda raises the surface pH of the beef, so its proteins can't tighten as much in the heat: that's the velvety texture of good takeout. Slicing across the grain makes the lean, fibrous flank tender to bite. The broccoli steams in the wok first, so it's done before the beef goes in, and the cornstarch thickens the sauce into a glaze. Mushrooms go in first, on their own, so they sear instead of steam; browned, they add a deep, savory flavor that suits the oyster sauce.",
   "swaps": [
+    "Spicy: a big pinch of chile flakes, or a sliced serrano, with the garlic and ginger, or a spoonful of chili garlic sauce in the sauce.",
     "Sirloin instead of flank; slice it the same way.",
-    "Pressed oyster mushrooms in place of the beef, for a meat-free night: 1 lb, seared under a weight in the cast iron, torn into strips, and added with the broccoli.",
-    "Cabbage, cut into squares, instead of broccoli."
+    "Pressed oyster mushrooms in place of the beef, for a meat-free night: 1 lb, seared under a weight in the cast iron, torn into strips, and added with the broccoli."
   ],
   "leftovers": "Pack the second portion over rice before you sit down. It reheats in a hot pan in two minutes.",
   "linked_house_flavor": null,
@@ -85,27 +90,27 @@
     }
   ],
   "nutrition": {
-    "serving": "Half the recipe: half the beef and broccoli, with about 1 cup cooked rice.",
+    "serving": "Half the recipe: half the beef, mushrooms, and broccoli, with about 1 cup cooked rice.",
     "excludes": "Nothing.",
     "kcal": [
-      850,
-      1000
+      900,
+      1100
     ],
     "protein": [
-      55,
-      60
+      60,
+      65
     ],
     "carbs": [
-      70,
-      80
+      75,
+      90
     ],
     "fat": [
-      30,
-      45
+      40,
+      50
     ],
     "fiber": [
       5,
-      5
+      10
     ]
   }
 }
