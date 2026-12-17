@@ -1,0 +1,63 @@
+:root{--fine:1px solid #193f3236}
+.study{background-image:url(studies.webp);background-size:300% 300%;filter:brightness(1.045)}
+.heading.shelf{margin:6px 0 10px}
+.shelf h1{font-size:clamp(37px,6vw,57px)}
+.shelf+p{font-size:17px;margin:8px 0 13px}
+.spread{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+.spread .choice{display:flex;flex-direction:column;justify-content:space-between;border-top:var(--fine);padding:12px 0 16px;min-width:0}
+.choice a{display:block}
+.choice strong,.plants strong{display:block;font-size:22px;line-height:1.1;letter-spacing:-.035em;font-weight:400}
+.choice .print{width:100%;transition:transform .2s;margin:0 auto 11px}
+.choice .pour{width:92%}
+.buy{display:flex;align-items:start;justify-content:space-between;gap:6px;margin-top:10px}
+.buy span,.plants i{font:600 13px/1.3 Arial,sans-serif;color:var(--rust);padding:9px 0 0}
+.buy i{display:block;font:italic 15px/1.15 Georgia;color:#4c5e50;padding-top:3px}
+.buy button{padding:9px 10px;letter-spacing:.3px;font-size:10px}
+.choice button{flex:none}
+.panel>.rubric{padding:6px 0 10px}
+.return{display:inline-block;padding:10px 0;text-decoration:underline;text-underline-offset:4px;font-style:italic}
+.zoom{position:relative;width:38%;padding:0;border:0;border-radius:0;cursor:zoom-in;flex:none}
+.zoom:after{content:'+';position:absolute;right:0;bottom:0;border:var(--fine);background:var(--paper);font:20px/26px Georgia;width:26px;border-radius:50%}
+.heading:has(.zoom) h1{font-size:clamp(34px,5vw,51px)}
+.zoom .print{width:100%}
+dialog{background:var(--paper);border:0;padding:18px;width:min(92vw,74vh,600px);color:var(--ink)}
+dialog::backdrop{background:#152b25be}
+dialog form{display:flex;align-items:center;justify-content:space-between;gap:8px}
+dialog button{padding:10px}
+dialog .print{width:98%;margin:auto}
+.sequence{padding:18px 0;margin:12px 0;border-block:var(--fine)}
+.sequence>div,.plants{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;text-align:center;margin:14px 0}
+.sequence b{display:block;font-size:18px;font-weight:normal;line-height:1.2}
+.sequence figcaption,.reef figcaption{font:italic 18px/1.38 Georgia}
+.plants{gap:8px;margin:20px auto}
+.plants strong{font-size:21px;margin:10px 0 3px}
+.plants i{font:italic 16px/1.2 Georgia;padding:0}
+.specimen{display:flex;align-items:center;gap:15px}
+.specimen p{font-style:italic}
+.pick{scroll-margin-top:70px}
+.reef{margin:25px 0}
+.reef .shore{display:block;position:relative;aspect-ratio:2;background:url(tide-print.webp) center top/100% 200% no-repeat;mix-blend-mode:multiply}
+.shore:after{content:"";position:absolute;inset:0;background:inherit;background-position:center bottom;opacity:0;transition:opacity .35s ease}
+.low .shore:after{opacity:1}
+.reef div{display:flex;margin:12px 0;gap:6px}
+.reef button{flex:1;padding:12px 2px;letter-spacing:.5px}
+.reef button[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+.reef small{font-size:10px;letter-spacing:1px;margin-top:8px}
+.reef figcaption{min-height:2.8em}
+@media(hover:hover){.choice a:hover .print,.zoom:hover .print,.plants a:hover .print{transform:scale(1.04)}}
+@media(max-width:620px){
+.spread{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:19px}
+.choice strong{font-size:20px}
+.buy button{padding:10px 7px}
+.buy i{font-size:13px}
+.buy span{font-size:12px}
+.shelf+p{font-size:16px}
+.plants strong{font-size:17px}
+.plants i{font-size:14px}
+.sequence b{font-size:16px}
+.sequence figcaption,.reef figcaption{font-size:16px}
+.heading:has(.zoom){flex-direction:column-reverse;gap:12px;align-items:flex-start}
+.heading .zoom{width:59%;align-self:center}
+.reef figcaption{min-height:4.2em}
+}
+@media(prefers-reduced-motion:reduce){.shore:after,.choice .print{transition:none}}

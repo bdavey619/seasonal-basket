@@ -1,0 +1,17 @@
+header .tools{display:flex;align-items:center;gap:18px;font:600 11px/1.4 Arial,sans-serif;letter-spacing:1px;text-transform:uppercase}
+header .tools [aria-current]{text-decoration:underline;text-underline-offset:5px}
+header .tools a{padding-block:12px}
+:focus-visible{outline:3px solid #9d371c;outline-offset:3px}
+@media(max-width:540px){
+ header .tools{font-size:10px;letter-spacing:.3px;gap:12px}
+ header .tools .bag{font-size:10px;letter-spacing:.3px;padding:9px 10px}
+ header .brand{font-size:26px;gap:4px}
+ nav[aria-label="Chapters"]{gap:2px;flex-wrap:wrap}
+ nav[aria-label="Chapters"] a{font-size:10px;letter-spacing:.2px}
+}
+@media(max-width:355px){
+ header .tools{gap:7px}
+ header .brand svg{display:none}
+ nav[aria-label="Chapters"] a{font-size:9px}
+}
+@media print{header .tools{display:none}}

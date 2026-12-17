@@ -1,0 +1,133 @@
+body{max-width:1100px;width:90%;background:#f8f4e8}
+header{border-bottom:3px double;padding:13px 0}
+header small{color:inherit}
+.bag{padding:8px 14px}
+.folio{display:flex;justify-content:space-between;margin:19px 0 0}
+.folio small{color:var(--ink);letter-spacing:1.8px}
+main h1{font:normal clamp(74px,11.8vw,143px)/.99 Georgia,serif;text-align:center;letter-spacing:-.068em;margin:-.23em 0 .12em;padding-right:.05em}
+.story{display:grid;grid-template-columns:44% 1fr;align-items:center;gap:3%;padding:24px 0}
+.story h2{font-size:clamp(27px,3.15vw,41px);margin:6px 0 0}
+.story p{margin:0;font-size:clamp(17px,1.5vw,20px);line-height:1.45}
+.story a{color:var(--rust);text-underline-offset:4px;white-space:nowrap;font-style:italic}
+nav{max-width:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid;margin:0;padding:20px 0;font:normal 18px Georgia;text-transform:none;letter-spacing:0}
+nav a{padding:0 12px 0 22px;border:0;border-left:var(--line);position:relative}
+nav a:first-child{padding-left:0;border:0}
+nav strong{font:normal clamp(28px,3vw,40px) Georgia;letter-spacing:-.05em}
+nav small{display:inline;margin-right:9px;vertical-align:top;line-height:2.4}
+nav span{display:block;font:italic 16px Georgia;margin-top:4px}
+footer{font-size:10px}
+@media(max-width:810px){
+main h1{margin:8px auto 14px;font-size:16.8vw}
+nav{grid-template-columns:1fr 1fr;padding:0}
+nav a,nav a:first-child{border:0;padding:12px 0}
+nav a:nth-child(even){padding-left:12px}
+nav a:nth-child(n+3){border-top:var(--line)}
+.story{display:block;padding:18px 0}
+.story p{margin-top:8px;font-size:16px}
+nav span{font-size:14px}
+header small{display:none}
+.folio{margin-top:14px}
+.folio small,.story small{font-size:10px;letter-spacing:1.2px}
+}
+@media(max-width:400px){nav span{font-size:13px}.story h2{font-size:26px}}
+
+header{padding:21px 0}
+.folio{margin-top:26px}
+main h1{margin:0 auto .2em}
+.story{padding:36px 0}
+.story p{line-height:1.55}
+nav{padding:28px 0}
+nav a{display:block}
+nav span{line-height:1.4}
+@media(max-width:810px){
+header{padding:17px 0}
+.folio{margin-top:22px}
+main h1{margin:16px auto 23px;font-size:18.6vw}
+.story{padding:28px 0}
+.story h2{font-size:33px;margin:9px 0 12px}
+.story p{font-size:18px}
+nav{padding:0;grid-template-columns:1fr}
+nav a,nav a:first-child,nav a:nth-child(even){display:grid;grid-template-columns:30px 1fr auto;align-items:center;padding:20px 0;border:0;border-bottom:var(--line)}
+nav a:last-child{border:0}
+nav a:after{content:"→";grid-area:1/3/3/4;color:var(--rust);font-size:23px}
+nav strong{font-size:29px}
+nav span{grid-column:2;font-size:16px;margin-top:3px}
+}
+.plate a{display:block;cursor:zoom-in}
+.plate img{display:block;width:100%;height:auto;aspect-ratio:2021/778;object-fit:cover;object-position:52% center}
+@media(max-width:600px){.plate img{aspect-ratio:2/1}}
+#county{padding:30px 0 40px;border-top:var(--line)}
+#county h2,.letter h2{font-size:clamp(30px,4vw,49px);margin:10px 0}
+#county p{margin:0 0 24px}
+#home-status,.turn{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#home-status a,.letter a,.folio a{color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+#home-status a,.letter a{font-style:italic}
+#county-list{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+#county-list strong{font:normal clamp(20px,2.1vw,29px)/1.1 Georgia;letter-spacing:-.04em}
+#county-list small{margin:14px 0 5px}
+.vista{display:block;background:url(county.webp) no-repeat;aspect-ratio:4.08;background-size:100% 408%;mix-blend-mode:multiply}
+.vista.valleys{background-position:30% .3%}
+.vista.foothills{background-position:20% 33.33%}
+.vista.mountains{background-position:50% 66.67%}
+.vista.desert{background-position:30% 99.7%}
+.vista.coast{background:url(windansea-december.webp) center 57%/cover}
+#county-list a:hover .vista{filter:saturate(1.2)}
+.fold{padding:10px 0;scroll-margin-top:12px}
+.fold summary{font:italic 21px/1.3 Georgia;padding:8px 0}
+.fold summary:after{margin-left:auto}
+#range{font:600 11px Arial;text-transform:uppercase;letter-spacing:1px;color:var(--rust)}
+#week summary{gap:19px}
+.letter{max-width:620px;margin:16px auto 24px}
+.letter h3{font:normal 28px Georgia;margin:18px 0 10px;letter-spacing:-.035em}
+.letter a{display:block;width:fit-content;margin:9px 0}
+.turn{margin-top:20px}
+.turn button:disabled{opacity:.4;cursor:default}
+@media(max-width:810px){
+#county-list{gap:22px 14px}
+#county-list small{font-size:10px;letter-spacing:.65px}
+#county-list .vista{aspect-ratio:1.5;background-size:auto 408%}
+#county-list .coast{background-size:cover}
+.plate .vista{aspect-ratio:2.1;background-size:auto 408%}
+#week summary{display:grid;grid-template-columns:auto 1fr;gap:6px}
+#range{grid-column:1}
+#week summary:after{grid-area:1/2/3/3}
+#week summary i{grid-column:1}
+#home-status{font-size:16px}
+#home-status button{font-size:10px;letter-spacing:.4px;padding:10px}
+.folio small{letter-spacing:.65px}
+.letter{font-size:17px}
+}
+#mood{font:italic clamp(17px,1.6vw,21px)/1.42 Georgia;max-width:740px;text-align:center;margin:20px auto 27px}
+#visit{max-width:none;border-top:var(--line);padding:18px 0 26px;scroll-margin-top:12px}
+.marks-head{display:flex;justify-content:space-between;margin-bottom:16px}
+.marks-layout{display:grid;grid-template-columns:42% 1fr;gap:6%;align-items:center}
+#prints{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#prints button{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 4px 9px;border:0;border-radius:0;font:normal 17px Georgia;text-transform:none;letter-spacing:-.3px}
+#prints span{width:100%;display:block;aspect-ratio:1;background-repeat:no-repeat;margin-bottom:8px}
+#prints button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#prints button:hover{outline:1px solid var(--rust)}
+#letter h2{font:normal clamp(28px,3.6vw,46px)/1.07 Georgia;letter-spacing:-.045em;margin:9px 0}
+#letter p{margin:12px 0;font-size:clamp(17px,1.7vw,20px)}
+#letter em,#letter a,#tend summary{font-size:16px}
+#letter a{display:inline-block;margin:9px 18px 0 0;color:var(--rust);text-decoration:underline;text-underline-offset:4px}
+#tend{margin-top:16px;padding:6px 0}
+@media(max-width:740px){.marks-layout{display:block}#prints{grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:16px}#prints button{font-size:14px;padding:3px 3px 7px;justify-content:flex-start;line-height:1.1;overflow-wrap:anywhere}#prints span{margin-bottom:6px}#mood{font-size:16px;text-align:left;margin:15px auto}#range{font-size:10px}nav a,nav a:first-child,nav a:nth-child(even){padding:14px 0}#letter p{line-height:1.38}}
+main h1{margin-bottom:.08em}
+.promise{text-align:center;font:normal clamp(16px,1.7vw,21px)/1.35 Georgia;margin:0 auto 22px;text-wrap:balance}
+#visit{padding-top:8px}
+.marks-head{align-items:center;gap:4px;margin-bottom:10px}
+.to-guide{font:600 11px/1.3 Arial;letter-spacing:1px;text-transform:uppercase}
+.to-guide i{font:italic 15px Georgia;letter-spacing:0;text-transform:none;color:var(--rust)}
+.paging{display:flex;align-items:center}
+.paging button,.return{border:0;padding:0;border-radius:0;color:var(--rust)}
+.paging button{width:40px;height:44px;font:normal 26px/1 Georgia}
+.paging button:disabled{opacity:.28;cursor:default}
+.paging button:hover:not(:disabled),.to-guide:hover,.return:hover{text-decoration:underline}
+#range{width:auto;letter-spacing:.7px}
+#letter p i{font-style:italic}
+.return{display:block;margin-top:13px;text-align:left;min-height:36px}
+@media(max-width:430px){.to-guide{font-size:10px;letter-spacing:.6px}.to-guide i{font-size:13px}.paging button{width:34px}.promise{margin-bottom:17px}.marks-head{margin-bottom:4px}}
+@media(min-width:961px){nav[aria-label="December chapters"]{grid-template-columns:repeat(5,1fr)}nav[aria-label] a{padding-left:12px;padding-right:6px}nav[aria-label] a:first-child{padding-left:0}nav[aria-label] strong{font-size:clamp(26px,2.7vw,35px)}}
+@media(min-width:741px) and (max-width:960px){nav[aria-label="December chapters"]{grid-template-columns:repeat(5,1fr)}nav[aria-label] a{border:0;padding:8px}nav[aria-label] small{display:block}nav[aria-label] strong{font-size:24px}nav[aria-label] span{font-size:14px}}
+
+#prints button[hidden]{display:none}

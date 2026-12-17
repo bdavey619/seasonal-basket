@@ -1,0 +1,34 @@
+const fs=require('node:fs'),assert=require('node:assert/strict'),vm=require('node:vm'),path=require('node:path')
+require('./menus.cjs')
+const dir=path.join(__dirname,'dist')
+const read=f=>fs.readFileSync(path.join(dir,f),'utf8')
+const data=require('./dist/catalog.js')
+assert.deepEqual(data.plans.map(p=>data.total(data.list(p))),[5898,5829,6078,7794,5868])
+assert.equal(data.list(data.plans[4]).egg,2)
+assert.equal(data.list(data.plans[0]).orange,4)
+assert(data.plans[2].includes('soft-eggs'))
+const window={}
+const ctx=vm.createContext({window,fieldMarks:null})
+vm.runInContext(read('marks.js')+';fieldMarks=window.fieldMarks;'+read('invitations.js'),ctx)
+assert.equal(Object.keys(window.fieldMarks).length,5)
+for(const [key,marks] of Object.entries(window.fieldMarks)){
+ assert.equal(marks.length,5)
+ assert.equal(window.invitations[key].length,5)
+ for(const [index] of window.invitations[key])assert(marks[index])
+ marks.forEach((m,i)=>{
+   const file=window.markArt(key,i).match(/url\((.*?)\)/)[1]
+   assert(fs.existsSync(path.join(dir,file)),file)
+ })
+}
+const code=read('shop.js')
+const state={dishes:data.dishes,confirm:()=>false}
+vm.runInNewContext(code.slice(code.indexOf('  let picks'),code.indexOf('  const list='))+
+ 'this.apply=ids=>{for(const id of ids)if(chooseLunch(id))add(id);return [...picks]}',state)
+state.apply(data.plans[0])
+let picks=state.apply(data.plans[2])
+assert(picks.includes('lunch-0')&&!picks.includes('lunch-1'))
+state.confirm=()=>true
+picks=state.apply(data.plans[2])
+assert(!picks.includes('lunch-0')&&picks.includes('lunch-1'))
+assert.equal(picks.length,new Set(picks).size)
+console.log('Verified 25 marks, menu totals and both lunch choices')

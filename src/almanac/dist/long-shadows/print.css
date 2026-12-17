@@ -1,0 +1,47 @@
+*{box-sizing:border-box}
+body{margin:auto;width:min(90%,1040px);color:#243e34;background:#f8f4e8;font:clamp(18px,2vw,21px)/1.55 Georgia,serif;padding-bottom:90px}
+header,nav,.turn,.choices{display:flex;align-items:center;justify-content:space-between}
+header,.turn{padding:17px 0;border-bottom:1px solid}
+header,small,nav,button,output{font:600 11px/1.4 Arial,sans-serif;text-transform:uppercase;letter-spacing:1.3px}
+a{color:inherit;text-decoration:none}
+.logo{font:bold 28px Georgia;letter-spacing:-1.5px;text-transform:none}
+small,section a,header a:hover,.turn a:hover{color:#953a20}
+section a{text-decoration:underline;text-underline-offset:4px;font-size:.87em}
+section,.copy,.turn{max-width:640px;margin:38px auto}
+#story{max-width:none}
+h1,h2,h3{font-weight:400;line-height:1;letter-spacing:-.045em;margin:14px 0 24px}
+h1{font-size:clamp(38px,7vw,86px)}
+h2{font-size:clamp(40px,6vw,65px)}
+h3,.lead{font-size:1.35em;line-height:1.16;margin:32px 0 12px}
+img,svg{display:block;width:100%;height:auto}
+figure{margin:22px auto;background:#f1e6d0}
+button{flex:1;padding:14px 0;border:none;background:none;color:inherit;cursor:pointer;letter-spacing:.5px}
+button[aria-pressed=true]{background:#273e37;color:#fff}
+output{display:block;text-align:center;padding:16px;color:#84351f}
+aside{display:grid;grid-template-columns:30% auto;gap:5%;align-items:center;border-block:1px solid #b1a890;padding:22px 0;font-size:.92em}
+aside h3{margin-top:6px}
+details,.turn{border-top:1px solid #b1a890;padding:16px 0;font-size:.94em}
+summary{cursor:pointer;color:#88351e}
+nav[aria-label="Field note pages"]{position:fixed;bottom:0;left:0;width:100%;background:#faf6ea;border-top:1px solid;justify-content:center}
+nav[aria-label="Field note pages"] a{padding:20px clamp(7px,3vw,38px)}
+nav[aria-label="Field note pages"] a[aria-current=page]{background:#253f34;color:#fff}
+@media(max-width:540px){header,nav,button{font-size:10px;letter-spacing:.4px}.logo{font-size:24px}nav[aria-label="Field note pages"] a{flex:auto;text-align:center}.turn{font-size:16px}section,.copy{margin:22px auto}aside{display:block}aside svg{width:115px;float:left;margin:0 16px 8px 0}img{height:175px;object-fit:cover;object-position:12%}}
+#light{max-width:850px}#light h1{font-size:clamp(38px,6vw,64px)}#light details{max-width:640px;margin:auto}
+figure{text-align:center;margin:12px 0}
+label{display:block;font-style:italic;padding-top:10px}
+input{width:89%;height:32px;accent-color:#954322;cursor:ew-resize}
+.ticks{display:flex;justify-content:space-between;width:90%;margin:auto;font:12px Arial}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:420px;margin:auto}
+.grid span{display:block;aspect-ratio:1;background:url(species.webp) 0 0/200% auto;margin-bottom:6px}
+.grid button{padding:0 0 8px}
+.grid button:nth-child(2) span{background-position:100% 0}
+.grid button:nth-child(3) span{background-position:0 100%}
+.grid button:nth-child(4) span{background-position:100% 100%}
+#clue{padding:16px 0;font-size:.96em}
+.brand{display:flex;align-items:center;gap:7px;font:bold 32px Georgia;letter-spacing:-2px;text-transform:none}
+.brand svg{color:#9d371c}
+.bag{border:1px solid;border-radius:40px;padding:10px 14px}
+nav[aria-label="Chapters"]{max-width:520px;margin:8px auto}
+nav[aria-label="Chapters"] a{padding:12px 0}
+
+nav[aria-label="Chapters"] .current{border-bottom:2px solid}
