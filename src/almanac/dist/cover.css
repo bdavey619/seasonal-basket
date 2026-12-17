@@ -39,7 +39,7 @@ main h1{margin:0 auto .2em}
 nav{padding:28px 0}
 nav a{display:block}
 nav span{line-height:1.4}
-@media(max-width:810px){
+@media(max-width:740px){
 header{padding:17px 0}
 .folio{margin-top:22px}
 main h1{margin:16px auto 23px;font-size:18.6vw}
@@ -100,24 +100,23 @@ nav span{grid-column:2;font-size:16px;margin-top:3px}
 #mood{font:italic clamp(17px,1.6vw,21px)/1.42 Georgia;max-width:740px;text-align:center;margin:20px auto 27px}
 #visit{max-width:none;border-top:var(--line);padding:18px 0 26px;scroll-margin-top:12px}
 .marks-head{display:flex;justify-content:space-between;margin-bottom:16px}
-.marks-layout{display:grid;grid-template-columns:42% 1fr;gap:6%;align-items:center}
-#prints{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-#prints button{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 4px 9px;border:0;border-radius:0;font:normal 17px Georgia;text-transform:none;letter-spacing:-.3px}
-#prints span{width:100%;display:block;aspect-ratio:1;background-repeat:no-repeat;margin-bottom:8px}
-#prints button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
-#prints button:hover{outline:1px solid var(--rust)}
+#visit{max-width:870px;margin:auto}
+.marks-layout{display:grid;grid-template-columns:29% 1fr;gap:6%;align-items:center}
+#specimen{display:block;aspect-ratio:1;background-repeat:no-repeat;mix-blend-mode:multiply}
+#specimen:hover{transform:rotate(-2deg)}
 #letter h2{font:normal clamp(28px,3.6vw,46px)/1.07 Georgia;letter-spacing:-.045em;margin:9px 0}
 #letter p{margin:12px 0;font-size:clamp(17px,1.7vw,20px)}
 #letter em,#letter a,#tend summary{font-size:16px}
 #letter a{display:inline-block;margin:9px 18px 0 0;color:var(--rust);text-decoration:underline;text-underline-offset:4px}
 #tend{margin-top:16px;padding:6px 0}
-@media(max-width:740px){.marks-layout{display:block}#prints{grid-template-columns:repeat(4,1fr);gap:5px;margin-bottom:16px}#prints button{font-size:14px;padding:3px 3px 7px;justify-content:flex-start;line-height:1.1;overflow-wrap:anywhere}#prints span{margin-bottom:6px}#mood{font-size:16px;text-align:left;margin:15px auto}#range{font-size:10px}nav a,nav a:first-child,nav a:nth-child(even){padding:14px 0}#letter p{line-height:1.38}}
+@media(max-width:740px){.marks-layout{display:block}
+#specimen{float:right;width:29%;margin:0 0 8px 14px}
+#letter details{clear:both}
+#mood{font-size:16px;text-align:left;margin:15px auto}#range{font-size:10px}#letter p{line-height:1.38}}
 main h1{margin-bottom:.08em}
 .promise{text-align:center;font:normal clamp(16px,1.7vw,21px)/1.35 Georgia;margin:0 auto 22px;text-wrap:balance}
 #visit{padding-top:8px}
 .marks-head{align-items:center;gap:4px;margin-bottom:10px}
-.to-guide{font:600 11px/1.3 Arial;letter-spacing:1px;text-transform:uppercase}
-.to-guide i{font:italic 15px Georgia;letter-spacing:0;text-transform:none;color:var(--rust)}
 .paging{display:flex;align-items:center}
 .paging button,.return{border:0;padding:0;border-radius:0;color:var(--rust)}
 .paging button{width:40px;height:44px;font:normal 26px/1 Georgia}
@@ -126,8 +125,11 @@ main h1{margin-bottom:.08em}
 #range{width:auto;letter-spacing:.7px}
 #letter p i{font-style:italic}
 .return{display:block;margin-top:13px;text-align:left;min-height:36px}
-@media(max-width:430px){.to-guide{font-size:10px;letter-spacing:.6px}.to-guide i{font-size:13px}.paging button{width:34px}.promise{margin-bottom:17px}.marks-head{margin-bottom:4px}}
+@media(max-width:430px){.paging button{width:34px}.promise{margin-bottom:17px}.marks-head{margin-bottom:4px}}
 @media(min-width:961px){nav[aria-label="December chapters"]{grid-template-columns:repeat(5,1fr)}nav[aria-label] a{padding-left:12px;padding-right:6px}nav[aria-label] a:first-child{padding-left:0}nav[aria-label] strong{font-size:clamp(26px,2.7vw,35px)}}
-@media(min-width:741px) and (max-width:960px){nav[aria-label="December chapters"]{grid-template-columns:repeat(5,1fr)}nav[aria-label] a{border:0;padding:8px}nav[aria-label] small{display:block}nav[aria-label] strong{font-size:24px}nav[aria-label] span{font-size:14px}}
+@media(min-width:741px) and (max-width:960px){nav[aria-label] a:after{content:none}nav[aria-label="December chapters"]{grid-template-columns:repeat(5,1fr)}nav[aria-label] a{border:0;padding:8px}nav[aria-label] small{display:block}nav[aria-label] strong{font-size:24px}nav[aria-label] span{font-size:14px}}
 
-#prints button[hidden]{display:none}
+@media(max-width:740px){nav strong{font-size:24px}nav small{margin-right:4px}nav span{font-size:13px}nav a,nav a:first-child,nav a:nth-child(even){padding:10px 0}nav a:nth-child(even){padding-left:0}}
+#letter>a{font-style:italic;font-size:18px}
+#letter h2{text-wrap:balance}
+#weekly-label{color:var(--ink)}

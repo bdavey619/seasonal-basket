@@ -6,7 +6,7 @@ Read the cover aloud to someone who has never seen Seasonal. Ask what it is, wha
 
 - Open the cover on a phone. Can a reader tell the place, month and purpose at a glance? Keep the landscape generous and the promise to one sentence.
 - Cover the captions. Could someone recognize each subject from the drawing? Check identification, scale and seasonal details against a local or specialist source. Label an illustrative model and distinguish a prediction from a live observation.
-- Open every Field Mark from the cover and the Field Guide. Match art, name and clue. Include one place or setting, a reason to look this month and a question worth asking aloud. Avoid promising sightings.
+- Open every Field Mark from the Field Guide and follow its link back to the cover. Check the single weekly illustration and the return to the full guide. Match art, name and clue. Include one place or setting, a reason to look this month and a question worth asking aloud. Avoid promising sightings.
 - Across five marks, look for a human clue and a natural one. Verify the local practice, name the seasonal connection and distinguish an invitation from a reported event. What might a reader notice tomorrow?
 - Read the invitations in order for each region. A returning subject needs a different action. Try the first and last weeks and a saved link. Keep the reader’s chosen home.
 - Follow a natural connection into each chapter. Keep unrelated advice out of the way. Verify local access, time-sensitive information and external references before release.

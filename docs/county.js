@@ -60,37 +60,32 @@ function homeStatus(){
 function topLink(){ $('.folio small:last-child').innerHTML=home===place?'Winter 2026 · Nº 06':'<a href="./">← Home · '+places[home].name+'</a>'}
 const marks=fieldMarks[place]
 const requested=Number(query.get('mark'))
-let selected=requested>=1&&requested<=marks.length&&Number.isInteger(requested)?requested-1:order[place][week]
-$('.to-guide').href='guide/?place='+place+'#2'
+const selected=requested>=1&&requested<=marks.length&&Number.isInteger(requested)?requested-1:order[place][week]
+const guide='guide/?place='+place+'#2'
+document.querySelectorAll('.to-guide').forEach(a=>a.href=guide)
 $('#region').textContent=p.name+' ↓'
 $('#region').setAttribute('aria-label',p.name+' · Explore the county')
 $('#mood').textContent=p.note
 if(place!=='coast')$('.plate').innerHTML=print(place)
 document.title='December · San Diego '+p.name+' · Seasonal'
 
-$('#prints').innerHTML=marks.map(([name],i)=>'<button type="button" aria-controls="letter"><span style="'+markArt(place,i)+'"></span>'+name+'</button>').join('')
-const buttons=Array.from(document.querySelectorAll('#prints button'))
-let lastWeek=-1
+$('#visit').hidden=false
 function choose(n){
- selected=n
  const [name,question,clue,where,href,label]=marks[n]
  const [focus,prompt]=invitations[place][week]
- // Four pictures fit the cover. Rotate the others and always honor deep links.
- if(lastWeek!==week){
-  lastWeek=week
-  const omit=[3,0,2,1].map(i=>(i+week)%4).find(i=>i!==focus&&i!==n)
-  buttons.forEach((button,i)=>button.hidden=i===omit)
- }
  const featured=n===focus
- buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===n)))
+ $('#weekly-label').textContent=featured?(week===current?'This week':'In December'):'From the field guide'
+ $('#specimen').style.cssText=markArt(place,n)
+ $('#specimen').setAttribute('aria-label',name+' · Open the December field guide')
  const related=place==='desert'?['long-shadows/#walk','Take the garden loop']:p.source
  const when=(week===current?'This week':'Dec '+weeks[week])
  const short=clue.split(/(?<=[.!?]) /).slice(0,2).join(' ')
- const labelText=featured?when+' · '+name:name
  const body=featured?short+' <i>'+prompt+'</i>':clue
  const back=featured?'':'<button class="return">'+when+' · '+marks[focus][0]+' ↩</button>'
  const links=[href?[href,label]:null,related].filter((item,i,a)=>item&&(!i||item[0]!==a[0]?.[0]))
- $('#letter').innerHTML='<small>'+labelText+'</small><h2>'+question+'</h2><p>'+body+'</p><em>'+where+'</em><div class="links">'+links.map(link).join('')+'</div>'+back+'<details id="tend"><summary>Back home</summary><p>'+p.tend+'</p>'+link(p.meal)+link(p.glass)+'</details>'
+ $('#letter').innerHTML='<small>'+name+' · '+where+'</small><h2>'+question+'</h2><p>'+body+'</p>'+
+   '<a href="'+guide+'">Explore the December Field Guide →</a>'+back+
+   '<details id="tend"><summary>More about this place</summary>'+links.map(link).join('')+'<p>'+p.tend+'</p>'+link(p.meal)+link(p.glass)+'</details>'
  if(!featured) $('.return').onclick=()=>change(week,focus)
  $('#range').textContent='Dec '+weeks[week]
  $('#prev').disabled=week===0
@@ -103,7 +98,6 @@ function change(w,n=order[place][w]){
  elsewhere()
  history.replaceState(null,'','./?place='+place+'&week='+(week+1)+'&mark='+(n+1)+'#visit')
 }
-buttons.forEach((b,i)=>b.onclick=()=>change(week,i))
 $('#prev').onclick=()=>change(week-1)
 $('#next').onclick=()=>change(week+1)
 $('#range').onclick=()=>change(Math.max(current,0))

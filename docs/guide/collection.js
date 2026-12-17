@@ -1,8 +1,13 @@
 ;(()=>{
+ // Keep the original panel indices for existing Market and Garden bookmarks.
+ const tabs=document.querySelector('.switch')
+ tabs.prepend(tabs.querySelector('[data-panel="2"]'))
  const root=document.querySelector('#collection')
  const names={coast:'Coast',valleys:'Inland Valleys',foothills:'Foothills',mountains:'Mountains',desert:'Desert'}
  const param=new URLSearchParams(location.search).get('place')
- const first=Object.hasOwn(names,param)?param:'coast'
+ let home
+ try{home=localStorage.getItem('seasonal:sd:home')}catch{}
+ const first=[param,home,'coast'].find(id=>Object.hasOwn(names,id))
  const regions=[first,...Object.keys(names).filter(id=>id!==first)]
  const link=(href,label)=>'<a class="row" href="'+(href.startsWith('https:')?href:'../'+href)+'">'+label+(href.startsWith('https:')?' ↗':' →')+'</a>'
  const extras={}

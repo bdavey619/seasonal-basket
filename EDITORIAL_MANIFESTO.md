@@ -91,7 +91,7 @@ Across five marks, aim for at least one clue from human life and one from nature
 
 Check a local account before calling something a tradition. Distinguish a documented moment from a recurring event and a suggested outing from a claim about how everyone lives. Give credit to the people who make a ritual possible. Keep observation respectful and possible from a public place.
 
-On the cover, give the landscape room. Offer a small set of pictures and open one invitation for the week. Let any picture lead. Keep the everyday chapters within reach and save extra reading for the person who asks another question.
+On the cover, give the landscape room. Follow the seasonal description with the five chapters. Offer one illustrated observation for the week, then invite readers to explore the county. Keep the Field Guide beside the Basket. Open it on the full collection of Field Marks, with Market and Garden a tap away.
 
 Start with a picture worth pointing at. Name the subject and give the reader one clue they can recognize by sight, sound or smell. Explain what makes it remarkable and why this month is a good time to look. Suggest a specific place and leave room for chance.
 
@@ -124,7 +124,7 @@ San Diego is home. Give readers a reason to step outside today and a way to disc
 
 When does a place feel most like itself? The Local Season asks what a resident would miss after moving away. Start with an ordinary moment someone could join. Look for the change in routine that a particular month makes possible. Someone who lives there should recognize it, and someone who has never been should want to go.
 
-Keep the full almanac rooted at home. Offer one invitation in Elsewhere. Let the reader find another place by city or by month, drawing from the existing collection of essays. Distinguish an essay from an illustrated field guide at the link.
+Keep the full almanac rooted at home. Offer one invitation in Elsewhere. Let the reader find another place by city or by month, drawing from the existing collection of essays. Give the featured illustrated guide its own space above a separate calendar of city essays. Preserve the original writing as the collection grows.
 
 A field guide earns its place with one scene, a handful of illustrated clues, something to taste, a way to spend a day and a short note on what to arrange ahead. Show the clue first. Say where to find it and why it matters now. Name the uncertainties. Let someone enjoy the guide in a few minutes, then carry one question outside.
 
