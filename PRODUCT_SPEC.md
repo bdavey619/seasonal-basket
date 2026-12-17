@@ -1,6 +1,6 @@
 # Seasonal · Reader experience
 
-The cover introduces one place and month. Put the five chapter links immediately after the seasonal description. Follow them with a text invitation to the Field Guide. Show one landscape at a time with manual controls. Put weekly prompts inside Field Marks. Let readers explore another region without changing home.
+The cover introduces one place and month. Put the five chapter links immediately after the seasonal description. Follow them with a text invitation to the Field Guide. Show one landscape at a time with manual controls. Keep chapter names and order fixed. Change the five invitations and the field question with each landscape. Choose examples readers can find in the shared chapters. Put weekly prompts inside Field Marks. Let readers explore another region without changing home.
 
 - Outside teaches a change in the local landscape.
 - Kitchen offers a quick dinner first. Show preparation time and any head start honestly.

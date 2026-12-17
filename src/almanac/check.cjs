@@ -41,6 +41,31 @@ assert.equal(cover.match(/<img /g)?.length,1)
 assert(!/id="(specimen|visit|county-list)"/.test(cover))
 vm.runInContext(read('places.js'),ctx)
 assert.deepEqual(Object.keys(window.countyPlaces),Object.keys(window.fieldMarks))
+const keys=Array.from(cover.matchAll(/data-chapter="(\w+)"/g),m=>m[1])
+assert.deepEqual(keys,['outside','kitchen','garden','bar','elsewhere'])
+const links=keys.map(chapter=>({dataset:{chapter},querySelector(){return this}}))
+const nodes={}
+const get=sel=>nodes[sel]??={replaceChildren(){},setAttribute(){},addEventListener(){}}
+const guideLinks=[{},{}]
+const doc={querySelector:get,createElement:()=>get('vista'),querySelectorAll:s=>s==='.to-guide'?guideLinks:links}
+vm.runInNewContext(read('county.js'),{window,document:doc,location:{search:''},URLSearchParams,history:{replaceState(){}}})
+for(const [id,place] of Object.entries(window.countyPlaces)){
+ assert.equal(get('.invitation span').textContent,place.invitation)
+ assert(guideLinks.every(a=>a.href==='guide/?place='+id+'#2'))
+ for(const a of links){
+  assert(a.textContent&&a.textContent===place.chapters[a.dataset.chapter])
+  const [page,hash]=a.href.split('#')
+  const html=read(page.split('?')[0]+'index.html')
+  if(hash)assert(html.includes('id="'+hash+'"')||html.includes('data-panel="'+hash+'"'))
+  if(['kitchen','bar'].includes(a.dataset.chapter)){
+   const tab=html.split('class="panel"')[1+Number(hash||0)]
+   assert(tab.includes('../'+place[a.dataset.chapter==='bar'?'glass':'meal'][0]))
+  }
+ }
+ get('#next').onclick()
+}
+assert.equal(get('.invitation span').textContent,window.countyPlaces.coast.invitation)
+console.log('Verified all 25 chapter captions, destinations and regional guide invitations')
 assert(read('guide/index.html').includes('../invitations.js'))
 const essays=vm.runInNewContext(read('elsewhere/essays.js')+';essays')
 assert.equal(new Set(essays.map(e=>e.href)).size,24)
