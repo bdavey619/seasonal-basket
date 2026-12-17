@@ -4,17 +4,23 @@
 <title>December in San Diego · Seasonal</title>
 <meta name="description" content="An illustrated monthly guide to what to notice, cook, sip and grow in San Diego County."><link rel="stylesheet" href="./folio.css"><script defer src="./folio.js"></script><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./cover.css">
 <link rel="icon" href="./oranges.svg"><script defer src="./use.js"></script><script defer src="./catalog.js"></script><script defer src="./shop.js"></script>
-<script defer src="./marks.js"></script><script defer src="./invitations.js"></script><script defer src="./county.js"></script><body><header><a class="brand" href="./" aria-label="Seasonal home"><svg viewBox="0 0 40 40" width="30" aria-hidden="true"><path d="M20 2V38" transform="rotate(0 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(30 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(60 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(90 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(120 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(150 20 20)" stroke="currentColor" stroke-width="3.5"/></svg>Seasonal</a>
+<script defer src="./places.js"></script><script defer src="./county.js"></script><body><header><a class="brand" href="./" aria-label="Seasonal home"><svg viewBox="0 0 40 40" width="30" aria-hidden="true"><path d="M20 2V38" transform="rotate(0 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(30 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(60 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(90 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(120 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(150 20 20)" stroke="currentColor" stroke-width="3.5"/></svg>Seasonal</a>
 <small>Illustrated almanac</small>
-<div class="tools"><a class="to-guide" href="guide/">Field guide</a><a class="bag" href="./basket/">Basket <span id="count"></span></a></div></header>
+<div class="tools"><a class="to-guide" href="guide/">Field Guide</a><a class="bag" href="./basket/">Basket <span id="count"></span></a></div></header>
 <main>
-<div class="folio"><small>San Diego <a id="region" href="#county">Coast ↓</a></small><small>Winter 2026 &nbsp; / &nbsp; Nº 06</small></div>
+<div class="folio"><small>San Diego County</small><small>Winter 2026 &nbsp; / &nbsp; Nº 06</small></div>
 <h1>December</h1><p class="promise">A monthly guide to what to notice, cook, sip and grow in San Diego County.</p>
-<div class="plate"><a href="./windansea-december.webp" aria-label="Open the full Windansea illustration"><img src="./windansea-december.webp" width="2021" height="778" fetchpriority="high" alt="Pelicans skim the surf at sunset as two surfers carry their boards past the exposed reef and Windansea shack."></a></div>
+<div id="county" role="group" aria-label="Explore San Diego County"><div class="plate"><a href="./windansea-december.webp" aria-label="Open the full Windansea illustration"><img src="./windansea-december.webp" width="2021" height="778" fetchpriority="high" alt="Pelicans skim the surf at sunset as two surfers carry their boards past the exposed reef and Windansea shack."></a></div>
+<div class="pager">
+<button id="prev" aria-label="Previous landscape">←</button>
+<small id="region" aria-live="polite" aria-atomic="true">Coast · 1 / 5</small>
+<button id="next" aria-label="Next landscape">→</button>
+</div></div>
 <p id="mood"></p>
 <nav aria-label="December chapters"><a href="outside/"><small>01</small><strong>Outside</strong><span>Moonlight &amp; minus tides</span></a><a href="kitchen/"><small>02</small><strong>Kitchen</strong><span>Sixteen winter dinners</span></a><a href="garden/"><small>03</small><strong>Garden</strong><span>Follow the winter light</span></a><a href="bar/"><small>04</small><strong>Bar</strong><span>Six winter pours</span></a><a href="elsewhere/"><small>05</small><strong>Elsewhere</strong><span>Juneau in June</span></a></nav>
-<section id="visit" hidden aria-label="December field marks">
-<div class="marks-head" id="week"><small id="weekly-label">This week</small><div class="paging"><button id="prev" aria-label="Previous week">‹</button><button id="range" aria-label="Show this week’s invitation"></button><button id="next" aria-label="Next week">›</button></div></div>
-<div class="marks-layout"><a class="to-guide" id="specimen" href="guide/#2"></a><div id="letter" aria-live="polite"></div></div>
-</section>
-<div id="county"><div id="home-status"></div><h2>Around San Diego County</h2><p>Where should we look next?</p><div id="county-list"></div></div></main><footer><a class="to-guide" href="guide/">Field guide</a><a href="archive/">Edition archive</a></footer></body></html>
+<a class="to-guide invitation" href="guide/#2">
+<strong>Open the Field Guide →</strong>
+<span>Can you spot a woodpecker’s pantry? Take 25 illustrated clues on your next walk, from the shore to the desert.</span>
+</a>
+<div id="home-status" hidden><a href="./"></a><button id="set-home"></button></div>
+</main><footer><a href="archive/">Edition archive</a></footer></body></html>

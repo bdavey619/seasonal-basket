@@ -74,7 +74,7 @@ The **Field guide** is a reference shared by the chapters. The **Basket** carrie
 
 > An illustration should reveal something the reader might otherwise walk past. A sentence should give it meaning. An invitation should encourage them to go find it for themselves.
 
-Keep one home edition. In *Around San Diego County*, give each landscape one illustrated discovery a reader can explore in a minute or two. Let them visit without changing home. Follow the strongest observation as far as it deserves to go.
+Keep one home edition. Let readers turn through the county one landscape at a time. Let them visit without changing home. Follow the strongest observation as far as it deserves to go.
 
 1. **Atmosphere.** Paint the place at a particular hour. A line of writing can add a sound or a smell.
 2. **Phenomenon.** Pick a change worth watching this month. Show it moving when motion helps explain it.
@@ -91,7 +91,7 @@ Across five marks, aim for at least one clue from human life and one from nature
 
 Check a local account before calling something a tradition. Distinguish a documented moment from a recurring event and a suggested outing from a claim about how everyone lives. Give credit to the people who make a ritual possible. Keep observation respectful and possible from a public place.
 
-On the cover, give the landscape room. Follow the seasonal description with the five chapters. Offer one illustrated observation for the week, then invite readers to explore the county. Keep the Field Guide beside the Basket. Open it on the full collection of Field Marks, with Market and Garden a tap away.
+On the cover, give the landscape room. Follow the seasonal description with the five chapters. Invite readers into the Field Guide with a question they can take outside. Save the drawings and weekly prompts for the guide. Keep the Field Guide beside the Basket. Open it on the full collection of Field Marks, with Market and Garden a tap away.
 
 Start with a picture worth pointing at. Name the subject and give the reader one clue they can recognize by sight, sound or smell. Explain what makes it remarkable and why this month is a good time to look. Suggest a specific place and leave room for chance.
 
