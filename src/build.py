@@ -2244,6 +2244,12 @@ def main():
     )
     write_page(SITE / "index.html", root_html)
 
+    # Keep all previously published URLs, including the original December cookbook.
+    # The illustrated issue and the archive landing page share the legacy month pages.
+    if current_dir == "december" and current_edition.get("edition_number") == 6:
+        almanac = SRC / "almanac" / "dist"
+        shutil.copytree(almanac, SITE, dirs_exist_ok=True)
+
     verify_links()
 
     print("\nBuild complete.")

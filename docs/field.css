@@ -1,0 +1,64 @@
+.mini.print{width:64px}
+.lesson{margin:16px 0 0;padding:10px 0;border-block:var(--line);scroll-margin:20px}
+.lesson summary{font-size:clamp(18px,3vw,23px);letter-spacing:-.025em}
+.lesson summary:before{content:"";width:32px;height:32px;background:url(lesson.webp) 50% 0/300% 300%;border-radius:50%;flex:none}
+.lesson:has(.tone1) summary:before{background-position:100% 50%}
+.lesson:has(.tone2) summary:before{background-position:50% 100%}
+.lesson summary:after{margin-left:auto}
+.studybox{margin:12px auto 16px;text-align:center;max-width:460px}
+.frames{position:relative;aspect-ratio:1;width:min(100%,340px);margin:15px auto;isolation:isolate;mix-blend-mode:multiply}
+.frames span{position:absolute;inset:0;background:url(lesson.webp) no-repeat;background-size:300% 300%;opacity:0;transition:opacity .32s ease}
+.frames .lit{opacity:1}
+.steps{display:flex;gap:6px;margin:16px auto 0}
+.steps button{padding:12px 2px;flex:1;font-size:clamp(10px,2vw,11px);letter-spacing:.3px}
+.steps [aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.studybox figcaption p{margin:14px 0 6px;line-height:1.45;font-size:17px}
+.studybox figcaption b{display:none}
+.studybox a{color:var(--rust);font:italic 16px Georgia}
+.atlas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 12px;margin:20px 0 28px}
+.atlas details{border:0;padding:0;min-width:0}
+.atlas summary{display:block;text-align:center;font:18px/1.15 Georgia;letter-spacing:-.025em}
+.spec{display:block;aspect-ratio:1;background:url(specimens.webp) no-repeat;background-size:400% 400%;mix-blend-mode:multiply;max-width:92%;margin:0 auto 10px}
+.atlas summary:after{content:none}
+.atlas details[open]{grid-column:1/-1}
+.atlas details[open] .spec{max-width:200px}
+.atlas details[open] summary:after{content:' −'}
+.note{font-size:17px}
+.note .row{font:italic 17px Georgia;color:var(--rust)}
+dialog.fieldnote{width:min(90vw,470px);max-height:90dvh;padding:22px;box-sizing:border-box;color:var(--ink)}
+.fieldnote form{margin:0 0 12px}
+.fieldnote .spec{width:min(57%,205px)}
+.fieldnote h2{font:normal 30px/1.1 Georgia;letter-spacing:-.04em;margin:0}
+.fieldnote button{padding:9px 15px}
+.fieldnote p{line-height:1.45}
+#reef{scroll-margin-top:20px}
+@media(max-width:580px){.atlas{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson summary{gap:9px}.mini.print{width:48px}}
+@media(prefers-reduced-motion:reduce){.frames span{transition:none}}
+@media print{.steps,.lesson summary:before{display:none}.studybox figcaption p[hidden],.studybox figcaption b{display:block}}
+.frames{aspect-ratio:196/186}
+.frames span{background-size:306.12245% 322.58065%}
+.frames span:nth-child(1){background-position-x:.5%!important}
+.frames span:nth-child(3){background-position-x:99.5%!important}
+.tone1 .frames span{background-position-y:46.6%!important}
+.tone2 .frames{aspect-ratio:196/212}
+.tone2 .frames span{background-size:306.12245% 283.01887%}
+.lesson summary:before{background-size:335% 335%}
+.lesson:has(.tone1) summary:before{background-position:96% 46%}
+dialog.fieldnote{background:var(--paper);border:none}
+.fieldnote form{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.fieldnote::backdrop{background:#112d25b0}
+.spec{filter:brightness(1.055)}
+.frames span{transition:none}
+@media(prefers-reduced-motion:no-preference){.frames .lit{animation:develop .28s ease-out}}
+@keyframes develop{from{opacity:.45}to{opacity:1}}
+@media print{#custom~details,#suggest,.order a,.lesson:not([open]){display:none}}
+.indexlink{margin:18px 0 40px;font-size:17px}.indexlink em{white-space:nowrap}.studybox figcaption p{min-height:4.35em}.lesson summary{justify-content:flex-start}
+#collection h3{scroll-margin-top:80px;font:normal 28px Georgia;letter-spacing:-1px;margin:20px 0 4px}
+.regions{display:flex;gap:8px 16px;flex-wrap:wrap;font:italic 16px Georgia;color:var(--rust)}
+.regions a{text-decoration:underline;text-underline-offset:4px;padding:4px 0}
+#collection .spec{filter:none}
+#collection .atlas{margin-top:8px}
+#collection .atlas summary{font-size:clamp(16px,2vw,19px)}
+@media(max-width:580px){#collection .atlas{gap:14px}#collection .spec{max-width:124px}}
+
+@media(min-width:581px){#collection .atlas{grid-template-columns:repeat(5,minmax(0,1fr))}}

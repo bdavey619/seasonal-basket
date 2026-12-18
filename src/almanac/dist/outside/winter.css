@@ -1,0 +1,30 @@
+.winter{max-width:660px}
+.winter h1{margin:0 0 16px}
+.intro{font-size:clamp(18px,1.7vw,21px);line-height:1.45}
+.intro p{margin:9px 0}
+.calendar{padding:15px 18px 6px;background:#eee9d8;margin:24px 0 7px;border-top:2px solid var(--ink)}
+.calendar a{display:grid;grid-template-columns:57px auto 62px;gap:7px;align-items:baseline;padding:12px 0;border-bottom:var(--line);line-height:1.25}
+.calendar a:last-child{border:0}
+.calendar small{margin-bottom:3px}
+time,.calendar em,.refs,.phases{font:14px/1.5 Arial,sans-serif}
+time{color:var(--rust);font-weight:bold}
+.calendar em{text-align:right;white-space:nowrap}
+details{scroll-margin-top:12px;padding:8px 0}
+summary{font-size:25px}
+summary span{flex:1;letter-spacing:-.03em;line-height:1.18}
+summary i{display:block;font:italic 16px Georgia;letter-spacing:0;margin-top:3px;color:#526554}
+summary:after{font:23px Georgia}
+.etch{width:68px;flex:none}
+article{padding:0 5px 6px}
+h3{font-size:23px}
+.refs{color:#505f53}
+article a{text-underline-offset:3px}
+.phases,.tides{display:flex;justify-content:space-around;text-align:center;margin:18px 0;padding:14px 0;background:#eee9d8}
+.phases div{flex:1}
+.phases svg{width:46px}
+.phases b{display:block;color:var(--rust)}
+.tides{font-size:30px}
+dl{display:grid;grid-template-columns:60px 1fr;gap:12px}
+dt{color:var(--rust);font-style:italic}
+dd{margin:0}
+@media(max-width:520px){.calendar{padding:12px 10px 2px}.calendar a{grid-template-columns:43px auto 51px;font-size:16px;align-items:center}.calendar em,time,.phases{font-size:12px}.etch{width:49px}summary{font-size:22px}summary i{font-size:15px}.winter{padding-top:6px}.winter h1{font-size:clamp(36px,10vw,46px)}.intro{font-size:17px}article{padding:0 0 5px}.phases svg{width:38px}}

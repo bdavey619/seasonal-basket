@@ -1,149 +1,149 @@
-# Seasonal — Editorial Manifesto
+# Seasonal
 
-## Why Seasonal Exists
+*An almanac for living in closer connection with the world around you.*
 
-We have more recipes than we could cook in a lifetime.
+## Why we make it
 
-Every grocery store carries food from every season. Every search returns thousands of recipes. Every social feed offers another beautiful meal we will probably never make.
+There is a quiet pleasure in knowing what time of year it is without looking at a calendar.
 
-Yet many of us walk into a grocery store with less confidence than ever.
+The changing position of the sunset. The arrival of the first winter swell. The sweetness of an orange in December. The appearance of new growth on a plant you've been tending for months.
 
-We do not know what is actually in season.
+These small observations give texture to our lives. They distinguish one month from the next and deepen our relationship with the places we call home.
 
-We do not know what deserves our attention.
+Seasonal exists to cultivate that awareness.
 
-We do not know what to make once we bring it home.
+## Teach people how to read a place
 
-Seasonal exists to replace abundance with guidance.
+Seasonal is an illustrated guide to noticing more of the world around you.
 
-Not by giving people more.
+The season is written into the natural world and the lives of the people who inhabit it. Look at what grows, what arrives and what disappears. Listen for a change in the street. Notice what people carry, where they gather, how they care for a building and what they do with the light they have.
 
-By helping them notice what is already here.
+A gap in a palm roof can tell you as much about winter as a line of mussels. Follow the connection. Who opened the roof? What comes over the rocks in December? Give a reader enough to recognize the clue on the next walk and explain it to someone beside them.
 
-## Our Belief
+**After a few minutes with Seasonal, what will someone notice tomorrow that they would have overlooked yesterday?**
 
-A good July should not feel like a good January.
+## Cultivate a sense of place
 
-The year has rhythm.
+Familiarity has a way of making extraordinary things ordinary. We drive past landscapes we have never explored, eat food without knowing where it grows, and live beside natural phenomena we scarcely understand.
 
-Tomatoes belong to July.
+Seasonal exists to renew our curiosity about the places we call home.
 
-Figs belong to September.
+We believe a person can spend a lifetime discovering the richness of a single region. We encourage readers to look more closely at their immediate surroundings and occasionally venture beyond them.
 
-Citrus belongs to January.
+Someone in Windansea might spend a December morning listening for acorn woodpeckers beneath the oaks in Alpine. Someone in Alpine might come to the coast that afternoon to see what the falling tide leaves behind. Both get to discover another December close to home.
 
-When we eat with the season, the calendar becomes something we can taste.
+Every edition should offer a reason to step outside, a reason to try something unfamiliar, and a reason to return home with a slightly different perspective.
 
-## Repetition Is Appreciation
+**There is a great deal of world close to home.**
 
-The best ingredient of the month deserves repetition.
+## Preserve a sense of wonder
 
-A tomato should not appear once.
+A child points to a picture of a woodpecker over breakfast. By lunch, two people are standing under an oak, looking for its pantry.
 
-It should quietly shape the week.
+Seasonal should give a parent something to show their child, a friend somewhere to take another friend, and a person walking alone something new to wonder about.
 
-The same basket can become sandwiches, salads, bowls, pasta, and a weekend meal.
+Every month should bring a handful of things to look forward to, things to look for, and things worth sharing.
 
-Repetition is not boring.
+**Leave people excited to go outside.**
 
-It is appreciation.
+## Five ways into the month
 
-## Better Ingredients Need Less Work
+**Outside** helps you recognize a change in the sky, water, light or life around you. We give you a clue you can look for on a familiar walk.
 
-Cooking should become simpler as ingredients become better.
+**Kitchen** helps you recognize what tastes especially good now and cook something worth repeating. Our [original kitchen philosophy](KITCHEN_MANIFESTO.md) still holds. Keep the meal. Change the season.
 
-Peak-season produce asks less of us.
+**Garden** gives you a part in the process. A single pot, a windowsill or an opportunity to observe a neighbor's tree is enough.
 
-A July tomato needs olive oil and salt.
+**Bar** lets you explore the season through aroma and taste. A sprig of rosemary between your fingers can change a glass of sparkling water.
 
-A ripe peach needs almost nothing.
+**Elsewhere** connects one local clue to a season worth traveling for. Give readers time to plan and a handful of things to recognize on arrival.
 
-The best meals often have the fewest steps.
+The **Field guide** is a reference shared by the chapters. The **Basket** carries choices from Kitchen and Bar. The **Archive** keeps earlier editions within reach.
 
-## Farmers Are Our Teachers
+## Our editorial principles
 
-The people who grow food know things recipe websites often forget.
+- **Be local.** Write something a person who lives here would recognize. Listen when they tell us it feels wrong.
+- **Be curious.** Explain why a change happens now. Leave room for a surprising year.
+- **Be selective.** Choose a few things worth remembering. Give the best one space.
+- **Be practical.** Offer something to try on an ordinary weekday with ordinary equipment.
+- **Be beautiful.** Give the words room to breathe. Let the character of the place guide the palette and the marks on the page.
+- **Be seasonal.** Give each month its own personality. Let familiar subjects return when they have something new to teach.
+- **Encourage independence.** Leave readers with the confidence to recognize ripeness, read their own light or make a good choice without opening the guide again.
 
-How to smell a peach.
+## Teach people how to see
 
-How to choose corn.
+> An illustration should reveal something the reader might otherwise walk past. A sentence should give it meaning. An invitation should encourage them to go find it for themselves.
 
-When basil is happiest.
+Keep one home edition. Let readers turn through the county one landscape at a time. Let them visit without changing home. Follow the strongest observation as far as it deserves to go.
 
-How long tomatoes belong on the counter.
+1. **Atmosphere.** Paint the place at a particular hour. A line of writing can add a sound or a smell.
+2. **Phenomenon.** Pick a change worth watching this month. Show it moving when motion helps explain it.
+3. **Discovery.** Put the clue in the drawing. Let the reader open it for the name, the reason and a source.
+4. **Invitation.** Name a place, a time and one small thing to try. Be precise about access and honest about what might appear.
 
-Their wisdom deserves a place beside every ingredient.
+Keep the first glance light. Save extended reading for the curious. A recipe, drink or garden idea belongs when it grows naturally out of the observation.
 
-## Confidence Is More Valuable Than Choice
+Cover the captions. Can you still see what to look for? Close the guide. Would you recognize it tomorrow?
 
-The goal is not to show everything someone could buy.
+### Field Marks
 
-The goal is to help them know exactly what to buy this week.
+Across five marks, aim for at least one clue from human life and one from nature. Let the place decide the balance. Food, objects, sounds, light, architecture, work and rituals all belong. A familiar object earns its space when the reader can see how the season changes its use.
 
-A smaller basket creates better meals.
+Check a local account before calling something a tradition. Distinguish a documented moment from a recurring event and a suggested outing from a claim about how everyone lives. Give credit to the people who make a ritual possible. Keep observation respectful and possible from a public place.
 
-## Meals Happen in Real Life
+On the cover, give the landscape room. Follow the seasonal description with the five chapters. Invite readers into the Field Guide with a question they can take outside. Save the drawings and weekly prompts for the guide. Keep the Field Guide beside the Basket. Open it on the full collection of Field Marks, with Market and Garden a tap away.
 
-Most dinners are not celebrations.
+Start with a picture worth pointing at. Name the subject and give the reader one clue they can recognize by sight, sound or smell. Explain what makes it remarkable and why this month is a good time to look. Suggest a specific place and leave room for chance.
 
-They are Tuesday.
+End with a small invitation. *Can you find the pantry before you find the bird?*
 
-They are after work.
+Let discovery be its own reward. Skip the badges, streaks and completion scores. Even if the woodpecker never appears, two people may walk home looking at every oak along the way.
 
-They are made with leftovers.
+Before publishing, read it aloud. Could someone point to the picture and ask, *“Should we go look for it?”*
 
-Seasonal embraces repetition because real kitchens do.
+## Teach through illustration
 
-## Food Is Local Knowledge
+A reader should be able to learn something simply by looking. Use illustration to awaken curiosity, explain relationships and make unfamiliar things approachable. Give the reader the pleasure of discovering something for themselves.
 
-Every month has its own character.
+**See it. Understand it. Explore it.** Give the eye a way in, name the important detail in a sentence, then let curiosity lead to the full story.
 
-Every region has its own rhythm.
+- **Atmosphere.** Set the reader down in a particular month and place. A low sun catches the windows above Windansea.
+- **Discovery.** Help someone choose. Show the shape of a glass, the finish of a dish or the space a plant will occupy.
+- **Instruction.** Show the decision that matters. A pale potato, a golden one and a burnt one tell a cook when to turn the panful.
+- **Understanding.** Hold the viewpoint still and change one thing. Show the same reef at high and low tide.
 
-Every farmers market tells a different story.
+Before publishing, cover the text. What can a reader now recognize, compare or do? Then cover the picture. Keep the same lesson available in words, including measurements, timing and safety cues. Check the drawing against the recipe or local evidence. Label an imagined scene or a diagram when precision matters.
 
-The goal is not to become an expert.
+## Anticipation is part of the season
 
-The goal is to belong where you are.
+A seedling on the sill, a low tide circled on the calendar, a June evening imagined in December. Looking forward to something changes how we spend the time in between.
 
-## What We Publish
+San Diego is home. Give readers a reason to step outside today and a way to discover a different corner of the county this month. For a journey that takes planning, look several months ahead. A flight booked in winter can begin with a drawing of a long summer evening.
 
-Every month contains only enough.
+## Elsewhere and The Local Season
 
-One basket.
+When does a place feel most like itself? The Local Season asks what a resident would miss after moving away. Start with an ordinary moment someone could join. Look for the change in routine that a particular month makes possible. Someone who lives there should recognize it, and someone who has never been should want to go.
 
-A handful of ingredients.
+Keep the full almanac rooted at home. Offer one invitation in Elsewhere. Let the reader find another place by city or by month, drawing from the existing collection of essays. Give the featured illustrated guide its own space above a separate calendar of city essays. Preserve the original writing as the collection grows.
 
-Simple meals.
+A field guide earns its place with one scene, a handful of illustrated clues, something to taste, a way to spend a day and a short note on what to arrange ahead. Show the clue first. Say where to find it and why it matters now. Name the uncertainties. Let someone enjoy the guide in a few minutes, then carry one question outside.
 
-One drink.
+Choose a city and a window. Publish early enough to plan. Reuse that guide in future years after checking local sources and links. Keep dates, availability and conditions with their providers. Ask a resident what rings true and what we missed before expanding. Another full monthly edition should follow evidence that people want one.
 
-One weekend meal.
+## The editorial test
 
-One thing worth noticing.
+Use the [edition review](EDITION_REVIEW.md) before sharing a new issue.
 
-Nothing more.
+What is happening here? Why now? How can someone experience it for themselves?
 
-## Our Voice
+Answer those questions in plain language. Make a connection across chapters when it helps a reader do something. Let a lovely observation stand on its own when it doesn't.
 
-We are not chefs.
+When we invite readers farther afield, ask what they might overlook on their own. What could they see, hear or taste here this week? What might they notice differently on the way home?
 
-We are not critics.
+## What success looks like
 
-We are not influencers.
+Someone walks through their neighborhood in December and notices something they would have walked past a year ago.
 
-We are guides.
+They understand why it's happening.
 
-We speak with the humility of a farmer, the curiosity of a home cook, and the confidence that comes from paying attention year after year.
-
-We never try to impress.
-
-We simply help people notice.
-
-## Success
-
-Success is not cooking every meal.
-
-Success is walking into the grocery store already knowing what you are excited to buy.
-
-Success is tasting July.
+And they're excited to see what January brings.
