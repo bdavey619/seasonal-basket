@@ -1990,6 +1990,25 @@ def build_redirect_page(target, canonical_url):
 """
 
 
+def version_almanac_assets(almanac):
+    """Give returning visitors the scripts and styles for this exact build."""
+    asset_tag = re.compile(r'(<(?:script|link)\b[^>]*?\s(?:src|href)=")([^"?#:]+\.(?:js|css))"')
+    for source in almanac.rglob("*.html"):
+        page = SITE / source.relative_to(almanac)
+
+        def version(match):
+            asset = (page.parent / match[2]).resolve()
+            if SITE.resolve() not in asset.parents:
+                return match[0]
+            stamp = hashlib.sha256(asset.read_bytes()).hexdigest()[:12]
+            return f'{match[1]}{match[2]}?v={stamp}"'
+
+        html = page.read_text(encoding="utf-8")
+        updated = asset_tag.sub(version, html)
+        if updated != html:
+            page.write_text(updated, encoding="utf-8")
+
+
 def verify_links():
     """
     Walk every built page and confirm each internal link resolves to a real file.
@@ -2264,6 +2283,7 @@ def main():
     if current_dir == "december" and current_edition.get("edition_number") == 6:
         almanac = SRC / "almanac" / "dist"
         shutil.copytree(almanac, SITE, dirs_exist_ok=True)
+        version_almanac_assets(almanac)
 
     verify_links()
 
