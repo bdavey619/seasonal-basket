@@ -1225,13 +1225,23 @@ const marketData={
 }
 ;(()=>{
   const {foods,dishes}=marketData
-  function list(picks){
+  function yieldOf(id){
+    if(id==='pernil-pork-shoulder')return '8 pork portions · sides for 2'
+    if(id==='pasta-e-fagioli')return 'About 5 bowls'
+    if(dishes[id].parent)return '1 saved serving'
+    return dishes[id].kind?'1 serving':'Serves 2'
+  }
+  function list(picks,batches={}){
+    const times=id=>batches[id]||1
     const amounts={}
     for(const id of picks) for(const [k,v] of Object.entries(dishes[id].needs)){
-      amounts[k]=(amounts[k]||0)+v
+      amounts[k]=k==='jal'?Math.max(amounts[k]||0,times(id)):(amounts[k]||0)+v*times(id)
     }
-    if(picks.includes('pernil-pork-shoulder')) delete amounts.roast
-    for(const k of ['salt','pepper','chile','jal']) if(amounts[k]) amounts[k]=1
+    if(picks.includes('pernil-pork-shoulder')&&amounts.roast){
+      amounts.roast-=6*times('pernil-pork-shoulder')
+      if(amounts.roast<=0)delete amounts.roast
+    }
+    for(const k of ['salt','pepper','chile']) if(amounts[k]) amounts[k]=1
     return amounts
   }
   const cost=(k,v)=>foods[k][2]?Math.ceil(v/foods[k][2]-1e-6)*foods[k][3]:0
@@ -1254,6 +1264,6 @@ const marketData={
     'bread yog egg parm jack but ric feta'.split(' ').includes(k)?3:
     'tort white black tom salsa olive cap jal crumb juice soda stock pasta rig lent dates nectar beer cider cin bourbon bitters'.split(' ').includes(k)?4:1
 
-  Object.assign(marketData,{list,cost,total,partial,amount,category,groups})
+  Object.assign(marketData,{yieldOf,list,cost,total,partial,amount,category,groups})
 })()
 if(typeof module!=='undefined') module.exports=marketData

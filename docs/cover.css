@@ -1,85 +1,30 @@
-body{max-width:1100px;width:90%;background:#f8f4e8}
-header{border-bottom:3px double;padding:13px 0}
-header small{color:inherit}
-.bag{padding:8px 14px}
-.folio{display:flex;justify-content:space-between;margin:19px 0 0}
-.folio small{color:var(--ink);letter-spacing:1.8px}
-main h1{font:normal clamp(74px,11.8vw,143px)/.99 Georgia,serif;text-align:center;letter-spacing:-.068em;margin:-.23em 0 .12em;padding-right:.05em}
-.story{display:grid;grid-template-columns:44% 1fr;align-items:center;gap:3%;padding:24px 0}
-.story h2{font-size:clamp(27px,3.15vw,41px);margin:6px 0 0}
-.story p{margin:0;font-size:clamp(17px,1.5vw,20px);line-height:1.45}
-.story a{color:var(--rust);text-underline-offset:4px;white-space:nowrap;font-style:italic}
-nav{max-width:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid;margin:0;padding:20px 0;font:normal 18px Georgia;text-transform:none;letter-spacing:0}
-nav a{padding:0 12px 0 22px;border:0;border-left:var(--line);position:relative}
-nav a:first-child{padding-left:0;border:0}
-nav strong{font:normal clamp(28px,3vw,40px) Georgia;letter-spacing:-.05em}
-nav small{display:inline;margin-right:9px;vertical-align:top;line-height:2.4}
-nav span{display:block;font:italic 16px Georgia;margin-top:4px}
-footer{font-size:10px}
-@media(max-width:810px){
-main h1{margin:8px auto 14px;font-size:16.8vw}
-nav{grid-template-columns:1fr 1fr;padding:0}
-nav a,nav a:first-child{border:0;padding:12px 0}
-nav a:nth-child(even){padding-left:12px}
-nav a:nth-child(n+3){border-top:var(--line)}
-.story{display:block;padding:18px 0}
-.story p{margin-top:8px;font-size:16px}
-nav span{font-size:14px}
-header small{display:none}
-.folio{margin-top:14px}
-.folio small,.story small{font-size:10px;letter-spacing:1.2px}
-}
-@media(max-width:400px){nav span{font-size:13px}.story h2{font-size:26px}}
-
-header{padding:21px 0}
-.folio{margin-top:26px}
-main h1{margin:0 auto .2em}
-.story{padding:36px 0}
-.story p{line-height:1.55}
-nav{padding:28px 0}
-nav a{display:block}
-nav span{line-height:1.4}
-@media(max-width:740px){
-header{padding:17px 0}
-.folio{margin-top:22px}
-main h1{margin:16px auto 23px;font-size:18.6vw}
-.story{padding:28px 0}
-.story h2{font-size:33px;margin:9px 0 12px}
-.story p{font-size:18px}
-nav{padding:0;grid-template-columns:1fr}
-nav a,nav a:first-child,nav a:nth-child(even){display:grid;grid-template-columns:30px 1fr auto;align-items:center;padding:20px 0;border:0;border-bottom:var(--line)}
-nav a:last-child{border:0}
-nav a:after{content:"→";grid-area:1/3/3/4;color:var(--rust);font-size:23px}
-nav strong{font-size:29px}
-nav span{grid-column:2;font-size:16px;margin-top:3px}
-}
+body{max-width:1100px;width:90%;background:#f8f4e8;overflow-anchor:none}
+html{scrollbar-gutter:stable}
+header{border-bottom:3px double;padding:14px 0}
+.issue{text-align:right;font:normal clamp(16px,2vw,21px)/1.25 Georgia,serif}
+.issue small{display:block;font-size:10px;letter-spacing:1.4px;margin-top:3px}
+main h1{font:normal clamp(56px,11vw,129px)/1 Georgia,serif;text-align:center;letter-spacing:-.068em;margin:4px auto 10px;padding-right:.05em}
+.promise{text-align:center;font:normal clamp(16px,1.7vw,21px)/1.35 Georgia;margin:0 auto 22px;text-wrap:balance}
 .plate a{display:block;cursor:zoom-in}
 .plate img{display:block;width:100%;height:auto;aspect-ratio:2021/778;object-fit:cover;object-position:52% center}
-@media(max-width:600px){.plate img{aspect-ratio:2/1}}
-#mood{font:italic clamp(17px,1.6vw,21px)/1.42 Georgia;max-width:740px;text-align:center;margin:20px auto 27px}
-main h1{margin-bottom:.08em}
-.promise{text-align:center;font:normal clamp(16px,1.7vw,21px)/1.35 Georgia;margin:0 auto 22px;text-wrap:balance}
-@media(min-width:961px){nav[aria-label="December chapters"]{grid-template-columns:repeat(5,1fr)}nav[aria-label] a{padding-left:12px;padding-right:6px}nav[aria-label] a:first-child{padding-left:0}nav[aria-label] strong{font-size:clamp(26px,2.7vw,35px)}}
-@media(min-width:741px) and (max-width:960px){nav[aria-label] a:after{content:none}nav[aria-label="December chapters"]{grid-template-columns:repeat(5,1fr)}nav[aria-label] a{border:0;padding:8px}nav[aria-label] small{display:block}nav[aria-label] strong{font-size:24px}nav[aria-label] span{font-size:14px}}
-
-@media(max-width:740px){nav strong{font-size:24px}nav small{margin-right:4px}nav span{font-size:13px}nav a,nav a:first-child,nav a:nth-child(even){padding:10px 0}nav a:nth-child(even){padding-left:0}}
-
-.pager{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:4px}
-.pager button{border:0;color:var(--rust);font:24px Georgia;padding:0;width:46px;height:44px}
+.pager{display:grid;grid-template-columns:44px minmax(0,210px) 44px;justify-content:center;align-items:center;margin:3px auto}
+.pager button{border:0;color:var(--rust);font:24px Georgia;padding:0;width:44px;height:44px}
 .pager button:hover{background:#81401610}
-#region{color:var(--ink);min-width:185px;text-align:center}
-#mood{margin-top:4px;text-wrap:pretty}
-.invitation{border-top:var(--line);display:flex;align-items:center;justify-content:center;gap:5%;padding:28px 0}
-.invitation strong{font:normal clamp(24px,3vw,34px)/1.15 Georgia;letter-spacing:-.04em;color:var(--rust)}
-.invitation span{max-width:47%;font:italic 18px/1.45 Georgia}
-.invitation:hover strong,.tools .to-guide:hover,#home-status a{text-decoration:underline;text-underline-offset:4px}
-#home-status:not([hidden]){display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:16px;padding-bottom:16px}
+#region{color:var(--ink);text-align:center;letter-spacing:1px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.caption{display:grid;max-width:700px;margin:auto}
+.caption p{grid-area:1/1;margin:0;font:italic clamp(17px,1.6vw,20px)/1.4 Georgia;text-align:left}
+.invitation{display:block;width:fit-content;margin:2px auto 12px;padding:10px 15px;color:var(--rust)}
+.invitation strong{font:normal 23px Georgia;letter-spacing:-.5px}
+.invitation:hover,#home-status a{text-decoration:underline;text-underline-offset:4px}
+#home-status:not([hidden]){display:flex;align-items:center;justify-content:center;gap:15px;padding-bottom:16px;font-size:15px}
 #home-status button{font-size:10px;letter-spacing:.5px}
-@media(max-width:740px){
- .folio small{letter-spacing:.65px}
- #mood{font-size:16px;text-align:left;margin:2px auto 16px}
- .invitation{display:block;padding:21px 0}
- .invitation span{display:block;max-width:none;margin-top:7px;font-size:16px}
+footer{font-size:10px}
+@media(max-width:600px){
+main h1{font-size:18vw;margin:8px auto}
+.promise{margin-bottom:15px}
+.plate img{aspect-ratio:2/1}
+.caption p{font-size:16px}
+footer{letter-spacing:.35px;flex-wrap:wrap;gap:10px}
 }
 /* Keep the orchard, bird, pines and ocotillo visible in the narrower phone frame. */
 @media(max-width:600px){
@@ -87,3 +32,4 @@ main h1{margin-bottom:.08em}
  .plate img.foothills,.plate img.mountains{object-position:18% center}
  .plate img.desert{object-position:6% center}
 }
+.pager button{font-family:"DejaVu Sans",Arial,sans-serif}.invitation strong{font-family:Georgia,"DejaVu Serif",serif}footer{font-family:Arial,"DejaVu Sans",sans-serif}

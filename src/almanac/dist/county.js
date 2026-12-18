@@ -3,7 +3,7 @@ const places=window.countyPlaces
 const ids=Object.keys(places)
 const $=s=>document.querySelector(s)
 const key='seasonal:sd:home'
-const valid=id=>Object.hasOwn(places,id)
+const valid=id=>Object.prototype.hasOwnProperty.call(places,id)
 let home='coast'
 try{let h=localStorage.getItem(key);if(valid(h))home=h}catch{}
 const query=new URLSearchParams(location.search)
@@ -16,6 +16,15 @@ if(/^[1-5]$/.test(mark)||/^[1-5]$/.test(week)||['#week','#visit','#tend'].includ
  else if(/^[1-5]$/.test(week))target.set('week',week)
  location.replace('guide/?'+target+'#2')
  return
+}
+// Stack invisible copies so the caption and its link stay put across landscapes.
+const caption=$('#mood').parentElement
+if(caption) for(const p of Object.values(places)){
+ const line=document.createElement('p')
+ line.textContent=p.note
+ line.style.visibility='hidden'
+ line.setAttribute('aria-hidden','true')
+ caption.append(line)
 }
 const plate=$('.plate')
 const full=$('.plate a')

@@ -5,7 +5,7 @@
   const $$=s=>Array.from(document.querySelectorAll(s))
   const money=cents=>'$'+(cents/100).toFixed(2)
   const box=$('#custom')
-  let picks=[],checked={},hiding=false
+  let picks=[],batches={},checked={},hiding=false
   function add(id){
     const parent=dishes[id].parent
     if(parent){
@@ -24,27 +24,34 @@
     if(picks.includes(id)) picks=picks.filter(k=>k!==id && dishes[k].parent!==id)
     else if(chooseLunch(id)) add(id)
   }
-  const list=()=>marketData.list(picks)
+  const list=()=>marketData.list(picks,batches)
   const {total,partial,cost,amount,category,groups}=marketData
   function save(){
+    for(const id of Object.keys(batches))if(!picks.includes(id))delete batches[id]
     const items=list()
     for(const k of Object.keys(checked)) if(checked[k]!==items[k]) delete checked[k]
-    try{localStorage.setItem(key,JSON.stringify({picks,checked}))}
+    try{localStorage.setItem(key,JSON.stringify({picks,checked,batches}))}
     catch{if(!$('#warning')) $('header').insertAdjacentHTML('afterend','<p id="warning">Storage unavailable. Picks will be lost when leaving this page.</p>')}
   }
   function load(){
     try{
       const data=JSON.parse(localStorage.getItem(key)||'{}')
       picks=[]
-      for(const id of data.picks||[]) if(Object.hasOwn(dishes,id)) add(id)
+      for(const id of data.picks||[]) if(Object.prototype.hasOwnProperty.call(dishes,id)) add(id)
+      batches={}
+      for(const id of picks){
+        const n=data.batches?.[id]
+        if(Number.isInteger(n)&&n>1&&n<=12)batches[id]=n
+      }
       checked=data.checked||{}
     }catch{}
     render()
   }
   function pickRow(id,why=''){
     const d=dishes[id]
-    const title=d.kind==='Drink'?'<a href="../pour-'+id+'/">'+d.name+' →</a>':d.method?'<details><summary>'+d.name+'</summary><p>'+d.method+'</p></details>':'<a href="../'+id+'/">'+d.name+' →</a>'
-    return '<div class="pickrow"><div>'+title+(why?'<i>'+why+'</i>':'')+'</div><button data-pick="'+id+'"></button></div>'
+    const title=d.kind==='Drink'?'<a href="../pour-'+id+'/">'+d.name+'</a>':d.method?'<details><summary>'+d.name+'</summary><p>'+d.method+'</p></details>':'<a href="../'+id+'/">'+d.name+'</a>'
+    const multiplier=picks.includes(id)?'<div class="multiplier"><span>'+marketData.yieldOf(id)+' per batch</span><select data-batches="'+id+'" aria-label="Batches of '+d.name+'">'+Array.from({length:12},(_,i)=>'<option value="'+(i+1)+'" '+((batches[id]||1)===i+1?'selected':'')+'>'+(i+1)+'×</option>').join('')+'</select></div>':''
+    return '<div class="pickrow"><div>'+title+multiplier+(why?'<i>'+why+'</i>':'')+'</div><button data-pick="'+id+'"></button></div>'
   }
   function suggest(items){
     const options=[]
@@ -83,18 +90,25 @@
   function basket(items){
     $('#suggest').innerHTML=suggest(items)
     if(!picks.length){
-      box.innerHTML='<p>Choose a dish or start with a suggested week. Your shopping list will appear here.</p>'
-        +'<a class="row" href="../kitchen/">Choose a meal</a><a class="row" href="../bar/">Choose a drink</a>'
+      box.innerHTML='<p>Choose a dish or start with this week’s menu. Your shopping list will appear here.</p>'
+        +'<a class="row" href="../kitchen/">This week’s menu</a><a class="row" href="../bar/">Choose a drink</a>'
       return
     }
     const open=$('#chosen')?.open
+    const notes=picks.filter(id=>dishes[id].parent).map(id=>{
+      const parent=dishes[id].parent
+      const needed=batches[id]||1
+      const made=(batches[parent]||1)*(parent==='pasta-e-fagioli'?5:2)
+      return needed>=made?'Check '+dishes[id].name+'. You need '+needed+' saved portions from '+dishes[parent].name+'. Increase the dinner batches or reduce lunches.':''
+    }).filter(Boolean)
     const rows=groups.map((name,i)=>{
       const keys=Object.keys(items).filter(k=>category(k)===i)
       return keys.length?'<div class="aisle"><small>'+name+'</small>'+keys.map(k=>grocery(k,items[k])).join('')+'</div>':''
     }).join('')
-    box.innerHTML='<details id="chosen" '+(open?'open':'')+'><summary>Edit picks · '+picks.length+'</summary>'+picks.map(id=>pickRow(id)).join('')+'<button id="clear">Clear basket</button></details>'+
-      '<div class="order"><a href="../kitchen/">+ Meals</a><a href="../bar/">+ Drinks</a><b>'+(partial(items)?'Priced items only · ':'About ')+money(total(items))+'</b></div>'+
-      '<p class="meta">One batch each. Target online package estimates exclude unpriced ingredients, pantry items and leftovers. Check off anything you already have. Saved in this browser.</p>'+
+    box.innerHTML='<details id="chosen" '+(open?'open':'')+'><summary>Edit picks &amp; batches · '+picks.length+'</summary><p class="meta">For four people, choose 2× for a dinner that serves two. The list scales ingredients only. Follow the original recipe one batch at a time. Count lunches too. For four people tonight and one lunch tomorrow, make 3 batches of a two-serving recipe.</p>'+picks.map(id=>pickRow(id)).join('')+'<button id="clear">Clear basket</button></details>'+
+      notes.map(note=>'<p role="status" class="batchNote">'+note+'</p>').join('')+
+      '<div class="order"><a href="../kitchen/#0">+ Meals</a><a href="../bar/">+ Drinks</a><b>'+(partial(items)?'Priced items only · ':'About ')+money(total(items))+'</b></div>'+
+      '<p class="meta">' + (picks.some(id=>batches[id]>1)?'Custom batches.':'One batch each.')+' Target online package estimates exclude unpriced ingredients, pantry items and leftovers. Check off anything you already have. Saved in this browser.</p>'+
       '<div class="actions"><button id="hide"></button><button id="copyList">Copy remaining</button></div><small role="status" id="remaining"></small>'+rows
     progress()
   }
@@ -125,6 +139,14 @@
     })
   }
   document.addEventListener('change',({target:b})=>{
+    if(b.dataset.batches){
+      const id=b.dataset.batches
+      batches[id]=Number(b.value)
+      save()
+      render()
+      $('[data-batches="'+id+'"]').focus({preventScroll:true})
+      return
+    }
     const k=b.dataset.food
     if(!k) return
     if(b.checked) checked[k]=list()[k]
@@ -148,7 +170,13 @@
     save()
     render()
   })
-  window.addEventListener('pageshow',e=>{if(e.persisted) load()})
+  marketData.addMenu=ids=>{
+    for(const id of ids)if(chooseLunch(id))add(id)
+    save()
+    render()
+    return ids.filter(id=>picks.includes(id)).length
+  }
+  window.addEventListener('pageshow' ,e=>{if(e.persisted) load()})
   window.addEventListener('storage',e=>{if(e.key===key) load()})
   load()
 })()

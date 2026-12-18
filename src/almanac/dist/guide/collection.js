@@ -7,7 +7,7 @@
  const param=new URLSearchParams(location.search).get('place')
  let home
  try{home=localStorage.getItem('seasonal:sd:home')}catch{}
- const first=[param,home,'coast'].find(id=>Object.hasOwn(names,id))
+ const first=[param,home,'coast'].find(id=>Object.prototype.hasOwnProperty.call(names,id))
  const regions=[first,...Object.keys(names).filter(id=>id!==first)]
  const link=(href,label)=>'<a class="row" href="'+(href.startsWith('https:')?href:'../'+href)+'">'+label+(href.startsWith('https:')?' ↗':' →')+'</a>'
  const weeks=['1–6','7–13','14–20','21–27','28–31']
@@ -32,9 +32,9 @@
  }).join('')
  function restore(){
    const key=location.hash.slice(1)
-   if(!key||Object.hasOwn(names,key)||key==='2'){
+   if(!key||Object.prototype.hasOwnProperty.call(names,key)||key==='2'){
      show(2)
-     if(Object.hasOwn(names,key))document.getElementById(key).scrollIntoView()
+     if(Object.prototype.hasOwnProperty.call(names,key))document.getElementById(key).scrollIntoView()
    }else if(['0','1'].includes(key))show(Number(key))
  }
  restore()

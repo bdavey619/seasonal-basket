@@ -1,5 +1,5 @@
 # December 2026 · San Diego County
 
-The illustrated release candidate includes five chapters, 25 county Field Marks, 16 dinners, six core drinks and an illustrated Juneau guide. See [build instructions](README.md) and [manual checks](EDITION_REVIEW.md).
+The [December inventory](DECEMBER_2026.md) records five weekly menus, 25 Field Marks and the featured regional and travel guides. The smaller Phoenix example lives under make/ alongside its starter ZIP.
 
-Before publication, verify external links and price assumptions, test recipes in a kitchen and review on a physical phone. The calendar links to essays maintained separately at bdavey.co. Recheck the essay index when those change.
+See the [monthly playbook](MONTHLY_PLAYBOOK.md), [build instructions](README.md) and [manual checks](EDITION_REVIEW.md). Physical phone testing, kitchen testing and fresh checks of local sources and prices are separate from automated software checks.

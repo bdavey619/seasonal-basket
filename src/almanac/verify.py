@@ -27,7 +27,7 @@ for page in pages:
     Scan().feed(html)
     if 'id="count"' in html and page != root / 'index.html':
         nav = html.split('<nav aria-label="Chapters">')[1].split('</nav>')[0]
-        assert re.findall(r'>([^<>]+)</a>', nav)==['Outside','Kitchen','Garden','Bar','Elsewhere'], page
+        assert re.findall(r'>([^<>]+)</a>', nav)==['Kitchen','Bar','Garden','Outside','Elsewhere'], page
         assert 'Field guide' in html.split('</header>')[0], page
 for css in root.rglob('*.css'):
     links.extend((css,url.strip('"\'')) for url in re.findall(r'url\((.*?)\)', css.read_text()))

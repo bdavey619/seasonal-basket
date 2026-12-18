@@ -1958,7 +1958,19 @@ def verify(edition_slug, ingredient_slugs, meal_slugs, house_flavor_slugs, ing_i
         print(f"\n  Verification passed. {len(expected_pages)} expected files confirmed.")
 
 
-HREF_RE = re.compile(r'href="([^"]*)"')
+from html.parser import HTMLParser
+
+class PageLinks(HTMLParser):
+    """Collect real href attributes, ignoring JavaScript template strings."""
+    def __init__(self):
+        super().__init__()
+        self.links = []
+
+    def handle_starttag(self, tag, attrs):
+        href = dict(attrs).get("href")
+        if href:
+            self.links.append(href)
+
 
 def build_redirect_page(target, canonical_url):
     """A page that has moved. Forwards immediately, with a plain link as fallback."""
@@ -1987,7 +1999,10 @@ def verify_links():
     broken  = []
     checked = 0
     for page in sorted(SITE.rglob("index.html")):
-        for href in HREF_RE.findall(page.read_text(encoding="utf-8")):
+        parser = PageLinks()
+        parser.feed(page.read_text(encoding="utf-8"))
+        parser.close()
+        for href in parser.links:
             if href.startswith(("http://", "https://", "mailto:", "data:", "#")):
                 continue
             target = href.split("#", 1)[0].split("?", 1)[0]

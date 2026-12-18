@@ -48,3 +48,7 @@
 #readings em{grid-column:1;font-size:16px}
 #readings small{grid-column:2;grid-row:1/3;font-size:10px}
 }
+
+.upcoming{text-align:center;color:#646961;border-top:var(--line);padding:28px 0}
+.upcoming small{color:inherit;padding:0}
+.upcoming p{font:italic clamp(16px,2vw,23px) Georgia,serif;margin:12px 0}

@@ -29,9 +29,26 @@
  }
  jump()
  window.addEventListener('hashchange',jump)
- document.querySelectorAll('.plants a').forEach(a=>a.addEventListener('click',()=>{
-    const d=document.querySelector(a.hash)
-    d.open=true
-    requestAnimationFrame(()=>d.scrollIntoView())
- }))
+ const grid=document.querySelector('.plants')
+ if(grid){
+   const cards=Array.from(grid.querySelectorAll('a'))
+   const notes=cards.map(a=>document.querySelector(a.hash))
+   cards.forEach((a,i)=>{
+     const d=notes[i]
+     a.setAttribute('aria-controls',d.id)
+     const sync=()=>a.setAttribute('aria-expanded',String(d.open))
+     d.addEventListener('toggle',sync)
+     sync()
+     a.addEventListener('click',event=>{
+       if(event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return
+       event.preventDefault()
+       const opening=!d.open
+       notes.forEach(n=>n.open=false)
+       d.open=opening
+       history.replaceState(null,'',opening?a.hash:'#0')
+       if(opening)d.querySelector('summary').focus({preventScroll:true})
+     })
+   })
+   grid.classList.add('interactive')
+ }
 })()

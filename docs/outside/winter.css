@@ -1,14 +1,3 @@
-.winter{max-width:660px}
-.winter h1{margin:0 0 16px}
-.intro{font-size:clamp(18px,1.7vw,21px);line-height:1.45}
-.intro p{margin:9px 0}
-.calendar{padding:15px 18px 6px;background:#eee9d8;margin:24px 0 7px;border-top:2px solid var(--ink)}
-.calendar a{display:grid;grid-template-columns:57px auto 62px;gap:7px;align-items:baseline;padding:12px 0;border-bottom:var(--line);line-height:1.25}
-.calendar a:last-child{border:0}
-.calendar small{margin-bottom:3px}
-time,.calendar em,.refs,.phases{font:14px/1.5 Arial,sans-serif}
-time{color:var(--rust);font-weight:bold}
-.calendar em{text-align:right;white-space:nowrap}
 details{scroll-margin-top:12px;padding:8px 0}
 summary{font-size:25px}
 summary span{flex:1;letter-spacing:-.03em;line-height:1.18}
@@ -27,4 +16,18 @@ article a{text-underline-offset:3px}
 dl{display:grid;grid-template-columns:60px 1fr;gap:12px}
 dt{color:var(--rust);font-style:italic}
 dd{margin:0}
-@media(max-width:520px){.calendar{padding:12px 10px 2px}.calendar a{grid-template-columns:43px auto 51px;font-size:16px;align-items:center}.calendar em,time,.phases{font-size:12px}.etch{width:49px}summary{font-size:22px}summary i{font-size:15px}.winter{padding-top:6px}.winter h1{font-size:clamp(36px,10vw,46px)}.intro{font-size:17px}article{padding:0 0 5px}.phases svg{width:38px}}
+
+.refs,.phases{font:14px/1.5 Arial,sans-serif}
+.winter .reef{margin:0 0 18px}
+.winter .reef .shore{margin-top:0}
+.winter .reef figcaption{min-height:0}
+.winter .panel>small{padding:8px 0 12px}
+.winter .phases{margin:0 0 16px}
+.winter summary{font-size:22px}
+.winter details,#reef,#senses{scroll-margin-top:70px}
+#senses{border-top:var(--line);padding-top:20px}
+#senses dl{line-height:1.35}
+#senses p{font-style:italic}
+#senses a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:520px){.phases{font-size:12px}.etch{width:49px}.winter summary{font-size:20px}summary i{font-size:15px}article{padding:0 0 5px}.phases svg{width:38px}}
+html{scrollbar-gutter:stable}
