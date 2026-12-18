@@ -10,7 +10,19 @@ The changing position of the sunset. The arrival of the first winter swell. The 
 
 These small observations give texture to our lives. They distinguish one month from the next and deepen our relationship with the places we call home.
 
-Seasonal exists to cultivate that awareness.
+We believe a richer life begins with paying attention.
+
+Seasonal is an invitation to develop a closer relationship with the place you call home. To recognize the changing world around you, follow your curiosity and experience more of what each month has to offer.
+
+**Our work begins on a screen. Its purpose is fulfilled away from it.**
+
+## What happens after the phone goes down?
+
+A child spots a sea star among the mussels. Someone asks a grower to taste two kinds of oranges. A sprig of rosemary makes the short trip from a balcony pot to a glass at dinner.
+
+Before adding a feature or publishing a chapter, ask what a reader could go and do with it. Give them a clue they can recognize, a place to look or a small thing to try. Let them take it from there.
+
+A visit that lasts a minute and changes someone’s Saturday is a success.
 
 ## Teach people how to read a place
 
