@@ -88,7 +88,3 @@ main h1{margin-bottom:.08em}
  .invitation span{display:block;max-width:none;margin-top:7px;font-size:16px}
 }
 @media(max-width:600px){.plate .vista{aspect-ratio:2/1}}
-
-.promise{max-width:630px}
-.invitation small{display:block;letter-spacing:1px;color:var(--ink);margin-top:7px}
-@media(min-width:741px){nav[aria-label] span{min-height:2.8em;text-wrap:balance}}

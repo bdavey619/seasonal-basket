@@ -34,14 +34,3 @@ if(params.get('city')==='Juneau'){
   city.onchange=show
   show()
 }
-
-// Carry the cover's comparison into the existing Juneau postcard.
-const contrasts={
- coast:'Off Point Loma, look for a puff of mist. In Juneau in June, watch for a humpback’s tail just before it dives.',
- valleys:'An orange peel gives away little about the fruit inside. On a Juneau spruce, one shade of green gives away a whole year of growth.',
- foothills:'At Flinn Springs, look up for a woodpecker. At the Juneau docks, watch a bird fly underwater.',
- mountains:'Remember how early the sun slipped behind the ridge? In Juneau in June, you can finish dinner and still have a whole evening of daylight.',
- desert:'In Borrego, the shadows steal the show before dinner. In Juneau, costumed runners take to the streets long after it.'
-}
-const origin=new URLSearchParams(location.search).get('place')
-if(Object.hasOwn(contrasts,origin))document.querySelector('.postcard .caption p').textContent=contrasts[origin]

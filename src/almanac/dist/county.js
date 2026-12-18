@@ -19,15 +19,6 @@ if(/^[1-5]$/.test(mark)||/^[1-5]$/.test(week)||['#week','#visit','#tend'].includ
 }
 const plate=$('.plate')
 const coast=plate.firstElementChild
-const chapters=document.querySelectorAll('[data-chapter]')
-// Keep chapter indexes available. Open the relevant tab when the pick is off the first one.
-const paths={
- coast:{kitchen:'kitchen/#1'},
- valleys:{outside:'outside/#senses'},
- foothills:{outside:'outside/#moon',garden:'garden/#2'},
- mountains:{outside:'outside/#light',kitchen:'kitchen/#1'},
- desert:{outside:'long-shadows/',garden:'garden/#1'}
-}
 const save=$('#set-home')
 function status(){
  $('#home-status').hidden=place===home
@@ -52,12 +43,6 @@ function render(){
  $('#region').textContent=p.name+' · '+(i+1)+' / '+ids.length
  $('#mood').textContent=p.note
  document.title='December · San Diego '+p.name+' · Seasonal'
- chapters.forEach(a=>{
-  const key=a.dataset.chapter
-  a.href=key==='elsewhere'?'elsewhere/?place='+place:(paths[place][key]||key+'/')
-  a.querySelector('span').textContent=p.chapters[key]
- })
- $('.invitation span').textContent=p.invitation
  document.querySelectorAll('.to-guide').forEach(a=>a.href='guide/?place='+place+'#2')
  status()
 }
