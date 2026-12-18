@@ -18,7 +18,9 @@ if(/^[1-5]$/.test(mark)||/^[1-5]$/.test(week)||['#week','#visit','#tend'].includ
  return
 }
 const plate=$('.plate')
-const coast=plate.firstElementChild
+const full=$('.plate a')
+const image=$('.plate img')
+const coast={src:image.getAttribute('src'),alt:image.alt}
 const save=$('#set-home')
 function status(){
  $('#home-status').hidden=place===home
@@ -32,14 +34,12 @@ save.onclick=()=>{
 function render(){
  const p=places[place]
  const i=ids.indexOf(place)
- if(place==='coast')plate.replaceChildren(coast)
- else{
-  const view=document.createElement('span')
-  view.className='vista '+place
-  view.setAttribute('role','img')
-  view.setAttribute('aria-label',p.alt)
-  plate.replaceChildren(view)
- }
+ const src=place==='coast'?coast.src:'./december-'+place+'.webp'
+ image.className=place
+ image.alt=place==='coast'?coast.alt:p.alt
+ if(image.getAttribute('src')!==src)image.src=src
+ full.href=src
+ full.setAttribute('aria-label','Open the full '+p.where+' illustration')
  $('#region').textContent=p.name+' · '+(i+1)+' / '+ids.length
  $('#mood').textContent=p.note
  document.title='December · San Diego '+p.name+' · Seasonal'

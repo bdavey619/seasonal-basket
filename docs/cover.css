@@ -56,11 +56,6 @@ nav span{grid-column:2;font-size:16px;margin-top:3px}
 .plate a{display:block;cursor:zoom-in}
 .plate img{display:block;width:100%;height:auto;aspect-ratio:2021/778;object-fit:cover;object-position:52% center}
 @media(max-width:600px){.plate img{aspect-ratio:2/1}}
-.vista{display:block;background:url(county.webp) no-repeat;aspect-ratio:4.08;background-size:100% 408%;mix-blend-mode:multiply}
-.vista.valleys{background-position:30% .3%}
-.vista.foothills{background-position:20% 33.33%}
-.vista.mountains{background-position:50% 66.67%}
-.vista.desert{background-position:30% 99.7%}
 #mood{font:italic clamp(17px,1.6vw,21px)/1.42 Georgia;max-width:740px;text-align:center;margin:20px auto 27px}
 main h1{margin-bottom:.08em}
 .promise{text-align:center;font:normal clamp(16px,1.7vw,21px)/1.35 Georgia;margin:0 auto 22px;text-wrap:balance}
@@ -69,7 +64,6 @@ main h1{margin-bottom:.08em}
 
 @media(max-width:740px){nav strong{font-size:24px}nav small{margin-right:4px}nav span{font-size:13px}nav a,nav a:first-child,nav a:nth-child(even){padding:10px 0}nav a:nth-child(even){padding-left:0}}
 
-.plate .vista{aspect-ratio:2021/778;background-size:auto 408%}
 .pager{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:4px}
 .pager button{border:0;color:var(--rust);font:24px Georgia;padding:0;width:46px;height:44px}
 .pager button:hover{background:#81401610}
@@ -87,4 +81,9 @@ main h1{margin-bottom:.08em}
  .invitation{display:block;padding:21px 0}
  .invitation span{display:block;max-width:none;margin-top:7px;font-size:16px}
 }
-@media(max-width:600px){.plate .vista{aspect-ratio:2/1}}
+/* Keep the orchard, bird, pines and ocotillo visible in the narrower phone frame. */
+@media(max-width:600px){
+ .plate img.valleys{object-position:38.5% center}
+ .plate img.foothills,.plate img.mountains{object-position:18% center}
+ .plate img.desert{object-position:6% center}
+}

@@ -45,16 +45,26 @@ assert(cover.includes('A monthly guide to what to notice, cook, sip and grow in 
 const chapters=cover.match(/<nav .*?<\/nav>/s)[0]
 assert.deepEqual(Array.from(chapters.matchAll(/href="([^"]+)"/g),m=>m[1]),['outside/','kitchen/','garden/','bar/','elsewhere/'])
 const nodes={}
-const get=sel=>nodes[sel]??={replaceChildren(){},setAttribute(){},addEventListener(){}}
+const get=sel=>nodes[sel]??={getAttribute(k){return this[k]},setAttribute(k,v){this[k]=v},addEventListener(){}}
+const hero=get('.plate img')
+hero.src=cover.match(/<img src="([^"]+)"/)[1]
+const coastSrc=hero.src
+const landscapes=new Set()
 const guideLinks=[{},{}]
-const doc={querySelector:get,createElement:()=>get('vista'),querySelectorAll:s=>{assert.equal(s,'.to-guide');return guideLinks}}
+const doc={querySelector:get,querySelectorAll:s=>{assert.equal(s,'.to-guide');return guideLinks}}
 vm.runInNewContext(read('county.js'),{window,document:doc,location:{search:''},URLSearchParams,history:{replaceState(){}}})
 for(const [id,place] of Object.entries(window.countyPlaces)){
  assert.equal(get('#mood').textContent,place.note)
+ assert.equal(hero.className,id)
+ assert.equal(get('.plate a').href,hero.src)
+ assert(fs.existsSync(path.join(dir,hero.src)))
+ landscapes.add(hero.src)
  assert(guideLinks.every(a=>a.href==='guide/?place='+id+'#2'))
  get('#next').onclick()
 }
 assert.equal(get('#mood').textContent,window.countyPlaces.coast.note)
+assert.equal(landscapes.size,5)
+assert.equal(hero.src,coastSrc)
 assert(!nodes['.invitation span']&&!nodes['nav a'])
 console.log('Verified fixed chapter links, five landscapes and regional guide links')
 assert(read('guide/index.html').includes('../invitations.js'))
