@@ -97,16 +97,11 @@ if (wake && 'wakeLock' in navigator) {
   wake.onclick = () => { wanted = !wanted; refresh() }
   document.addEventListener('visibilitychange',()=>{if (!document.hidden && wanted) refresh()})
 }
-const freeLesson = find('.free')
-if (freeLesson) freeLesson.onclick = event => {
-  event.preventDefault()
-  buttons[1].click()
-  buttons[1].focus({preventScroll:true})
-  window.scrollTo(0,0)
-}
 function openNote(){
  const note=document.getElementById(location.hash.slice(1))
  if(note && note.tagName==='DETAILS'){
+   const index=panels.indexOf(note.closest('.panel'))
+   if(index>=0 && buttons[index])show(index)
    note.open=true
    note.scrollIntoView()
  }

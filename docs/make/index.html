@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Make your own edition · Seasonal</title><link rel="stylesheet" href="../style.css"><link rel="icon" href="../oranges.svg">
+<style>
+body{max-width:780px}header{border-bottom:3px double}
+h1{font:normal clamp(38px,6.5vw,66px)/1.07 Georgia;letter-spacing:-.05em;margin:28px 0 12px}
+p{font:18px/1.45 Georgia;margin:8px 0 15px}
+.lead{font-style:italic;max-width:570px}
+.step{display:grid;grid-template-columns:48px 1fr;gap:6px;padding:16px 0;border-top:var(--line)}
+.step>small{margin-top:7px}small,a.cta{color:var(--rust)}h2{font:normal 26px/1.25 Georgia;letter-spacing:-.03em;margin:0}
+main a{text-decoration:underline;text-underline-offset:4px}
+input{font:17px Georgia;padding:10px 0;width:100%;color:var(--ink);background:transparent;border:none;border-bottom:1px solid}
+label{display:block}form>div{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:12px 0}
+button{background:var(--ink);color:white;padding:14px 19px}button:hover{background:var(--rust);color:white}
+aside{font-style:italic;font-size:16px;margin-top:12px}
+textarea{width:100%;height:105px;font:16px/1.4 Georgia;background:#fffdf6;color:inherit}
+summary{font:italic 16px Georgia}details{border:0;margin:9px 0 0;padding:0}
+#status{font:italic 16px Georgia}
+@media(max-width:600px){.step{grid-template-columns:27px 1fr}p{font-size:16px}h2{font-size:23px}form>div{grid-template-columns:1fr;gap:8px}.brand{font-size:26px}header small{display:block;font-size:9px}}
+</style><body><header><a class="brand" href="../" aria-label="Seasonal home"><svg viewBox="0 0 40 40" width="30" aria-hidden="true"><path d="M20 2V38" transform="rotate(0 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(30 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(60 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(90 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(120 20 20)" stroke="currentColor" stroke-width="3.5"/><path d="M20 2V38" transform="rotate(150 20 20)" stroke="currentColor" stroke-width="3.5"/></svg>Seasonal</a><a href="phoenix/"><small>See Phoenix ↗</small></a></header>
+<main><h1>Make your own edition</h1>
+<p class="lead">What would I notice on a walk where you live? Pick a place and a month. I’d love to see what you find.</p>
+<div class="step"><small>01</small><div><h2><a class="cta" href="Seasonal-Starter.zip" download>Download the starter ↓</a></h2>
+<p>Attach the ZIP to an AI assistant that can open files, browse the web and run Python. The <a href="phoenix/">Phoenix example</a> shows the smaller edition you’ll make. It includes one landscape, three field marks, three meals and two drinks.</p></div></div>
+<div class="step"><small>02</small><div><h2>Give it a place and a month.</h2>
+<form><div><label><small>Place</small><input required maxlength="90" id="place" placeholder="Seattle, Washington"></label><label><small>Month and year</small><input required maxlength="40" id="when" placeholder="December 2026"></label></div>
+<button>Copy my prompt</button> <span id="status" role="status"></span>
+<details><summary>Read the prompt</summary><textarea readonly aria-label="Your prompt"></textarea></details></form>
+<aside>Paste it into the same chat as the ZIP. Image tools give the closest match. Otherwise the kit asks for simple line drawings.</aside></div></div>
+<div class="step"><small>03</small><div><h2>Open your edition.</h2><p>Save the returned <i>index.html</i> and open it in a desktop browser. Try a recipe, check the sources and add a detail you know firsthand.</p>
+<p><a class="cta" href="mailto:bdavey619@gmail.com?subject=My%20Seasonal%20edition">Send me your edition →</a> A link or screenshot works. Tell me if I can share it and how you’d like to be credited.</p></div></div></main>
+<footer><a href="../">← San Diego edition</a><a href="phoenix/">Phoenix · December</a></footer>
+<script>
+const field=s=>document.querySelector(s),box=field('textarea'),form=field('form'),statusLine=field('#status')
+function update(){
+ const city=field('#place').value.trim()||'[place]',month=field('#when').value.trim()||'[month and year]'
+ box.value='Make Seasonal for '+city+' in '+month+'. Unzip the kit and follow START-HERE.md. Keep the supplied layout, replace the Phoenix text and artwork, and check the local season. Return a tested index.html I can download and a short list of sources.'
+ statusLine.textContent=''
+}
+update()
+form.oninput=update
+form.onsubmit=async e=>{
+ e.preventDefault()
+ update()
+ if(box.value.includes('[')){statusLine.textContent='Fill in both fields.';return}
+ try{await navigator.clipboard.writeText(box.value);statusLine.textContent='Copied. Paste it into your chat.'}
+ catch{field('details').open=true;box.focus();box.select();statusLine.textContent='Choose Copy on your device.'}
+}
+</script></body></html>

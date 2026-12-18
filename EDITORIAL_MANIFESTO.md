@@ -46,15 +46,23 @@ Every month should bring a handful of things to look forward to, things to look 
 
 **Leave people excited to go outside.**
 
-## Five ways into the month
+## A new issue every month
 
-**Outside** helps you recognize a change in the sky, water, light or life around you. We give you a clue you can look for on a familiar walk.
+Keep the routes familiar. Give returning readers a new reason to take them. The first landscape, the cooking, the drinks, the illustrated clues and the invitations should belong to this particular month. A returning plant can teach a different lesson as light or growth changes. A familiar ingredient can teach a new technique. Earlier favorites stay available in the archive.
+
+Imagine someone who followed every December suggestion. What could they cook, point out to a friend and go looking for in January that they have yet to experience here?
+
+Start each issue with the [monthly playbook](MONTHLY_PLAYBOOK.md).
+
+## Five ways into the month
 
 **Kitchen** helps you recognize what tastes especially good now and cook something worth repeating. Our [original kitchen philosophy](KITCHEN_MANIFESTO.md) still holds. Keep the meal. Change the season.
 
+**Bar** lets you explore the season through aroma and taste. A sprig of rosemary between your fingers can change a glass of sparkling water.
+
 **Garden** gives you a part in the process. A single pot, a windowsill or an opportunity to observe a neighbor's tree is enough.
 
-**Bar** lets you explore the season through aroma and taste. A sprig of rosemary between your fingers can change a glass of sparkling water.
+**Outside** helps you recognize a change in the sky, water, light or life around you. We give you a clue you can look for on a familiar walk.
 
 **Elsewhere** connects one local clue to a season worth traveling for. Give readers time to plan and a handful of things to recognize on arrival.
 
@@ -91,7 +99,7 @@ Across five marks, aim for at least one clue from human life and one from nature
 
 Check a local account before calling something a tradition. Distinguish a documented moment from a recurring event and a suggested outing from a claim about how everyone lives. Give credit to the people who make a ritual possible. Keep observation respectful and possible from a public place.
 
-On the cover, give the landscape room. Follow the seasonal description with the five chapters. Invite readers into the Field Guide with a question they can take outside. Save the drawings and weekly prompts for the guide. Keep the Field Guide beside the Basket. Open it on the full collection of Field Marks, with Market and Garden a tap away.
+On the cover, give the landscape room. Place the five chapter links above the month. Show one landscape at a time. Invite readers into the Field Guide with a question they can take outside. Save the drawings and weekly prompts for the guide. Keep the Field Guide beside the Basket inside the chapters. Open it on the full collection of Field Marks, with Market and Garden a tap away.
 
 Start with a picture worth pointing at. Name the subject and give the reader one clue they can recognize by sight, sound or smell. Explain what makes it remarkable and why this month is a good time to look. Suggest a specific place and leave room for chance.
 
@@ -124,7 +132,7 @@ San Diego is home. Give readers a reason to step outside today and a way to disc
 
 When does a place feel most like itself? The Local Season asks what a resident would miss after moving away. Start with an ordinary moment someone could join. Look for the change in routine that a particular month makes possible. Someone who lives there should recognize it, and someone who has never been should want to go.
 
-Keep the full almanac rooted at home. Offer one invitation in Elsewhere. Let the reader find another place by city or by month, drawing from the existing collection of essays. Give the featured illustrated guide its own space above a separate calendar of city essays. Preserve the original writing as the collection grows.
+Keep the full almanac rooted at home. Offer one invitation in Elsewhere. Give a finished illustrated guide the space. Keep future cities quiet and unlinked until their guides are ready. Keep the earlier essays in the collection for reference.
 
 A field guide earns its place with one scene, a handful of illustrated clues, something to taste, a way to spend a day and a short note on what to arrange ahead. Show the clue first. Say where to find it and why it matters now. Name the uncertainties. Let someone enjoy the guide in a few minutes, then carry one question outside.
 

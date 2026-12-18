@@ -2,7 +2,7 @@
 
 An illustrated almanac for noticing, cooking, sipping and growing in San Diego County. The December 2026 edition follows five regions around the county and looks ahead to June in Juneau.
 
-Read the [manifesto](EDITORIAL_MANIFESTO.md), [product brief](PRODUCT_SPEC.md) and [release checklist](EDITION_REVIEW.md). Earlier kitchen documentation lives in [reference/kitchen](reference/kitchen/).
+Read the [manifesto](EDITORIAL_MANIFESTO.md), [product brief](PRODUCT_SPEC.md) and [release checklist](EDITION_REVIEW.md). Start the next edition with the [monthly playbook](MONTHLY_PLAYBOOK.md) and [issue brief](ISSUE_BRIEF.md). Earlier kitchen documentation lives in [reference/kitchen](reference/kitchen/).
 
 ## Build and preview
 

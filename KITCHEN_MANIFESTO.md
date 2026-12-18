@@ -108,21 +108,13 @@ The goal is to belong where you are.
 
 ## What We Publish
 
-Every month contains only enough.
+Give a tired reader three good dinner ideas for this week. Show the food first, with honest times, portions and advance prep. Let a curious cook browse the whole month.
 
-One basket.
+Repeat ingredients across the week. Make tonight’s extra portion useful tomorrow. A reader who wants just one dinner should be able to shop for it on its own.
 
-A handful of ingredients.
+A new issue deserves new featured dishes, drinks and weekly combinations. Keep earlier favorites accessible in the archive. A new garnish alone leaves the cook with the same dinner.
 
-Simple meals.
-
-One drink.
-
-One weekend meal.
-
-One thing worth noticing.
-
-Nothing more.
+The reader decides what goes into the basket. The menu is an invitation.
 
 ## Our Voice
 

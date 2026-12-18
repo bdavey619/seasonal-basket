@@ -16,3 +16,12 @@ Read the cover aloud to someone who has never seen Seasonal. Ask what it is, wha
 - Ask a reader the next day what they remember. Ask a week later what they actually did. Record unresolved issues and who verified the release.
 
 Keep publication and invitations separate. Check the intended audience before sending any link.
+
+## Returning reader check
+
+- [ ] Read both covers and scan both illustrated menus and guides side by side. Name a new meal, drink, local discovery and action. Explain any returning subject in the [brief](ISSUE_BRIEF.md).
+- [ ] Check the current local date, month boundaries, weekly prompts and saved deep links. Open the prior edition and confirm its basket is untouched.
+- [ ] At 320 and 390 pixels, on a real phone where available and on desktop, check Kitchen → Bar → Garden → Outside → Elsewhere. Verify the five links fit, the title leads, and the first decision is visible. Test the tide toggle and all routes from the guide.
+- [ ] Try a whole menu, customize it, add it twice and reopen it. Remove a parent dinner and check its dependent lunch. Count dinner and lunch portions separately. Check a single serving, a family of four and a batch recipe by hand. Verify that the list scales and instructions stay at the original yield.
+- [ ] Record recipe testing separately from software checks. A passing basket test says nothing about doneness, seasoning or actual yield. Hold unsafe or contradictory instructions. Describe remaining uncertainty honestly.
+- [ ] Run the [playbook checks](MONTHLY_PLAYBOOK.md). Save results and the release decision in the brief.

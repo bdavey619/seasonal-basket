@@ -62,3 +62,12 @@ dialog.fieldnote{background:var(--paper);border:none}
 @media(max-width:580px){#collection .atlas{gap:14px}#collection .spec{max-width:124px}}
 
 @media(min-width:581px){#collection .atlas{grid-template-columns:repeat(5,minmax(0,1fr))}}
+
+.plants.interactive~details.pick:not([open]){display:none}
+.plants a[aria-expanded=true] i{text-decoration:underline;text-underline-offset:4px}
+.panel>.lesson{border-bottom:0;padding:13px 0;margin:0}
+.panel>.lesson summary{font-size:inherit}
+section>.motto{border:0;margin:24px 0 0;padding:0 0 8px}
+details[open]>summary:after{font-family:Arial,"DejaVu Sans",sans-serif}
+.panel #study.lesson summary:before{background-position:96% 46%}
+.panel #light.lesson summary:before{background-position:50% 100%}
