@@ -34,7 +34,7 @@ assert.equal(picks.length,new Set(picks).size)
 console.log('Verified 25 marks, menu totals and both lunch choices')
 
 const cover=read('index.html')
-const sequence=['class="plate"','id="prev"','id="next"','id="mood"','aria-label="December chapters"','Open the Field Guide'].map(s=>cover.indexOf(s))
+const sequence=['class="plate"','id="prev"','id="next"','id="mood"','aria-label="December chapters"','<strong>Field Guide →</strong>'].map(s=>cover.indexOf(s))
 assert(sequence.every((pos,i)=>pos>=0&&(!i||pos>sequence[i-1])))
 assert(cover.includes('class="tools"')&&cover.includes('href="guide/"'))
 assert.equal(cover.match(/<img /g)?.length,1)
