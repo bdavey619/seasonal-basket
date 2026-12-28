@@ -120,3 +120,20 @@ for(let size=1;size<=8;size++){
  assert.deepEqual(JSON.parse(localStorage.jan27).chosen,{...again.batches(true)})
 }
 console.log('All 32 recipes × 8 household sizes, method quantities, single batch view and reload passed')
+localStorage={}
+const home=run()
+for(const size of [1,2,8]){
+ nodes['#people'].onchange({target:{value:size}})
+ for(let week=0;week<5;week++){
+  home.showWeek(week)
+  for(const section of ['#kitchen','#bar']){
+   const cards=nodes[section+' .grid'].innerHTML
+   assert.doesNotMatch(cards,/serves |\d+ (servings?|drinks?)\b/i)
+   assert.match(cards,/min/)
+  }
+ }
+ home.openPage(6)
+ assert(nodes.article.innerHTML.includes(size+' drink'))
+ home.openPage(4)
+ assert(nodes.article.innerHTML.includes(size*2+' servings'))
+}

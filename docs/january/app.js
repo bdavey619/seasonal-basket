@@ -226,7 +226,7 @@ return '<span class="art '+(wide?'world':'')+'" style="background-position:'+n%c
 }
 const btn=(i,t)=>'<button onclick="openPage('+i+')">'+t+' →</button>'
 function cards(section,ids,labels=[]){
-$(section+' .grid').innerHTML=ids.map((i,n)=>'<button class=card onclick="openPage('+i+')">'+art(i)+'<span>'+(labels[n]?'<small>'+labels[n]+'</small>':'')+data[i][0]+'</span><small>'+tagFor(i,chosen[i]||people)+' ↗</small></button>').join('')
+$(section+' .grid').innerHTML=ids.map((i,n)=>'<button class=card onclick="openPage('+i+')">'+art(i)+'<span>'+(labels[n]?'<small>'+labels[n]+'</small>':'')+data[i][0]+'</span><small>'+tagFor(i,chosen[i]||people,section==='#recipes')+' ↗</small></button>').join('')
 }
 
 function showWeek(index){
@@ -322,10 +322,10 @@ function servings(i,n){
  const total=n*(drink(i)?1:2)
  return total+(drink(i)?(total===1?' drink':' drinks'):' servings')
 }
-function tagFor(i,n){
+function tagFor(i,n,showYield=true){
  const tag=data[i][1]
  if(!data[i][5])return tag
- return tag.replace(/ · Serves 2( as a side)?/,'').replace(/min\b/,n>1?'min per batch':'min')+' · '+servings(i,n)
+ return tag.replace(/ · Serves 2( as a side)?/,'').replace(/min\b/,n>1?'min per batch':'min')+(showYield?' · '+servings(i,n):'')
 }
 function portionBlock(i,n,single){
  const dinner=groups.Dinner.includes(i)
