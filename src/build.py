@@ -2285,6 +2285,18 @@ def main():
         shutil.copytree(almanac, SITE, dirs_exist_ok=True)
         version_almanac_assets(almanac)
 
+        # Archive the illustrated home at the same depth as its regional assets.
+        home = SITE / "index.html"
+        (SITE / "december-2026.html").write_bytes(home.read_bytes())
+        january = SRC / "january" / "dist"
+        shutil.copytree(january, SITE / "january", dirs_exist_ok=True)
+        cover = (january / "index.html").read_text(encoding="utf-8")
+        for asset in ("style.css", "oranges.svg", "app.js", "kitchen.webp", "standards.html"):
+            for attr in ("src", "href"):
+                cover = cover.replace(f'{attr}={asset}', f'{attr}=january/{asset}')
+                cover = cover.replace(f'{attr}="{asset}"', f'{attr}="january/{asset}"')
+        home.write_text(cover.replace('../archive/', 'archive/'), encoding="utf-8")
+
     verify_links()
 
     print("\nBuild complete.")

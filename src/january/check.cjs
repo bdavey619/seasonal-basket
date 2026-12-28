@@ -1,0 +1,122 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict')
+const nodes={},document={querySelector:s=>nodes[s]??={innerHTML:'',style:{},showModal(){this.open=true}}}
+let localStorage={}
+const run=()=>vm.runInNewContext(fs.readFileSync('dist/app.js','utf8')+';({render,openPage,change,basket,data,showWeek,weeks,groups,matches,browse,batches,addPlan})',{document,localStorage})
+const app=run();app.showWeek(1)
+for(const i of [0,1,2,8,10,37,38]){
+ app.openPage(i)
+ for(const [,id] of nodes.article.innerHTML.matchAll(/openPage\((\d+)\)/g))assert(app.data[id])
+}
+app.change(4,1)
+app.change(6,1)
+assert.match(run().basket(),/Mandarins · 5/)
+assert.match(run().basket(),/Cornstarch, tsp · ½/)
+app.change(4,0);app.change(6,0)
+assert.match(app.basket(),/Choose a dinner/)
+localStorage.jan27=JSON.stringify({chosen:{12:1,4:1},done:{}})
+const migrated=run().basket()
+assert.match(migrated,/Mandarin-glazed/)
+assert.doesNotMatch(migrated,/Fish tacos/)
+const html=fs.readFileSync('dist/index.html','utf8')
+assert.doesNotMatch(html,/#garden|id=garden/)
+assert(html.indexOf('id=kitchen')<html.indexOf('id=market'))
+for(const [,anchor] of html.matchAll(/href="#([a-z]+)"/g))assert(html.includes('id='+anchor+'>'))
+const current=run()
+current.openPage(7)
+assert.match(nodes.article.innerHTML,/openPage\(8\).*Grow your own rosemary/)
+current.openPage(8)
+assert.match(nodes.article.innerHTML,/openPage\(7\)/)
+nodes['#back'].onclick()
+assert.match(nodes.article.innerHTML,/Rosemary lowball/)
+console.log('Navigation, rosemary lesson and return passed')
+localStorage={}
+const month=run(), ids=month.matches('All','')
+assert.equal(ids.length,32)
+assert.equal(new Set(ids).size,32)
+assert.equal(new Set(month.weeks.flat()).size,15)
+for(const i of ids){
+ month.openPage(i)
+ assert(nodes.article.innerHTML.includes('Add to basket'))
+ if(month.groups.Dinner.includes(i)) assert.match(nodes.article.innerHTML,/Recipe notes/)
+ month.change(i,1)
+ assert(!month.basket().includes('undefined'))
+ assert(month.basket().includes(month.data[i][0]))
+ month.change(i,0)
+}
+for(let i=0;i<5;i++){
+ month.showWeek(i)
+ nodes['#week'].onclick()
+ assert.equal(Object.keys(JSON.parse(localStorage.jan27).chosen).length,i?4:3)
+ for(const j of month.weeks[i]){ assert(month.basket().includes(month.data[j][0]));month.change(j,0) }
+}
+assert(month.matches('Dinner','Cabbage').includes(23))
+assert.equal(month.matches('Drinks','').length,4)
+month.browse()
+assert.equal(nodes['#recipes .grid'].innerHTML.split('class=card').length,33)
+console.log('32 unique cards, 15 dinners, 5 menus, all individual adds and removals passed')
+for(let w=0;w<5;w++)for(const n of [1,2,4,8]){
+ localStorage={}
+ const a=run()
+ a.showWeek(w)
+ nodes['#people'].onchange({target:{value:n}})
+ a.change(a.weeks[w][0],n)
+ assert.equal((nodes['#plan'].innerHTML.match(/<li class=/g)||[]).length,w?7:3)
+ assert.equal((nodes['#plan'].innerHTML.match(/class="again"/g)||[]).length,w?3:0)
+ assert.doesNotMatch(nodes['#plan'].innerHTML,/undefined|NaN/)
+ a.addPlan(false)
+ a.addPlan(true)
+ const actual=JSON.parse(localStorage.jan27).chosen
+ const count=g=>a.groups[g].reduce((sum,id)=>sum+(actual[id]||0),0)
+ assert.equal(count('Dinner'),(w?4:3)*n)
+ assert.equal(count('Lunch'),(w?2:0)*n)
+ assert.equal(count('Breakfast')+count('Snacks & sides'),(w?6:3)*n)
+ assert.equal(count('Drinks'),(w?2:1)*n)
+ a.addPlan(true)
+ assert.deepEqual(JSON.parse(localStorage.jan27).chosen,actual)
+ assert.doesNotMatch(a.basket(),/undefined|NaN/)
+ assert.equal(run().basket(),a.basket())
+}
+console.log('20 plan and serving combinations passed')
+localStorage={}
+const resize=run()
+resize.showWeek(1)
+nodes['#people'].onchange({target:{value:4}})
+resize.addPlan(true)
+nodes['#people'].onchange({target:{value:1}})
+resize.addPlan(true)
+assert.deepEqual(JSON.parse(localStorage.jan27).chosen,{...resize.batches(true)})
+for(let size=1;size<=8;size++){
+ localStorage={}
+ const h=run()
+ h.showWeek(1)
+ nodes['#people'].onchange({target:{value:size}})
+ for(const i of h.matches('All','')){
+  h.openPage(i)
+  const doc=nodes.article.innerHTML
+  assert.doesNotMatch(doc,/undefined|NaN|\bnull\b/)
+  assert(doc.includes(h.groups.Drinks.includes(i)?size+' drink':size*2+' servings'))
+  if(size>1)assert(doc.includes('One batch'))
+ }
+ h.openPage(46)
+ assert(nodes.article.innerHTML.includes('Roll into '+size*12+' small balls'))
+ assert.match(nodes.article.innerHTML,/15–20 minutes.*165°F/)
+ h.addPlan(true)
+ const prev=JSON.parse(localStorage.jan27)
+ const again=run()
+ assert.equal(prev.people,size)
+ again.openPage(4)
+ assert(nodes.article.innerHTML.includes('Mandarins · '+size*3+'<'))
+ again.render(4,true)
+ assert.match(nodes.article.innerHTML,/Mandarins · 3</)
+ assert.match(nodes.article.innerHTML,/¼ cup juice/)
+ assert.match(nodes.article.innerHTML,/10-inch.*145°F/)
+ if(size===2){
+  again.render(4)
+  assert.match(nodes.article.innerHTML,/2 tsp orange zest.*½ cup juice/)
+  again.render(44)
+  assert.match(nodes.article.innerHTML,/⅔ cup water/)
+ }
+ nodes['#people'].onchange({target:{value:2}})
+ assert.deepEqual(JSON.parse(localStorage.jan27).chosen,{...again.batches(true)})
+}
+console.log('All 32 recipes × 8 household sizes, method quantities, single batch view and reload passed')

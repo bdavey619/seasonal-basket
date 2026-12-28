@@ -1,0 +1,17 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name="description" content="An illustrated guide to what’s in season, what to buy and what to cook in San Diego County."><meta property="og:title" content="January in San Diego · Seasonal">
+<meta property="og:description" content="Shop locally. Cook globally. Eat seasonally. Four recipes, seven dinners and a shopping list for your household.">
+<meta property="og:image" content="https://bdavey.co/seasonal-basket/january/kitchen.webp">
+<meta name="twitter:card" content="summary_large_image"><title>Seasonal · January in San Diego</title><link rel=icon href=oranges.svg><link rel=stylesheet href=style.css>
+<header><a class=brand href="#"><b>✳</b> Seasonal</a><nav><a href="#kitchen">This week</a><a href="#recipes">Recipes</a><a href="#market">Ingredients</a><a href="#bar">Drinks</a></nav><button id=bag onclick="openPage(9)">Basket (0)</button></header>
+<main><div id=edition><section class=intro><small>San Diego County &nbsp; · &nbsp; Winter 2027</small><h1>January</h1><em>Shop locally. Cook globally. Eat seasonally.</em></section>
+<img class=hero fetchpriority=high src=kitchen.webp alt="Steaming sausage and fennel rigatoni beside fresh mandarins at sunset over Windansea">
+<section id=kitchen><div class=dates><button aria-label="Previous menu" onclick="showWeek(w-1)">←</button><small id=date aria-live=polite></small><button aria-label="Next menu" onclick="showWeek(w+1)">→</button></div><h2>This week’s menu</h2><p><span id=hint></span><br><small>Recipe drafts · Awaiting kitchen tests</small></p><div class=grid></div><div class=shop><label>Cooking for <select id=people><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label><button class=solid id=week>Add dinners only</button></div><p id=scale></p><details id=plan></details><a class=browse href="#recipes">Browse all recipes →</a></section>
+<section id=market><h2>What’s good this month</h2><p>Pick an ingredient. See how different kitchens use it.</p><div class=grid></div></section>
+<section id=bar><small>Drinks</small><h2>Something to sip</h2><div class=grid></div></section></div>
+<section hidden id=recipes><a href="#kitchen">← Back to the menu</a>
+<h2>January recipes</h2><input type=search id=search aria-label="Search recipes and ingredients" placeholder="Search recipes or ingredients" oninput="browse()">
+<div id=filters></div><div class=results><small id=found aria-live=polite></small><button onclick="$('#search').value='';browse('All')">Clear filters</button></div>
+<div class=grid></div></section></main>
+<footer><a href="../archive/">Past editions</a><a href="standards.html">How we check our work</a><a href="#">Back to top ↑</a></footer>
+<dialog><div id=tools><button id=back>← Back</button><button onclick="this.closest('dialog').close()">Close ×</button></div><article></article></dialog>
+<script src=app.js></script></html>
