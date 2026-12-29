@@ -114,7 +114,8 @@ for(let size=1;size<=8;size++){
   again.render(4)
   assert.match(nodes.article.innerHTML,/2 tsp orange zest.*½ cup juice/)
   again.render(44)
-  assert.match(nodes.article.innerHTML,/⅔ cup water/)
+  assert.match(nodes.article.innerHTML,/Chicken stock, tbsp · 12</)
+  assert.match(nodes.article.innerHTML,/Add the stock/)
  }
  nodes['#people'].onchange({target:{value:2}})
  assert.deepEqual(JSON.parse(localStorage.jan27).chosen,{...again.batches(true)})
@@ -137,3 +138,49 @@ for(const size of [1,2,8]){
  home.openPage(4)
  assert(nodes.article.innerHTML.includes(size*2+' servings'))
 }
+
+// Dinner sourcing, shopping and handoff to tomorrow's meal.
+localStorage={}
+const audit=run()
+const originals=new Set()
+let curatedCount=0
+for(const id of audit.groups.Dinner){
+ audit.openPage(id)
+ const html=nodes.article.innerHTML
+ const src=html.match(/<strong>(Curated|Adapted)<\/strong> · <a href="(https:\/\/[^"]+)"/)
+ assert(src,'Missing attribution for '+id)
+ originals.add(src[2])
+ assert.match(html,/Awaiting a Seasonal kitchen test/)
+ if(src[1]==='Curated'){
+  curatedCount++
+  assert.equal(html.split(src[2]).length,3)
+  assert.match(html,/Cook with the original/)
+ }else assert.match(html,/<h3>Method/)
+}
+assert.equal(originals.size,15)
+assert.equal(curatedCount,8)
+for(const people of [1,2,3,4,5,6,7,8]){
+ localStorage={}
+ const a=run()
+ nodes['#people'].onchange({target:{value:people}})
+ a.showWeek(1)
+ a.addPlan(false)
+ const list=a.basket()
+ for(const [label,amount] of [['Tostada shells',6],['Fire-roasted crushed tomatoes, tbsp',6],['Chicken stock, tbsp',8],['Heavy cream, tbsp',6],['Cooked rice, cups',4],['Green cabbage, trimmed oz',12]]){
+  assert(list.includes(label+' · '+amount*people+'<'),label)
+ }
+ assert.match(nodes['#plan'].innerHTML,/Chipotle chicken crunch salad/)
+ assert.doesNotMatch(list,/Chicken tinga tostadas|Minced chipotle/)
+ a.openPage(43)
+ assert.match(nodes.article.innerHTML,/pinchofyum.com/)
+ a.render(43,true)
+ assert.match(nodes.article.innerHTML,/Chipotles in adobo · ½</)
+ a.showWeek(4)
+ a.openPage(45)
+ assert(nodes.article.innerHTML.includes('weekly plan, fry '+people+' egg'))
+}
+localStorage={jan27:JSON.stringify({chosen:{43:1},done:{}})}
+const refreshed=run().basket()
+assert.match(refreshed,/January dinners changed/)
+assert.match(refreshed,/Smoky chipotle chicken/)
+console.log('15 original sources, dinner status, first full week grocery totals, egg reserves and existing baskets passed')
