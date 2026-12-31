@@ -147,15 +147,16 @@ let curatedCount=0
 for(const id of audit.groups.Dinner){
  audit.openPage(id)
  const html=nodes.article.innerHTML
- const src=html.match(/<strong>(Curated|Adapted)<\/strong> · <a href="(https:\/\/[^"]+)"/)
+ const [recipe,notes]=html.split('<summary>Recipe notes & sources</summary>')
+ const src=notes.match(/(Curated|Adapted) from <a href="(https:\/\/[^"]+)"/)
  assert(src,'Missing attribution for '+id)
  originals.add(src[2])
- assert.match(html,/Awaiting a Seasonal kitchen test/)
- if(src[1]==='Curated'){
-  curatedCount++
-  assert.equal(html.split(src[2]).length,3)
-  assert.match(html,/Cook with the original/)
- }else assert.match(html,/<h3>Method/)
+ assert.match(recipe,/Awaiting a Seasonal kitchen test/)
+ assert.match(recipe,/<h3>Method<\/h3><ol><li>/)
+ assert.doesNotMatch(recipe,/href="https?:|linked (recipe|method|sauce)|follow .*original|cook with the original/i)
+ assert.equal(html.split(src[2]).length,2)
+ if(src[1]==='Curated')curatedCount++
+ if(id===18)assert.match(recipe,/soy sauce.*ginger.*cabbage.*neutral oil.*garlic.*160°F.*sesame seeds/i)
 }
 assert.equal(originals.size,15)
 assert.equal(curatedCount,8)

@@ -60,9 +60,9 @@ Write food recipes in two-serving batches and drinks by the glass. A standard di
 
 ## Dinner provenance
 
-Start with an accessible, named recipe that fits the actual time and tools. Prefer curation. Verify the original instructions and yield on the publisher’s page. Put the author link beside the shopping decision.
+Start with an accessible, named recipe that fits the actual time and tools. Prefer curation. Verify the original instructions and yield on the publisher’s page. Keep the author link and the scope of changes in Recipe notes & sources. A cook must be able to finish dinner with no external page open.
 
-- **Curated** uses the published main method. Specify the fraction of the original per two-portion batch, mark our sides, flag deviations and separate optional toppings. Confirm a cook can use the linked method with the displayed amounts.
+- **Curated** follows the selected main technique. Write a complete original method including sides, preparation, heat, timing, doneness and assembly. Reconcile the ingredient list to the displayed portions. Never send the cook elsewhere for a step.
 - **Adapted** requires our own complete directions, credit and a precise description of changes. Treat a change of cooking method, cut or sauce as a new version. Never inherit a publisher’s testing claims.
 - **Kitchen tested** requires the exact version, dated cook record, actual time and yield, and an affirmative verdict. Reopen the test after substantive changes. Retire unsuccessful versions.
 

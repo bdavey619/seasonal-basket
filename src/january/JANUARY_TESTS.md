@@ -44,3 +44,7 @@ Start with January 4–10. Test the following in order and record time from open
 4. Saturday rigatoni. Allow 45 minutes. Test sauce reduction with stock, then Sunday’s crisp finish.
 
 Before approval, cook each remaining version. Check breading coverage on the katsu, egg and crumb binding in turkey meatballs, tray crowding for carrots, the dry rub’s heat, and the cooked yields of the pork, basil chicken and steak. Check the referenced method alongside each curated card. No kitchen approvals have been issued.
+
+## Revision 3 · Cook on Seasonal
+
+All eight curated dinners now include the main technique. Test with the source disclosure closed. Record any missing instruction or ingredient. Start with the garlic beef bowls and verify both portions and the sesame oil split. No new tasting results are recorded.
