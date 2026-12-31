@@ -67,3 +67,9 @@ Start with an accessible, named recipe that fits the actual time and tools. Pref
 - **Kitchen tested** requires the exact version, dated cook record, actual time and yield, and an affirmative verdict. Reopen the test after substantive changes. Retire unsuccessful versions.
 
 Verify each shopping list for one and two cooks, including partial eggs, produce rounding, sauce and next-day portions. Test a saved basket after recipe changes. Ensure remaining ingredients are physically set aside before assembly.
+
+## At the stove
+
+Keep Ingredients, Method and Learn one tap apart. Let readers check off ingredients and steps independently from the grocery basket, reset a single recipe, and enlarge the illustration. Preserve progress while switching views and adjusting servings. Keep sources optional. Offer Keep screen on where supported, with explicit opt-in, honest status and release on exit. Carry these controls forward into every edition.
+
+Before launch, open a recipe on a phone. Test tap targets with one hand, a long method, switching tabs mid-step, the basket and back, screen locking after close, and returning from a backgrounded browser. Verify the recipe still works without a wake lock.

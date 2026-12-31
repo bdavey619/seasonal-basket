@@ -152,7 +152,7 @@ for(const id of audit.groups.Dinner){
  assert(src,'Missing attribution for '+id)
  originals.add(src[2])
  assert.match(recipe,/Awaiting a Seasonal kitchen test/)
- assert.match(recipe,/<h3>Method<\/h3><ol><li>/)
+ assert.match(recipe,/id="panel1"[^>]*><ol><li>/)
  assert.doesNotMatch(recipe,/href="https?:|linked (recipe|method|sauce)|follow .*original|cook with the original/i)
  assert.equal(html.split(src[2]).length,2)
  if(src[1]==='Curated')curatedCount++
@@ -185,3 +185,77 @@ const refreshed=run().basket()
 assert.match(refreshed,/January dinners changed/)
 assert.match(refreshed,/Smoky chipotle chicken/)
 console.log('15 original sources, dinner status, first full week grocery totals, egg reserves and existing baskets passed')
+
+// Exercise controls independently of shopping and simulate browser wake events.
+async function checkCooking(){
+ const store={}, els={},events={},attrs={},locks=[]
+ const find=id=>els[id]??={
+  style:{},offsetHeight:46,scrollTop:0,
+  getBoundingClientRect:()=>({top:46}),focus(){},
+  setAttribute:(k,v)=>attrs[id+k]=v,getAttribute:k=>attrs[id+k],
+  addEventListener:(k,fn)=>events[k]=fn,
+  showModal(){this.open=true},querySelectorAll:()=>[]
+ }
+ const doc={querySelector:find,hidden:false,addEventListener:(k,fn)=>events[k]=fn}
+ const navigator={wakeLock:{request:async type=>{
+  assert.equal(type,'screen')
+  const lock={addEventListener(k,fn){this.cb=fn},async release(){this.released=true;this.cb?.()}}
+  locks.push(lock)
+  return lock
+ }}}
+ const launch=()=>vm.runInNewContext(fs.readFileSync('dist/app.js','utf8')+
+  ';({openPage,render,groups,matches,cookCheck,switchCook,cookKeys,resetCook,zoomDish,resizeHousehold})',
+  {document:doc,navigator,localStorage:{},sessionStorage:{getItem:k=>store[k],setItem:(k,v)=>store[k]=v}})
+ const app=launch(), article=find('article'),wake=find('#wake'),modal=find('dialog')
+ for(const i of app.matches('All','')){
+  app.openPage(i)
+  assert.equal((article.innerHTML.match(/role="tab"/g)||[]).length,3)
+  assert.match(article.innerHTML,/Enlarge illustration/)
+  assert.match(article.innerHTML,/item0/)
+  assert.match(article.innerHTML,/step0/)
+  assert.equal(wake.hidden,false)
+ }
+ app.openPage(18)
+ app.cookCheck(18,'item0',true)
+ app.switchCook(18,1)
+ app.cookCheck(18,'step0',true)
+ app.resizeHousehold(2)
+ assert.equal((article.innerHTML.match(/checkbox" checked/g)||[]).length,2)
+ assert.match(article.innerHTML,/id="tab1" aria-controls="panel1" aria-selected="true"/)
+ app.openPage(4)
+ assert.doesNotMatch(article.innerHTML,/checkbox" checked/)
+ app.openPage(18)
+ app.cookKeys({key:'ArrowRight',preventDefault(){}},18)
+ assert.equal(find('#panel2').hidden,false)
+ app.zoomDish(find('zoom'))
+ assert.equal(attrs['zoomaria-expanded'],'true')
+ wake.onclick()
+ await new Promise(setImmediate)
+ assert.equal(attrs['#wakearia-pressed'],'true')
+ app.switchCook(18,0)
+ assert(!locks[0].released)
+ doc.hidden=true;events.visibilitychange()
+ assert(locks[0].released)
+ doc.hidden=false;events.visibilitychange()
+ await new Promise(setImmediate)
+ app.openPage(9)
+ assert(locks[1].released&&wake.hidden)
+ app.openPage(18)
+ wake.onclick()
+ modal.open=false;events.close()
+ await new Promise(setImmediate)
+ assert(locks[2].released)
+ navigator.wakeLock.request=async()=>{throw Error('denied')}
+ app.openPage(18);wake.onclick()
+ await new Promise(setImmediate)
+ assert.match(wake.textContent,/Retry/)
+ delete navigator.wakeLock
+ const again=launch()
+ again.openPage(18)
+ assert(wake.hidden)
+ assert.equal((article.innerHTML.match(/checkbox" checked/g)||[]).length,2)
+ again.resetCook(18);again.render(18)
+ assert.doesNotMatch(article.innerHTML,/checkbox" checked/)
+ console.log('Cooking tabs, progress, zoom and simulated wake lifecycle passed')
+}
+checkCooking().catch(e=>{console.error(e);process.exitCode=1})

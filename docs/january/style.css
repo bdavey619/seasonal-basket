@@ -86,3 +86,23 @@ details{border-top:var(--line);margin-top:20px;padding-top:12px;font-size:16px}s
 .amounts{display:flex;gap:6px;margin:12px 0 8px}
 .amounts button{flex:1;border-radius:6px;font:16px Georgia;letter-spacing:0;text-transform:none;padding:9px 5px;border:var(--line);color:var(--ink)}
 .amounts button[aria-pressed=true]{color:var(--paper);background:var(--ink)}
+
+/* In-recipe controls */
+#tools{height:46px;z-index:3}
+#tools button{min-height:44px;letter-spacing:.6px}
+#wake[aria-pressed=true]{color:var(--rust)}
+.dishZoom{display:block;margin:auto;padding:0;cursor:zoom-in}
+.dishZoom[aria-expanded=true]{width:100%;cursor:zoom-out}
+.dishZoom[aria-expanded=true] .art{width:min(100%,460px)}
+.cookTabs{display:flex;position:sticky;top:46px;background:var(--paper);z-index:2;border-bottom:var(--line);margin-top:14px}
+.cookTabs button{flex:1;min-height:46px;letter-spacing:.6px;color:var(--ink);border-bottom:3px solid transparent}
+.cookTabs button[aria-selected=true]{color:var(--rust);border-color:currentColor}
+.cookPanel label{min-height:44px;align-items:flex-start;cursor:pointer}
+.cookPanel input{flex:none;margin:4px 0}
+.cookPanel li{margin:0}
+.cookPanel li::marker{color:var(--rust)}
+.cookPanel label:has(:checked){opacity:1;text-decoration:none;color:#5a675e}
+#panel0 label:has(:checked) span{text-decoration:line-through}
+#panel1 label:has(:checked){background:#193f320a}
+.resetCook{min-height:44px;letter-spacing:.6px}
+@media(max-width:360px){#tools button,.cookTabs button{font-size:10px;letter-spacing:0}}

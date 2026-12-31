@@ -315,11 +315,132 @@ cards('#market',[0,1,10,2,37,38])
 showWeek(w)
 function openPage(i){if(!modal.open){historyStack=[];modal.showModal()}historyStack.push(i);render(i);modal.scrollTop=0}
 $('#back').onclick=()=>{if(historyStack.length<2)return;historyStack.pop();render(historyStack.at(-1));modal.scrollTop=0}
-function list(items,check=false){
-return Object.entries(items).map(([k,n])=>{
+// Kitchen progress is separate from the shopping checklist.
+const cookingKey='seasonal.jan27.cook.1'
+let progress={}
+try{progress=JSON.parse(sessionStorage.getItem(cookingKey))||{}}catch{}
+function rememberCook(){
+ try{sessionStorage.setItem(cookingKey,JSON.stringify(progress))}catch{}
+}
+function cookState(id){
+ return progress[id]??={tab:0,checks:{}}
+}
+function cookCheck(id,key,checked){
+ const marks=cookState(id).checks
+ if(checked)marks[key]=true
+ else delete marks[key]
+ rememberCook()
+}
+function checkLine(id,key,text){
+ return '<label><input type="checkbox" '+(cookState(id).checks[key]?'checked ':'')+
+  'onchange="cookCheck('+id+',\''+key+'\',this.checked)"><span>'+text+'</span></label>'
+}
+function resetCook(id){
+ cookState(id).checks={}
+ rememberCook()
+ for(const box of modal.querySelectorAll('.cookPanel input'))box.checked=false
+}
+const cookLabels=['Ingredients','Method','Learn']
+function cookPanels(id,items,steps,tip){
+ const active=cookState(id).tab
+ const tabs=cookLabels.map((name,k)=>'<button role="tab" id="tab'+k+'" aria-controls="panel'+k+
+  '" aria-selected="'+(active===k)+'" tabindex="'+(active===k?0:-1)+'" onclick="switchCook('+id+','+k+')">'+name+'</button>')
+ const ingredients=list(items,false,id)
+ const method='<ol>'+steps.map((text,k)=>'<li>'+checkLine(id,'step'+k,text)+'</li>').join('')+'</ol>'
+ const panels=[ingredients,method,'<p>'+tip+'</p>'].map((content,k)=>
+  '<div class="cookPanel" role="tabpanel" id="panel'+k+'" aria-labelledby="tab'+k+'" tabindex="0"'+(active===k?'':' hidden')+'>'+content+'</div>')
+ return '<div class="cookTabs" role="tablist" aria-label="Recipe" onkeydown="cookKeys(event,'+id+')">'+tabs.join('')+'</div>'+
+  panels.join('')+'<button class="resetCook" onclick="resetCook('+id+')">Reset recipe checks</button>'
+}
+function switchCook(id,k){
+ cookState(id).tab=k
+ rememberCook()
+ const tabs=$('.cookTabs')
+ const top=tabs.getBoundingClientRect().top-modal.getBoundingClientRect().top
+ const target=modal.scrollTop+top-$('#tools').offsetHeight
+ cookLabels.forEach((_,j)=>{
+  const tab=$('#tab'+j)
+  tab.setAttribute('aria-selected',String(j===k))
+  tab.tabIndex=j===k?0:-1
+  $('#panel'+j).hidden=j!==k
+ })
+ $('#tab'+k).focus({preventScroll:true})
+ modal.scrollTop=target
+}
+function cookKeys(e,id){
+ const active=cookState(id).tab
+ const k={ArrowLeft:(active+2)%3,ArrowRight:(active+1)%3,Home:0,End:2}[e.key]
+ if(typeof k==='number'){e.preventDefault();switchCook(id,k)}
+}
+function zoomDish(button){
+ const big=button.getAttribute('aria-expanded')!=='true'
+ button.setAttribute('aria-expanded',String(big))
+ button.setAttribute('aria-label',big?'Shrink illustration':'Enlarge illustration')
+}
+
+// Only hold a lock in a visible recipe. Ignore requests that finish after close.
+// An older cached shell may still have only Back and Close.
+if(!$('#wake'))$('#back').insertAdjacentHTML('afterend','<button hidden id=wake aria-pressed="false" aria-live="polite">Keep screen on</button>')
+const wakeButton=$('#wake')
+let activeRecipe=null,wanted=false,held=null,generation=0
+function stopWake(pause=false){
+ generation++
+ if(!pause)wanted=false
+ const old=held
+ held=null
+ wakeButton.textContent='Keep screen on'
+ wakeButton.setAttribute?.('aria-pressed','false')
+ if(old)old.release().catch(()=>{})
+}
+async function startWake(){
+ if(!wanted||held||document.hidden||activeRecipe===null||!modal.open)return
+ const token=++generation
+ wakeButton.textContent='Cancel request'
+ try{
+  const lock=await navigator.wakeLock.request('screen')
+  if(token!==generation||!wanted||document.hidden||!modal.open){
+   await lock.release()
+   return
+  }
+  held=lock
+  const released=()=>{
+   if(held!==lock)return
+   held=null
+   stopWake(document.hidden)
+   if(!document.hidden)wakeButton.textContent='Lock ended · Retry'
+  }
+  lock.addEventListener('release',released,{once:true})
+  if(lock.released)return released()
+  wakeButton.textContent='Screen on ✓'
+  wakeButton.setAttribute('aria-pressed','true')
+ }catch{
+  if(token!==generation)return
+  stopWake()
+  wakeButton.textContent='Unavailable · Retry'
+ }
+}
+function wakeFor(id){
+ if(id!==activeRecipe)stopWake()
+ activeRecipe=id
+ wakeButton.hidden=id===null||typeof navigator==='undefined'||!navigator.wakeLock?.request
+}
+wakeButton.onclick=()=>{
+ if(wanted)return stopWake()
+ wanted=true
+ startWake()
+}
+modal.addEventListener?.('close',()=>{if(!modal.open)wakeFor(null)})
+document.addEventListener?.('visibilitychange',()=>{
+ if(document.hidden)stopWake(true)
+ else if(wanted)startWake()
+})
+
+function list(items,check=false,recipeId=null){
+return Object.entries(items).map(([k,n],index)=>{
 const key=k+n, quantity=check && (/^(Lemons|Apples|Fennel bulb|Large eggs|Yellow onion|Garlic cloves|Scallions|Shallots|Thai chilies|Thai basil|Chipotles)/.test(k))?Math.ceil(n):n
 const fraction=['','⅛','¼','⅜','½','⅝','¾','⅞'][(quantity%1)*8]; const count=fraction?(Math.floor(quantity)||'')+fraction:quantity
 const s=(k==='Lemons'&&quantity<=1?'Lemon':k)+(quantity?' · '+count:'')
+if(recipeId!==null)return checkLine(recipeId,"item"+index,s)
 return check?'<label><input type=checkbox '+(done[key]?'checked':'')+' onchange="done[\''+key+'\']=this.checked;save()">'+s+'</label>':'<div class=row>'+s+'</div>'
 }).join('')
 }
@@ -338,6 +459,7 @@ html+='<h3><button class=recipeLink onclick="openPage('+i+')">'+title+' ↗</but
 return html+(Object.keys(total).length?'<p>Each + adds two food servings or one drink. Open a recipe to see your quantities. Whole eggs, aromatics and fruit round up after combining recipes. Rice amounts are cooked.</p><h3>Shopping list</h3>'+shopping(total)+'<button onclick="state.done && Object.keys(done).forEach(k=>delete done[k]);save();render(9)">Uncheck all</button>':'<p>Choose a dinner or a drink to start your list.</p><a href="#kitchen" onclick="modal.close()">See this week’s menu →</a>')
 }
 function render(i,one=false){
+wakeFor(data[i]?.[5]?i:null)
 $('#back').style.visibility=historyStack.length>1?'visible':'hidden'
 if(i===9){$('article').innerHTML=basket();return}
 let [title,tag,lead,items,steps,tip]=data[i]
@@ -352,8 +474,9 @@ if(tip){
  if(i===45&&menu.includes(i)&&total===people)steps[1]=steps[1].replace('Fry eggs','For the weekly plan, fry '+factor+(factor===1?' egg':' eggs')+' now and keep the rest for tomorrow. Cook today’s eggs')
  items=Object.fromEntries(Object.entries(items).map(([k,num])=>[k,num*factor]))
 }
-$('article').innerHTML=art(i)+'<small>'+tag+'</small><h2>'+title+'</h2><p>'+lead+'</p>'+(tip?
-portionBlock(i,total,one)+attribution+'<br><button class=solid onclick="'+(chosen[i]?'':'chosen['+i+']=people;save();refreshCards();')+'openPage(9)">'+(chosen[i]?'View in basket':'Add to basket')+'</button><h3>Ingredients</h3>'+list(items)+'<h3>Method</h3><ol>'+steps.map(s=>'<li>'+s+'</li>').join('')+'</ol><h3>Learn</h3><p>'+tip+'</p>'+'':
+const illustration=tip?'<button class="dishZoom" aria-label="Enlarge illustration" aria-expanded="false" onclick="zoomDish(this)">'+art(i)+'</button>':art(i)
+$('article').innerHTML=illustration+'<small>'+tag+'</small><h2>'+title+'</h2><p>'+lead+'</p>'+(tip?
+portionBlock(i,total,one)+attribution+'<br><button class=solid onclick="'+(chosen[i]?'':'chosen['+i+']=people;save();refreshCards();')+'openPage(9)">'+(chosen[i]?'View in basket':'Add to basket')+'</button>'+cookPanels(i,items,steps,tip):
 '<h3>'+(i===8?'Plant':'Try this')+'</h3><p>'+items+'</p><h3>'+(i===8?'Tend':'Keep')+'</h3><p>'+steps+'</p>'+ destinations[i].map(j=>i!==8?'<button class=option onclick="openPage('+j+')">'+art(j)+'<span>'+data[j][0]+'<small>'+tagFor(j,chosen[j]||people)+' ↗</small></span></button>':btn(j,data[j][0])).join(i!==8?'':'<br>'))
 
 if(tip){
